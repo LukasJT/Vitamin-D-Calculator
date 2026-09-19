@@ -1,0 +1,151 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/shared/Breadcrumbs.astro';
+import EditorialStandards from '../../components/shared/EditorialStandards.astro';
+import { PILOT_LOCATIONS, type LocationRecord } from '../../data/locations';
+import { calculatorPresetUrl } from '../../lib/calculator-presets';
+import { calculate, CALCULATOR_MODEL_VERSION, CALCULATOR_REFERENCE_YEAR } from '../../lib/calculator';
+import type { CalculatorInput } from '../../lib/types';
+
+export function getStaticPaths() {
+  return PILOT_LOCATIONS.map((location) => ({
+    params: { slug: location.slug },
+    props: { location },
+  }));
+}
+
+interface Props { location: LocationRecord }
+const { location } = Astro.props;
+const SITE = 'https://vitamindcalculator.net';
+const PAGE_PATH = `/vitamin-d-in/${location.slug}`;
+const PAGE_URL = `${SITE}${PAGE_PATH}`;
+const calculatorUrl = calculatorPresetUrl(location, 1);
+
+const input: CalculatorInput = {
+  location: { latitude: location.latitude, longitude: location.longitude, elevation_km: location.elevation_km, name: location.displayName },
+  personal: { skinType: 2, ageGroup: 'adult', outdoorMinutes: 30, outdoorStartHour: 10, outdoorEndHour: 14, exposedSkinFraction: 0.15, spf: 0, sunscreenCoverage: 0 },
+  environment: { cloudCoverPercent: 40, surfaceType: 'grass', month: 1 },
+};
+const result = calculate(input);
+const maxProduction = Math.max(1, ...result.monthlyProduction.map((month) => month.vitaminD_IU));
+
+const guidance = {
+  CA: {
+    authority: 'Health Canada',
+    href: 'https://www.canada.ca/en/health-canada/services/nutrients/vitamin-d.html',
+    text: 'Health Canada recommends 600 IU (15 µg) daily from all sources for ages 1–70 and 800 IU (20 µg) after age 70. Its food guide advises adults 51 and older to take a daily 400 IU supplement.',
+  },
+  US: {
+    authority: 'NIH Office of Dietary Supplements',
+    href: 'https://ods.od.nih.gov/factsheets/VitaminD-Consumer/',
+    text: 'US dietary reference amounts are 600 IU (15 µg) daily from all sources for adults through age 70 and 800 IU (20 µg) after age 70. Individual treatment needs cannot be inferred from latitude.',
+  },
+  GB: {
+    authority: 'NHS',
+    href: 'https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/',
+    text: 'UK advice uses a 10 µg (400 IU) daily reference and recommends that adults consider a supplement in autumn and winter, with year-round advice for some risk groups.',
+  },
+  NO: {
+    authority: 'Norwegian Directorate of Health',
+    href: 'https://www.helsenorge.no/kosthold-og-ernaring/vitaminer-og-mineraler/vitamin-d/',
+    text: 'Norwegian guidance emphasizes diet and supplements when intake is insufficient, with needs varying by age and life stage. Use national guidance rather than importing a US dose.',
+  },
+}[location.countryCode];
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Vitamin D in ${location.displayName}: monthly sunlight estimate`,
+  url: PAGE_URL,
+  dateModified: '2026-09-19',
+  publisher: { '@type': 'Organization', name: 'Vitamin D Calculator', url: SITE },
+};
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
+    { '@type': 'ListItem', position: 2, name: 'Locations', item: `${SITE}/locations` },
+    { '@type': 'ListItem', position: 3, name: location.displayName, item: PAGE_URL },
+  ],
+};
+---
+
+<BaseLayout
+  title={`Vitamin D in ${location.displayName}: Winter Sunlight & Calculator`}
+  description={`See a transparent 12-month modeled sunlight estimate for ${location.displayName}, ${location.subdivision}, plus current ${guidance.authority} intake guidance and an editable calculator preset.`}
+  ogType="article"
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  <Breadcrumbs crumbs={[{ href: '/locations', label: 'Locations' }, { href: PAGE_PATH, label: location.displayName }]} />
+  <EditorialStandards />
+
+  <main class="max-w-4xl mx-auto px-4 py-10">
+    <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Vitamin D in {location.displayName}</h1>
+    <p class="text-lg text-gray-600 leading-relaxed mb-6">
+      {location.summary} Location affects possible vitamin D production from sunlight; it does not
+      change the age-based dietary reference intake or determine whether a particular person needs a supplement.
+    </p>
+    <a href={calculatorUrl} class="inline-flex rounded-lg bg-amber-600 px-5 py-3 font-semibold text-white hover:bg-amber-700">
+      See {location.displayName}'s sunlight estimate in the calculator
+    </a>
+
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-gray-900 mb-3">What the monthly model shows</h2>
+      <p class="text-gray-700 leading-relaxed mb-5">
+        The chart uses latitude {location.latitude.toFixed(4)}°, longitude {location.longitude.toFixed(4)}°,
+        and elevation {Math.round(location.elevation_km * 1000)} m. It is model version {CALCULATOR_MODEL_VERSION}
+        with reference year {CALCULATOR_REFERENCE_YEAR}. It is not a weather forecast or measured local UV record.
+      </p>
+      <figure class="rounded-xl border border-gray-200 bg-white p-4">
+        <div class="h-56 flex items-end gap-1 sm:gap-2" aria-hidden="true">
+          {result.monthlyProduction.map((month) => (
+            <div class="flex-1 flex flex-col items-center justify-end h-full">
+              <div class="w-full rounded-t bg-amber-500 min-h-[2px]" style={`height:${Math.max(1, (month.vitaminD_IU / maxProduction) * 100)}%`}></div>
+              <span class="text-[10px] text-gray-500 mt-1">{month.monthName.slice(0, 1)}</span>
+            </div>
+          ))}
+        </div>
+        <figcaption class="mt-3 text-sm text-gray-600">
+          Modeled daily IU from 30 minutes between 10:00 and 14:00 local solar time, skin type II,
+          long sleeves and pants (15% exposed), 40% cloud cover, grass surface, and SPF 0. Customize every input.
+        </figcaption>
+      </figure>
+
+      <div class="overflow-x-auto mt-5">
+        <table class="w-full text-sm text-left border-collapse">
+          <caption class="sr-only">Monthly modeled vitamin D production and gap to adult RDA in {location.displayName}</caption>
+          <thead><tr class="border-b"><th class="py-2">Month</th><th class="py-2 text-right">Modeled sunlight</th><th class="py-2 text-right">Gap to RDA*</th></tr></thead>
+          <tbody>
+            {result.monthlyProduction.map((month) => (
+              <tr class="border-b border-gray-100"><th class="py-2 font-medium">{month.monthName}</th><td class="py-2 text-right">{month.vitaminD_IU.toLocaleString()} IU/day</td><td class="py-2 text-right">{month.supplementNeeded_IU.toLocaleString()} IU/day</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="mt-2 text-xs text-gray-500">*Mathematical gap after modeled sunlight and an assumed 200 IU/day from food. This is not a supplement recommendation.</p>
+      </div>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-gray-900 mb-3">How much vitamin D do adults need?</h2>
+      <p class="text-gray-700 leading-relaxed">{guidance.text}</p>
+      <p class="mt-3"><a href={guidance.href} rel="external" class="text-amber-700 underline">Read the current {guidance.authority} guidance</a></p>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-gray-900 mb-3">Vitamin D and seasonal depression</h2>
+      <p class="text-gray-700 leading-relaxed">
+        Seasonal affective disorder is a form of depression related to seasonal changes in daylight.
+        Low vitamin D can coexist with it, but research on vitamin D as a SAD treatment is mixed.
+        Established options include clinician-guided light therapy, psychotherapy, and medication.
+        Read the <a href="/vitamin-d-and-seasonal-affective-disorder" class="text-amber-700 underline">evidence guide to vitamin D and SAD</a>.
+      </p>
+    </section>
+
+    <aside class="mt-10 rounded-xl border border-blue-200 bg-blue-50 p-5 text-sm text-blue-950">
+      <strong>Model limits:</strong> Actual synthesis varies with weather, shade, pollution, skin biology,
+      behavior, and model assumptions. The SPF 0 example is not advice to skip sun protection.
+    </aside>
+  </main>
+</BaseLayout>

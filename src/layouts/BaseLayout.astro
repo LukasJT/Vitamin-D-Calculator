@@ -32,11 +32,6 @@ const websiteJsonLd = {
   url: SITE_URL,
   description,
   inLanguage: 'en',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: `${SITE_URL}/?q={search_term_string}`,
-    'query-input': 'required name=search_term_string',
-  },
 };
 const orgJsonLd = {
   '@context': 'https://schema.org',

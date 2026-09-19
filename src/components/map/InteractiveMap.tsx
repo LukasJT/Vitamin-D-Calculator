@@ -136,7 +136,8 @@ export default function InteractiveMap({ latitude, longitude, onLocationChange }
 
       {/* Coordinates overlay */}
       <div className="absolute bottom-3 left-3 z-10 bg-white/90 backdrop-blur-sm rounded-lg px-3 py-1.5 text-xs text-gray-600 shadow-sm">
-        {latitude.toFixed(4)}°N, {longitude.toFixed(4)}°E
+        {Math.abs(latitude).toFixed(4)}°{latitude >= 0 ? 'N' : 'S'}, {' '}
+        {Math.abs(longitude).toFixed(4)}°{longitude >= 0 ? 'E' : 'W'}
       </div>
 
       <div ref={mapContainer} className="w-full h-[400px]" />

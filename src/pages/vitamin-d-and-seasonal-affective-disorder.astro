@@ -16,7 +16,7 @@ const medicalJsonLd = {
   url: PAGE_URL,
   medicalAudience: { '@type': 'MedicalAudience', audienceType: 'Patient' },
   about: [{ '@type': 'MedicalCondition', name: 'Seasonal affective disorder', code: { '@type': 'MedicalCode', codeValue: 'F33', codingSystem: 'ICD-10' } }],
-  lastReviewed: '2026-05-01',
+  lastReviewed: '2026-09-19',
 };
 const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
@@ -51,29 +51,27 @@ const breadcrumbJsonLd = {
     <h2 class="text-2xl font-bold text-gray-900 mb-3">SAD — a circadian and phototransduction problem</h2>
     <MidContentAd />
     <p class="text-gray-700 leading-relaxed">
-      SAD is a recurrent major depressive disorder with seasonal pattern (usually
+      SAD is a depressive disorder with a recurrent seasonal pattern (usually
       autumn-winter onset, spring remission). Onset correlates with day length and
       light exposure; the core biology involves reduced retinal light input,
       dysregulated melatonin timing, and (in some patients) reduced serotonin
-      turnover in winter. It responds to bright light therapy (10,000 lux for 30
-      minutes in the morning), SSRIs, and CBT — not to vitamin D specifically.
+      turnover in winter. Evidence-based care can include appropriately timed light
+      therapy, psychotherapy, and medication under professional guidance.
     </p>
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Vitamin D deficiency — an endocrine problem</h2>
     <p class="text-gray-700 leading-relaxed">
-      Winter vitamin D deficiency has its own mood effects — chronic musculoskeletal
-      pain, fatigue, lower mood scores in some studies. Meta-analyses suggest
-      correcting deficiency modestly improves depression symptoms in patients with
-      baseline &lt; 20 ng/mL 25(OH)D. It does not treat classical SAD; it treats
-      the deficiency-associated mood component.
+      Low vitamin D and depressive symptoms are associated in some studies, but that
+      does not establish vitamin D as a treatment for SAD. The National Institute of
+      Mental Health says trials of vitamin D for SAD have produced mixed results.
     </p>
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">The overlap</h2>
     <p class="text-gray-700 leading-relaxed">
       Winter northern-latitude adults with mood symptoms often have both problems.
       Days are short (SAD trigger) and 25(OH)D is low (deficiency). Ideal management
-      addresses both: bright light box for SAD + vitamin D repletion for deficiency.
-      Neither substitutes for the other.
+      requires proper assessment. A diagnosed deficiency and a depressive disorder
+      are separate clinical questions, even when they occur together.
     </p>
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Bright light box ≠ UVB lamp</h2>
@@ -85,19 +83,18 @@ const breadcrumbJsonLd = {
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Trial evidence</h2>
     <ul class="list-disc pl-6 text-gray-700 leading-relaxed space-y-2">
-      <li><strong>Kjaergaard 2012</strong> — high-dose vitamin D vs placebo in overweight subjects with low mood; some symptom improvement.</li>
-      <li><strong>Frandsen 2014</strong> — 2,800 IU/day in patients with SAD; no additional benefit over placebo when both had winter light exposure.</li>
-      <li><strong>Cochrane 2020 review</strong> — vitamin D for depression: small overall effect, larger effect in deficient patients.</li>
+      <li><strong>NIMH:</strong> vitamin D studies in SAD have mixed results; it should not be presented as a proven standalone treatment.</li>
+      <li><strong>NCCIH:</strong> studied approaches include light therapy, psychotherapy, medication, and dietary supplements, with safety and evidence differing among them.</li>
     </ul>
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Practical winter mood plan</h2>
     <ol class="list-decimal pl-6 text-gray-700 leading-relaxed space-y-2">
-      <li>Get morning bright light exposure — outdoor walk within 1 hour of waking is ideal; 10,000-lux light box is a substitute.</li>
-      <li>Correct vitamin D deficiency — 2,000 IU/day baseline; test if symptoms are significant.</li>
-      <li>Regular exercise and sleep hygiene — dose-dependent effects on mood in both SAD and general depression.</li>
-      <li>See a clinician for persistent symptoms — SSRIs (bupropion is uniquely FDA-approved for SAD prevention) and CBT have strong evidence.</li>
-      <li>Do not use bright light therapy alone if you have bipolar disorder without psychiatric input — can trigger hypomania.</li>
+      <li>Track recurrent seasonal symptoms and discuss them with a qualified clinician.</li>
+      <li>Ask whether light therapy, psychotherapy, medication, or a combination fits your situation.</li>
+      <li>Discuss vitamin D testing or supplementation when you have relevant risk factors; do not assume mood symptoms prove deficiency.</li>
+      <li>Do not use tanning beds or UV lamps as SAD treatment.</li>
     </ol>
+    <p class="mt-4 text-sm"><a class="text-amber-700 underline" href="https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder" rel="external">National Institute of Mental Health: Seasonal Affective Disorder</a></p>
 
     <EndOfContentAd />
 

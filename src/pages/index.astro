@@ -3,9 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CalculatorForm from '../components/calculator/CalculatorForm';
 
 const HOMEPAGE_FAQ = [
-  { q: 'How much sunlight do I need to make enough vitamin D?', a: 'It depends on your latitude, skin phototype, exposed skin area, and the season. As a rule of thumb, 10–30 minutes of midday sun on the arms and legs, 2–3 times per week, is sufficient for a fair-skinned adult at temperate latitudes during summer. Darker skin needs 2–5× longer. Above 40° latitude, cutaneous synthesis stops entirely between roughly November and February — the vitamin D winter.' },
-  { q: 'What is a normal blood vitamin D level?', a: 'Normal serum 25-hydroxyvitamin D [25(OH)D] is generally considered to be 30–50 ng/mL (75–125 nmol/L). The Institute of Medicine defines deficiency below 20 ng/mL, and the Endocrine Society defines insufficiency below 30 ng/mL. Levels above 100 ng/mL approach the potentially-toxic range.' },
-  { q: 'How much vitamin D should I take daily?', a: 'The RDA is 600 IU/day (15 µg) for ages 1–70 and 800 IU/day (20 µg) for 71+. The Tolerable Upper Intake Level is 4,000 IU/day. Many clinicians target 1,000–2,000 IU/day cholecalciferol for adults with limited sun exposure to reach serum 25(OH)D of 30–40 ng/mL.' },
+  { q: 'How much sunlight do I need to make enough vitamin D?', a: 'There is no single safe exposure time. Latitude, season, time of day, cloud, skin phototype, exposed skin, age, and sun protection all change production. This calculator makes its assumptions visible, but it cannot determine whether an individual has adequate vitamin D.' },
+  { q: 'What is a normal blood vitamin D level?', a: 'Serum 25-hydroxyvitamin D is interpreted in clinical context. The National Academies concluded that 20 ng/mL (50 nmol/L) is sufficient for most people for bone health. The 2024 Endocrine Society prevention guideline does not endorse a universal target level for generally healthy people.' },
+  { q: 'How much vitamin D should I take daily?', a: 'US recommended dietary allowances from all sources are 600 IU/day (15 µg) for ages 1–70 and 800 IU/day (20 µg) after age 70. A supplement dose cannot be calculated from sunlight alone because diet, health conditions, medications, and individual biology also matter.' },
   { q: 'Can you get too much vitamin D from the sun?', a: 'No. The photoequilibrium mechanism degrades previtamin D3 in the skin at high UV doses, so cutaneous synthesis self-limits. Vitamin D toxicity is only seen with sustained oral overdosing (typically 40,000+ IU/day for months), never from sun exposure.' },
   { q: 'D2 vs D3 — which is better?', a: 'Cholecalciferol (D3) raises serum 25(OH)D approximately 60–90% more effectively than ergocalciferol (D2) at equivalent oral doses (Tripkovic 2012). D3 is the form produced in your skin and the preferred supplement form in most modern guidelines.' },
 ];
@@ -29,7 +29,7 @@ const homepageFaqJsonLd = {
     <section class="max-w-5xl mx-auto px-4 py-16">
       <h2 class="text-3xl font-bold text-center text-gray-900 mb-4">Understanding Vitamin D & Sunlight</h2>
       <p class="text-center text-gray-600 max-w-3xl mx-auto mb-12">
-        Vitamin D is essential for bone health, immune function, and overall well-being. Yet an estimated 1 billion people worldwide are deficient. Understanding how your body produces vitamin D from sunlight is the first step toward optimal health.
+        Vitamin D supports calcium absorption and bone health. Sunlight can contribute, but production varies widely by season, location, skin, clothing, and behavior. This calculator lets you inspect those assumptions.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8 mb-16">
@@ -80,7 +80,7 @@ const homepageFaqJsonLd = {
               Vitamin D is not just a vitamin — it's a hormone precursor that affects virtually every cell in your body. It plays a critical role in calcium absorption, making it essential for strong bones and teeth. Without adequate vitamin D, your body can only absorb 10-15% of dietary calcium, compared to 30-40% with sufficient levels.
             </p>
             <p class="text-gray-700 leading-relaxed">
-              Beyond bone health, research has linked vitamin D to immune function, muscle strength, cardiovascular health, and mood regulation. The Institute of Medicine recommends 600 IU daily for most adults, while the Endocrine Society suggests 1,500-2,000 IU may be needed to maintain optimal blood levels above 30 ng/mL.
+              Associations with many health outcomes do not prove that higher supplement doses prevent disease. The 2024 Endocrine Society guideline advises generally healthy adults under 75 to follow established dietary reference intakes rather than routinely taking doses above them for disease prevention.
             </p>
           </div>
           <div>
@@ -243,6 +243,10 @@ const homepageFaqJsonLd = {
           <a href="/vitamin-d-winter" class="block bg-white rounded-xl p-5 shadow-sm border border-gray-100 hover:border-amber-300 hover:shadow-md transition-all text-left">
             <h3 class="font-semibold text-gray-900 mb-1">Vitamin D Winter</h3>
             <p class="text-gray-500 text-sm">Latitude, UVB, and seasonal deficiency</p>
+          </a>
+          <a href="/locations" class="block bg-white rounded-xl p-5 shadow-sm border border-gray-100 hover:border-amber-300 hover:shadow-md transition-all text-left">
+            <h3 class="font-semibold text-gray-900 mb-1">Vitamin D by Location</h3>
+            <p class="text-gray-500 text-sm">Monthly model tables and editable city presets</p>
           </a>
           <a href="/vitamin-d-deficiency-symptoms" class="block bg-white rounded-xl p-5 shadow-sm border border-gray-100 hover:border-amber-300 hover:shadow-md transition-all text-left">
             <h3 class="font-semibold text-gray-900 mb-1">Deficiency Symptoms</h3>

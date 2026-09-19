@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import type { CalculatorInput, CalculatorResult, FitzpatrickType, AgeGroup, SurfaceType } from '../../lib/types';
 import { calculate } from '../../lib/calculator';
 import { getElevation } from '../../lib/geocoding';
@@ -6,6 +6,7 @@ import InteractiveMap from '../map/InteractiveMap';
 import SkinTypeSelector from './SkinTypeSelector';
 import ClothingSelector from './ClothingSelector';
 import ResultsPanel from './ResultsPanel';
+import { parseCalculatorPreset } from '../../lib/calculator-presets';
 
 const MONTH_NAMES = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -13,6 +14,10 @@ const MONTH_NAMES = [
 ];
 
 export default function CalculatorForm() {
+  const [ready, setReady] = useState(false);
+  const [presetWarning, setPresetWarning] = useState<string | null>(null);
+  const [locationName, setLocationName] = useState('New York City');
+  const elevationRequest = useRef(0);
   // Location state
   const [latitude, setLatitude] = useState(40.7);
   const [longitude, setLongitude] = useState(-74.0);
@@ -24,7 +29,7 @@ export default function CalculatorForm() {
   const [outdoorMinutes, setOutdoorMinutes] = useState(30);
   const [outdoorStartHour, setOutdoorStartHour] = useState(10);
   const [outdoorEndHour, setOutdoorEndHour] = useState(14);
-  const [exposedSkin, setExposedSkin] = useState(0.25);
+  const [exposedSkin, setExposedSkin] = useState(0.15);
   const [spf, setSpf] = useState(0);
   const [sunscreenCoverage, setSunscreenCoverage] = useState(0);
 
@@ -38,24 +43,53 @@ export default function CalculatorForm() {
 
   // Fetch elevation when location changes
   const handleLocationChange = useCallback(async (lat: number, lon: number) => {
+    const requestId = ++elevationRequest.current;
     setLatitude(lat);
     setLongitude(lon);
+    setLocationName('Custom location');
     try {
       const elev = await getElevation(lat, lon);
-      setElevation(elev);
+      if (requestId === elevationRequest.current) setElevation(elev);
     } catch {
       // Keep existing elevation
     }
   }, []);
 
-  // Try to get user's location on mount
+  // Resolve URL presets before rendering the interactive map or first result.
   useEffect(() => {
-    if ('geolocation' in navigator) {
-      navigator.geolocation.getCurrentPosition(
-        (pos) => handleLocationChange(pos.coords.latitude, pos.coords.longitude),
-        () => {} // Use default NYC if denied
-      );
+    const applyUrlPreset = () => {
+      const preset = parseCalculatorPreset(window.location.search);
+      if (preset.location) {
+        elevationRequest.current += 1;
+        setLatitude(preset.location.latitude);
+        setLongitude(preset.location.longitude);
+        setElevation(preset.location.elevation_km);
+        setLocationName(preset.location.displayName);
+      }
+      setSkinType(preset.skinType);
+      setAgeGroup(preset.ageGroup);
+      setExposedSkin(preset.exposedSkin);
+      setMonth(preset.month);
+      setPresetWarning(preset.warning ?? null);
+      setReady(true);
+    };
+    applyUrlPreset();
+    window.addEventListener('popstate', applyUrlPreset);
+    return () => window.removeEventListener('popstate', applyUrlPreset);
+  }, []);
+
+  const useMyLocation = useCallback(() => {
+    if (!('geolocation' in navigator)) {
+      setPresetWarning('Location access is not available in this browser.');
+      return;
     }
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        setPresetWarning(null);
+        void handleLocationChange(position.coords.latitude, position.coords.longitude);
+      },
+      () => setPresetWarning('Location access was unavailable. Search or choose a point on the map instead.'),
+    );
   }, [handleLocationChange]);
 
   // Recalculate whenever inputs change
@@ -82,17 +116,31 @@ export default function CalculatorForm() {
     setResult(r);
   }, [latitude, longitude, elevation, skinType, ageGroup, outdoorMinutes, outdoorStartHour, outdoorEndHour, exposedSkin, spf, sunscreenCoverage, cloudCover, surfaceType, month]);
 
+  if (!ready) {
+    return <div className="max-w-7xl mx-auto px-4 py-24 text-center text-gray-500">Loading calculator settings…</div>;
+  }
+
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div id="calculator" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-4">
       {/* Hero */}
       <div className="text-center py-12">
         <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
           Vitamin D <span className="text-sunshine-500">Calculator</span>
         </h1>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          Find out how much vitamin D your body produces from sunlight — and how much you should supplement.
-          Backed by peer-reviewed science.
+          Explore modeled vitamin D production from sunlight by location, season, skin type, and clothing.
+          Results are educational estimates, not supplement prescriptions.
         </p>
+      </div>
+
+      <div className="mb-5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950">
+        <p className="font-semibold">Example settings—customize for yourself</p>
+        <p>
+          Showing {locationName} with skin type {skinType}, {Math.round(exposedSkin * 100)}% exposed skin,
+          {` ${outdoorMinutes}`} minutes outdoors, and {cloudCover}% cloud cover. SPF 0 is a model input,
+          not advice to skip sun protection. The monthly graph holds clothing and cloud assumptions constant.
+        </p>
+        {presetWarning && <p role="status" className="mt-2 font-medium">{presetWarning}</p>}
       </div>
 
       {/* Map */}
@@ -104,6 +152,9 @@ export default function CalculatorForm() {
         />
         <p className="text-xs text-gray-400 mt-2 text-center">
           Click the map or search to set your location. Drag the marker to fine-tune.
+          <button type="button" onClick={useMyLocation} className="ml-2 text-amber-700 underline cursor-pointer">
+            Use my location
+          </button>
         </p>
       </div>
 

@@ -2,7 +2,7 @@
  * Vitamin D Supplementation Recommendations
  *
  * Calculates the gap between sun-derived vitamin D and recommended intake,
- * providing a supplementation recommendation.
+ * providing an educational comparison with the age-based RDA.
  *
  * CITATIONS:
  *
@@ -55,14 +55,15 @@ import type { AgeGroup } from './types';
 /**
  * Recommended Daily Allowance (RDA) for vitamin D by age group.
  *
- * Based on IOM (2011) RDA values as the baseline, with higher ranges
- * from the Endocrine Society (2011, 2024) for optimal health.
+ * Based on IOM (2011) RDA values. The legacy `optimal_IU` field is retained
+ * for API compatibility but now equals the RDA; the 2024 Endocrine Society
+ * guideline no longer endorses a universal 30 ng/mL target for healthy people.
  *
  * We provide a range: minimum (IOM RDA) and optimal (Endocrine Society).
  */
 export interface RecommendationRange {
   minimum_IU: number; // IOM RDA — prevents deficiency
-  optimal_IU: number; // Endocrine Society — targets 25(OH)D ≥30 ng/mL
+  optimal_IU: number; // Deprecated compatibility alias for minimum_IU
   upperLimit_IU: number; // IOM Tolerable Upper Intake Level
   source: string;
 }
@@ -81,7 +82,7 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
       // IOM (2011): 600 IU/day RDA for ages 1-18
       // Endocrine Society (2011): 600-1000 IU/day
       minimum_IU: 600,
-      optimal_IU: 1000,
+      optimal_IU: 600,
       upperLimit_IU: 4000,
       source: 'IOM (2011); Endocrine Society (2011)',
     },
@@ -89,7 +90,7 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
       // IOM (2011): 600 IU/day RDA for ages 19-50
       // Endocrine Society (2011): 1500-2000 IU/day for optimal serum levels
       minimum_IU: 600,
-      optimal_IU: 2000,
+      optimal_IU: 600,
       upperLimit_IU: 4000,
       source: 'IOM (2011); Holick et al. (2011)',
     },
@@ -97,7 +98,7 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
       // IOM (2011): 600 IU/day RDA for ages 51-70
       // Endocrine Society (2011): 1500-2000 IU/day
       minimum_IU: 600,
-      optimal_IU: 2000,
+      optimal_IU: 600,
       upperLimit_IU: 4000,
       source: 'IOM (2011); Holick et al. (2011)',
     },
@@ -106,7 +107,7 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
       // Endocrine Society (2011): 1500-2000 IU/day
       // Demay et al. (2024): supports higher intakes for fall/fracture prevention
       minimum_IU: 800,
-      optimal_IU: 2000,
+      optimal_IU: 800,
       upperLimit_IU: 4000,
       source: 'IOM (2011); Demay et al. (2024)',
     },
@@ -115,7 +116,7 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
       // Endocrine Society (2011): 1500-2000 IU/day during pregnancy
       // Demay et al. (2024): 1000-2000 IU/day for pre-eclampsia reduction
       minimum_IU: 600,
-      optimal_IU: 2000,
+      optimal_IU: 600,
       upperLimit_IU: 4000,
       source: 'IOM (2011); Demay et al. (2024)',
     },
@@ -128,7 +129,9 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
  * Calculate the supplementation gap.
  *
  * Compares daily vitamin D from sun exposure against the recommended intake
- * and returns how much supplementation is needed.
+ * and returns a mathematical gap. This is not a supplement prescription:
+ * dietary intake varies, sunlight production is modeled, and clinical needs
+ * cannot be determined from these inputs alone.
  *
  * Also accounts for dietary vitamin D intake (average US diet provides
  * ~200 IU/day from fortified foods — IOM, 2011).

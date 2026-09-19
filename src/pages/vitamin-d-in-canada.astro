@@ -15,7 +15,7 @@ const medicalJsonLd = {
   name: 'Vitamin D in Canada',
   url: PAGE_URL,
   medicalAudience: { '@type': 'MedicalAudience', audienceType: 'Patient' },
-  lastReviewed: '2026-05-01',
+  lastReviewed: '2026-09-19',
 };
 const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
@@ -41,11 +41,10 @@ const breadcrumbJsonLd = {
   <main class="max-w-4xl mx-auto px-4 py-10">
     <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Vitamin D in Canada</h1>
     <p class="text-lg text-gray-600 leading-relaxed mb-8">
-      Canada spans latitudes 42° N (Windsor) to 82° N (northernmost Nunavut) — every
-      Canadian outside the far south experiences meaningful winter vitamin D
-      shortage. Health Canada has recognised this since the 1970s with mandatory
-      milk fortification, and current guidance encourages supplementation for
-      adults over 50 in particular.
+      Canada's large latitude range produces substantial differences in seasonal
+      sunlight. Latitude changes potential skin production; it does not prove that
+      an individual is deficient or create a city-specific supplement dose. Health
+      Canada guidance combines food, fortification, and age-based recommendations.
     </p>
 
     <h2 class="text-2xl font-bold text-gray-900 mb-3">Health Canada RDAs</h2>
@@ -66,48 +65,40 @@ const breadcrumbJsonLd = {
       hasn't eliminated adult winter deficiency, given the modest doses involved.
     </p>
 
-    <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Deficiency prevalence</h2>
+    <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Deficiency cannot be inferred from a postal code</h2>
     <p class="text-gray-700 leading-relaxed">
-      Canadian Health Measures Survey data: ~30% of adults have 25(OH)D below the
-      Endocrine Society sufficient threshold in winter. Rates rise to 60–80% in
-      Indigenous northern communities and in South Asian and Black immigrant
-      populations. Nunavut and NWT communities have particular challenges — polar
-      night in the far north, and traditional diet shifts have reduced marine-oil
-      intake.
+      Canadian surveys use defined populations, collection periods, and blood-level
+      thresholds. Those results should not be copied into a city guide as a local
+      prevalence estimate. Diet, skin pigmentation, clothing, time outdoors, age,
+      health conditions, and season all affect risk.
     </p>
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">When Canadians make vitamin D</h2>
     <p class="text-gray-700 leading-relaxed">
-      Roughly April through September for southern cities (Vancouver, Toronto,
-      Montreal, Halifax); May through August for northern cities (Edmonton,
-      Winnipeg, Saskatoon). Meaningful synthesis only around midday. Winter sun
-      does not produce vitamin D anywhere in Canada.
+      Solar UVB changes continuously by latitude, season, time of day, elevation,
+      ozone, cloud, and surface reflection. Explore the transparent monthly examples
+      for <a href="/locations" class="text-amber-700 underline">Canadian pilot cities</a>, then customize skin, clothing, cloud, and outdoor time in the calculator.
     </p>
 
-    <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Buying supplements in Canada</h2>
-    <ul class="list-disc pl-6 text-gray-700 leading-relaxed space-y-1">
-      <li>OTC at Shoppers Drug Mart, Rexall, London Drugs, supermarkets, and health-food stores.</li>
-      <li>Standard 1,000 IU cholecalciferol tablets $5–10 for a year's supply.</li>
-      <li>1,000 IU is a widely available size; often described as "the Canadian dose."</li>
-      <li>Higher-strength 2,000–5,000 IU widely available.</li>
-      <li>Prescription-only 50,000 IU capsules for correction of documented deficiency.</li>
-    </ul>
+    <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Use Canadian guidance</h2>
+    <p class="text-gray-700 leading-relaxed">
+      Product availability is not a dosing recommendation. Health Canada advises
+      adults age 51 and older to take a daily 400 IU (10 µg) supplement in addition
+      to food sources. People with diagnosed deficiency or medical conditions need
+      individualized advice rather than a latitude-based dose.
+    </p>
 
     <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-3">Testing 25(OH)D in Canada</h2>
     <p class="text-gray-700 leading-relaxed">
-      Provincial healthcare coverage of 25(OH)D testing varies. Ontario and some
-      other provinces restricted publicly-funded testing after 2010 (billing rules
-      require specific indications). Private tests cost $30–80 at LifeLabs,
-      Dynacare, or private lab groups. Home finger-prick tests (Vitamin D Council,
-      Better You) are also available.
+      Provincial coverage and clinical indications vary. Check your province's
+      current policy or ask a clinician; this page does not recommend routine testing
+      for every healthy person.
     </p>
 
     <EndOfContentAd />
 
     <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-sm text-blue-900 mt-8 leading-relaxed">
-      <strong>Not medical advice.</strong> Canadian winters are a good reason to
-      make vitamin D supplementation as automatic as brushing teeth. 1,000–2,000 IU
-      per day October through April at minimum.
+      <strong>Source and scope:</strong> See <a class="underline" href="https://www.canada.ca/en/health-canada/services/nutrients/vitamin-d.html" rel="external">Health Canada's current vitamin D guidance</a>. The calculator models sunlight and does not prescribe a supplement dose.
     </div>
 
     <RelatedArticles current="/vitamin-d-in-canada" />

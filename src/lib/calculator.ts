@@ -17,6 +17,9 @@ const MONTH_NAMES = [
   'July', 'August', 'September', 'October', 'November', 'December'
 ];
 
+export const CALCULATOR_MODEL_VERSION = '2026.09';
+export const CALCULATOR_REFERENCE_YEAR = 2026;
+
 /**
  * Run the full vitamin D calculation pipeline.
  */
@@ -27,7 +30,7 @@ export function calculate(input: CalculatorInput): CalculatorResult {
   const ozone = getOzoneColumn(location.latitude, environment.month);
 
   // Build a representative date for the selected month (15th of month, current year)
-  const year = new Date().getFullYear();
+  const year = CALCULATOR_REFERENCE_YEAR;
   const representativeDate = new Date(year, environment.month - 1, 15);
 
   // Get solar data during outdoor period
@@ -86,8 +89,8 @@ export function calculate(input: CalculatorInput): CalculatorResult {
 
   return {
     dailySunVitaminD_IU: dailyVitD,
-    recommendedIntake_IU: supplement.recommendation.optimal_IU,
-    supplementNeeded_IU: supplement.supplementNeeded_optimal_IU,
+    recommendedIntake_IU: supplement.recommendation.minimum_IU,
+    supplementNeeded_IU: supplement.supplementNeeded_minimum_IU,
     peakUVIndex: Math.round(peakUVResult.adjusted * 10) / 10,
     effectiveUVIndex: Math.round(avgUVResult.effective * 10) / 10,
     timeToOneMED_minutes: Math.round(medTime),
@@ -101,7 +104,7 @@ export function calculate(input: CalculatorInput): CalculatorResult {
  */
 function calculateMonthlyBreakdown(input: CalculatorInput): MonthlyData[] {
   const { location, personal, environment } = input;
-  const year = new Date().getFullYear();
+  const year = CALCULATOR_REFERENCE_YEAR;
 
   return Array.from({ length: 12 }, (_, i) => {
     const month = i + 1;
@@ -151,7 +154,7 @@ function calculateMonthlyBreakdown(input: CalculatorInput): MonthlyData[] {
       monthName: MONTH_NAMES[i],
       vitaminD_IU: vitD,
       uvIndex: Math.round(peakUV * 10) / 10,
-      supplementNeeded_IU: gap.supplementNeeded_optimal_IU,
+      supplementNeeded_IU: gap.supplementNeeded_minimum_IU,
     };
   });
 }

@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { PILOT_LOCATIONS } from '../data/locations';
+
+const groupedLocations = PILOT_LOCATIONS.reduce<Record<string, typeof PILOT_LOCATIONS>>((groups, location) => {
+  (groups[location.countryName] ??= []).push(location);
+  return groups;
+}, {});
+const groups = Object.entries(groupedLocations);
+---
+
+<BaseLayout
+  title="Vitamin D by Location: Monthly Sunlight Estimates"
+  description="Explore transparent monthly vitamin D sunlight estimates for pilot cities in Canada, the United States, the United Kingdom, and Norway."
+>
+  <main class="max-w-5xl mx-auto px-4 py-12">
+    <h1 class="text-4xl font-bold text-gray-900 mb-4">Vitamin D sunlight estimates by location</h1>
+    <p class="text-lg text-gray-600 max-w-3xl mb-10">
+      Location changes the sun's seasonal angle, but it does not create a city-specific vitamin D dose.
+      Each guide below shows the same transparent example scenario, a 12-month model table, and a link
+      that opens the calculator with that city selected.
+    </p>
+
+    {groups.map(([country, locations]) => (
+      <section class="mb-10">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">{country}</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {locations?.map((location) => (
+            <a href={`/vitamin-d-in/${location.slug}`} class="block rounded-xl border border-gray-200 bg-white p-5 hover:border-amber-400 hover:shadow-sm transition-all">
+              <h3 class="font-semibold text-gray-900">{location.displayName}</h3>
+              <p class="text-sm text-gray-500">{location.subdivision}</p>
+              <p class="mt-2 text-sm text-gray-600">Monthly sunlight model and editable calculator preset</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <aside class="rounded-xl bg-blue-50 border border-blue-200 p-5 text-sm text-blue-950">
+      These estimates are educational. They are not measured UV observations, weather forecasts,
+      deficiency prevalence estimates, or supplement prescriptions.
+    </aside>
+  </main>
+</BaseLayout>
