@@ -52,7 +52,7 @@ export default function ResultsPanel({ result }: Props) {
       {/* Main result */}
       <div className="bg-gradient-to-br from-sunshine-50 to-orange-50 rounded-2xl shadow-sm border border-sunshine-200 p-6">
         <h2 className="text-sm font-medium text-sunshine-700 uppercase tracking-wider mb-2">
-          Estimated gap to the age-based RDA
+          Estimated gap to the daily comparison target
         </h2>
         <div className="text-5xl font-extrabold text-sunshine-600 mb-1">
           {supplementNeeded_IU.toLocaleString()} <span className="text-2xl font-semibold">IU</span>
@@ -69,7 +69,7 @@ export default function ResultsPanel({ result }: Props) {
           <p className="text-2xl font-bold text-sky-600">{dailySunVitaminD_IU.toLocaleString()} <span className="text-sm font-normal">IU/day</span></p>
         </div>
         <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-4">
-          <p className="text-xs text-gray-500 mb-1">Age-based RDA</p>
+          <p className="text-xs text-gray-500 mb-1">Daily comparison target</p>
           <p className="text-2xl font-bold text-gray-800">{recommendedIntake_IU.toLocaleString()} <span className="text-sm font-normal">IU/day</span></p>
         </div>
       </div>
@@ -99,7 +99,7 @@ export default function ResultsPanel({ result }: Props) {
 
       {/* Monthly chart */}
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-4">
-        <h3 className="text-sm font-medium text-gray-700 mb-3">Monthly modeled production & gap to RDA</h3>
+        <h3 className="text-sm font-medium text-gray-700 mb-3">Monthly modeled production & gap to target</h3>
         <MonthlyChart data={monthlyProduction} recommended={recommendedIntake_IU} />
       </div>
 
@@ -107,10 +107,11 @@ export default function ResultsPanel({ result }: Props) {
       <div className="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-800">
         <p className="font-semibold mb-1">Medical Disclaimer</p>
         <p>
-          This is an educational model, not a supplement dose. The gap assumes 200 IU/day from food,
-          although actual diet and sunlight production vary. The 2024 Endocrine Society guideline does
-          not define a universal target blood level for healthy people. Ask a qualified clinician about
-          testing or treatment when you have symptoms, risk factors, or a diagnosed deficiency.
+          This is an educational model, not a supplement dose. For adults ages 19–70, the calculator
+          uses a 2,000 IU/day comparison target; the U.S. RDA remains 600 IU/day. Other age groups
+          use their age-based RDA or adequate intake. The gap assumes 200 IU/day from food, although
+          actual diet and sunlight production vary. Ask a qualified clinician about testing or treatment
+          when you have symptoms, risk factors, or a diagnosed deficiency.
         </p>
       </div>
     </div>

@@ -10,7 +10,7 @@ export default function MonthlyChart({ data, recommended }: Props) {
   const chartData = data.map(d => ({
     name: d.monthName.substring(0, 3),
     'From Sun': d.vitaminD_IU,
-    'Gap to RDA': d.supplementNeeded_IU,
+    'Gap to target': d.supplementNeeded_IU,
     'UV Index': d.uvIndex,
   }));
 
@@ -32,7 +32,7 @@ export default function MonthlyChart({ data, recommended }: Props) {
             label={{ value: `Target: ${recommended} IU`, position: 'insideTopRight', fontSize: 10, fill: '#6366f1' }}
           />
           <Bar dataKey="From Sun" stackId="a" fill="#fbbf24" radius={[0, 0, 0, 0]} />
-          <Bar dataKey="Gap to RDA" stackId="a" fill="#0ea5e9" radius={[4, 4, 0, 0]} />
+          <Bar dataKey="Gap to target" stackId="a" fill="#0ea5e9" radius={[4, 4, 0, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </div>

@@ -1,8 +1,9 @@
 /**
  * Vitamin D Supplementation Recommendations
  *
- * Calculates the gap between sun-derived vitamin D and recommended intake,
- * providing an educational comparison with the age-based RDA.
+ * Calculates the gap between sun-derived vitamin D and a daily comparison target.
+ * Adults ages 19-70 use a 2,000 IU educational target; other groups use
+ * their age-based RDA or adequate intake.
  *
  * CITATIONS:
  *
@@ -53,16 +54,14 @@
 import type { AgeGroup } from './types';
 
 /**
- * Recommended Daily Allowance (RDA) for vitamin D by age group.
+ * Daily comparison targets by age group.
  *
- * Based on IOM (2011) RDA values. The legacy `optimal_IU` field is retained
- * for API compatibility but now equals the RDA; the 2024 Endocrine Society
- * guideline no longer endorses a universal 30 ng/mL target for healthy people.
- *
- * We provide a range: minimum (IOM RDA) and optimal (Endocrine Society).
+ * Adults ages 19-70 use a 2,000 IU/day educational target, not the official
+ * RDA of 600 IU/day. Other groups retain their age-based RDA or adequate intake.
+ * The legacy `optimal_IU` field remains an alias for `minimum_IU`.
  */
 export interface RecommendationRange {
-  minimum_IU: number; // IOM RDA — prevents deficiency
+  minimum_IU: number; // Calculator comparison target
   optimal_IU: number; // Deprecated compatibility alias for minimum_IU
   upperLimit_IU: number; // IOM Tolerable Upper Intake Level
   source: string;
@@ -87,20 +86,18 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
       source: 'IOM (2011); Endocrine Society (2011)',
     },
     adult: {
-      // IOM (2011): 600 IU/day RDA for ages 19-50
-      // Endocrine Society (2011): 1500-2000 IU/day for optimal serum levels
-      minimum_IU: 600,
-      optimal_IU: 600,
+      // Educational comparison target; IOM RDA is 600 IU/day for ages 19-50
+      minimum_IU: 2000,
+      optimal_IU: 2000,
       upperLimit_IU: 4000,
-      source: 'IOM (2011); Holick et al. (2011)',
+      source: 'Calculator comparison target; IOM (2011) RDA: 600 IU/day',
     },
     older_adult: {
-      // IOM (2011): 600 IU/day RDA for ages 51-70
-      // Endocrine Society (2011): 1500-2000 IU/day
-      minimum_IU: 600,
-      optimal_IU: 600,
+      // Educational comparison target; IOM RDA is 600 IU/day for ages 51-70
+      minimum_IU: 2000,
+      optimal_IU: 2000,
       upperLimit_IU: 4000,
-      source: 'IOM (2011); Holick et al. (2011)',
+      source: 'Calculator comparison target; IOM (2011) RDA: 600 IU/day',
     },
     elderly: {
       // IOM (2011): 800 IU/day RDA for ages 71+
@@ -128,7 +125,7 @@ export function getRecommendedIntake(ageGroup: AgeGroup): RecommendationRange {
 /**
  * Calculate the supplementation gap.
  *
- * Compares daily vitamin D from sun exposure against the recommended intake
+ * Compares daily vitamin D from sun exposure against the comparison target
  * and returns a mathematical gap. This is not a supplement prescription:
  * dietary intake varies, sunlight production is modeled, and clinical needs
  * cannot be determined from these inputs alone.
