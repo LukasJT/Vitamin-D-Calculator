@@ -118,7 +118,6 @@ const webAppJsonLd = isHome ? {
     <!-- Per-page JSON-LD or extra head elements -->
     <slot name="head" />
 
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6394912562617960" crossorigin="anonymous"></script>
   </head>
   <body class="bg-gray-50 text-gray-900 antialiased min-h-screen flex flex-col">
     <!-- Header Navigation -->
@@ -144,82 +143,14 @@ const webAppJsonLd = isHome ? {
       </nav>
     </header>
 
-    <!-- Adsterra top responsive banner — 728x90 desktop / 468x60 tablet / 320x50 mobile -->
-    <div class="ad-top flex justify-center" style="margin:0.75rem auto;">
-      <div class="ad-lb-728" style="width:728px;height:90px;max-width:100%;">
-        <script is:inline>
-          atOptions = { 'key' : '366c800f3dbd64ea2352ac3338e3e1a2', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };
-        </script>
-        <script is:inline src="https://www.highperformanceformat.com/366c800f3dbd64ea2352ac3338e3e1a2/invoke.js"></script>
-      </div>
-      <div class="ad-lb-468" style="width:468px;height:60px;max-width:100%;">
-        <script is:inline>
-          atOptions = { 'key' : 'c1ae2784baad856c72f3ba1d209deeac', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
-        </script>
-        <script is:inline src="https://www.highperformanceformat.com/c1ae2784baad856c72f3ba1d209deeac/invoke.js"></script>
-      </div>
-      <div class="ad-lb-320" style="width:320px;height:50px;">
-        <script is:inline>
-          atOptions = { 'key' : 'a24ed02f036c8072b93659a97fc59f02', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
-        </script>
-        <script is:inline src="https://www.highperformanceformat.com/a24ed02f036c8072b93659a97fc59f02/invoke.js"></script>
-      </div>
-    </div>
-    <style is:inline>
-      .ad-top .ad-lb-728, .ad-top .ad-lb-468, .ad-top .ad-lb-320 { display: none; }
-      @media (min-width: 1000px) { .ad-top .ad-lb-728 { display: block; } }
-      @media (min-width: 768px) and (max-width: 999px) { .ad-top .ad-lb-468 { display: block; } }
-      @media (max-width: 767px) { .ad-top .ad-lb-320 { display: block; } }
-    </style>
+    <div data-vdc-ad="responsive" class="my-4 flex justify-center"></div>
 
     <!-- Main Content -->
     <div class="flex-1">
       <slot />
 
-      <!-- Adsterra 300x250 medium rectangle before footer (highest single-unit CPM) -->
-      <div class="my-8 flex flex-col items-center">
-        <span class="text-[10px] uppercase tracking-widest text-gray-400 mb-2">Advertisement</span>
-        <div style="width:300px;height:250px;max-width:100%;">
-          <script is:inline>
-            atOptions = { 'key' : '280ba3d2020d58a74ba737022abb777f', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
-          </script>
-          <script is:inline src="https://www.highperformanceformat.com/280ba3d2020d58a74ba737022abb777f/invoke.js"></script>
-        </div>
-      </div>
+      <div data-vdc-ad="rectangle" class="my-8 flex justify-center"></div>
 
-      <!-- Adsterra native banner — blends with content, low friction -->
-      <div class="my-6 max-w-4xl mx-auto px-4">
-        <script is:inline async data-cfasync="false" src="https://pl29574423.effectivecpmnetwork.com/083fb0bffdae6ac46fdda642fdce6530/invoke.js"></script>
-        <div id="container-083fb0bffdae6ac46fdda642fdce6530"></div>
-      </div>
-
-      <!-- Adsterra bottom responsive banner — 728x90 desktop / 468x60 tablet / 320x50 mobile -->
-      <div class="ad-bottom flex justify-center" style="margin:1.5rem auto;">
-        <div class="ad-lb2-728" style="width:728px;height:90px;max-width:100%;">
-          <script is:inline>
-            atOptions = { 'key' : '366c800f3dbd64ea2352ac3338e3e1a2', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };
-          </script>
-          <script is:inline src="https://www.highperformanceformat.com/366c800f3dbd64ea2352ac3338e3e1a2/invoke.js"></script>
-        </div>
-        <div class="ad-lb2-468" style="width:468px;height:60px;max-width:100%;">
-          <script is:inline>
-            atOptions = { 'key' : 'c1ae2784baad856c72f3ba1d209deeac', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
-          </script>
-          <script is:inline src="https://www.highperformanceformat.com/c1ae2784baad856c72f3ba1d209deeac/invoke.js"></script>
-        </div>
-        <div class="ad-lb2-320" style="width:320px;height:50px;">
-          <script is:inline>
-            atOptions = { 'key' : 'a24ed02f036c8072b93659a97fc59f02', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
-          </script>
-          <script is:inline src="https://www.highperformanceformat.com/a24ed02f036c8072b93659a97fc59f02/invoke.js"></script>
-        </div>
-      </div>
-      <style is:inline>
-        .ad-bottom .ad-lb2-728, .ad-bottom .ad-lb2-468, .ad-bottom .ad-lb2-320 { display: none; }
-        @media (min-width: 1000px) { .ad-bottom .ad-lb2-728 { display: block; } }
-        @media (min-width: 768px) and (max-width: 999px) { .ad-bottom .ad-lb2-468 { display: block; } }
-        @media (max-width: 767px) { .ad-bottom .ad-lb2-320 { display: block; } }
-      </style>
     </div>
 
     <!-- Footer -->
@@ -437,7 +368,7 @@ const webAppJsonLd = isHome ? {
     <div id="cookie-consent" class="fixed bottom-0 inset-x-0 bg-gray-900 text-white p-4 z-[9999] shadow-lg" style="display:none;">
       <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <p class="text-sm text-gray-300">
-          We use cookies to improve your experience and serve personalized ads via Google AdSense. By continuing to use this site, you consent to our use of cookies.
+          Choose whether to allow advertising cookies from Google AdSense and Adsterra. Ads load only after you accept.
           <a href="/privacy" class="underline text-amber-400 hover:text-amber-300">Privacy Policy</a>
         </p>
         <div class="flex gap-3 shrink-0">
@@ -461,147 +392,16 @@ const webAppJsonLd = isHome ? {
         document.getElementById('cookie-accept')?.addEventListener('click', function() {
           localStorage.setItem('cookie-consent', 'accepted');
           banner.style.display = 'none';
+          window.dispatchEvent(new Event('vdc-consent-change'));
         });
         document.getElementById('cookie-reject')?.addEventListener('click', function() {
           localStorage.setItem('cookie-consent', 'rejected');
           banner.style.display = 'none';
+          window.dispatchEvent(new Event('vdc-consent-change'));
         });
       })();
     </script>
-  <style is:inline>
-    .adsterra-mobile { display: none; }
-    @media (max-width: 479px) {
-      .adsterra-mobile { display: block; }
-      .adsterra-desktop { display: none; }
-    }
-  </style>
-
-  <!-- Adsterra mobile sticky bottom bar — 320x50, dismissable, mobile only -->
-  <div id="adsterra-sticky-mobile" class="adsterra-mobile" style="position:fixed;bottom:0;left:0;right:0;height:60px;background:#111;z-index:60;display:none;align-items:center;justify-content:center;box-shadow:0 -2px 10px rgba(0,0,0,0.3);padding:5px 0;">
-    <button id="adsterra-sticky-close" aria-label="Close ad" style="position:absolute;top:2px;right:6px;background:rgba(0,0,0,0.5);color:#fff;border:none;width:22px;height:22px;border-radius:50%;font-size:14px;line-height:22px;cursor:pointer;z-index:1;">&times;</button>
-    <div style="width:320px;height:50px;">
-      <script is:inline>
-        atOptions = {
-          'key' : 'a24ed02f036c8072b93659a97fc59f02',
-          'format' : 'iframe',
-          'height' : 50,
-          'width' : 320,
-          'params' : {}
-        };
-      </script>
-      <script is:inline src="https://www.highperformanceformat.com/a24ed02f036c8072b93659a97fc59f02/invoke.js"></script>
-    </div>
-  </div>
-  <style is:inline>
-    @media (max-width: 767px) {
-      #adsterra-sticky-mobile { display: flex !important; }
-      body { padding-bottom: 65px; }
-    }
-  </style>
-  <script is:inline>
-    (function() {
-      var STORAGE_KEY = 'adsterra-sticky-dismissed';
-      var el = document.getElementById('adsterra-sticky-mobile');
-      if (!el) return;
-      // Respect user's dismissal for 24 hours
-      try {
-        var dismissedAt = parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10);
-        if (Date.now() - dismissedAt < 24 * 60 * 60 * 1000) {
-          el.style.display = 'none';
-          document.body.style.paddingBottom = '';
-        }
-      } catch (e) {}
-      var btn = document.getElementById('adsterra-sticky-close');
-      if (btn) {
-        btn.addEventListener('click', function(e) {
-          e.stopPropagation();
-          el.style.display = 'none';
-          document.body.style.paddingBottom = '';
-          try { localStorage.setItem(STORAGE_KEY, String(Date.now())); } catch (e) {}
-        });
-      }
-    })();
-  </script>
-  <!-- Adsterra side skyscrapers — 160x600 on wide viewports, 160x300 on medium -->
-  <aside class="adsterra-skyscraper adsterra-skyscraper-left" aria-hidden="true">
-    <div class="ad-sky-600">
-      <script is:inline>
-        atOptions = {
-          'key' : 'ecdf09ae5e8dbc5c40ebc94bc4c0e0be',
-          'format' : 'iframe',
-          'height' : 600,
-          'width' : 160,
-          'params' : {}
-        };
-      </script>
-      <script is:inline src="https://www.highperformanceformat.com/ecdf09ae5e8dbc5c40ebc94bc4c0e0be/invoke.js"></script>
-    </div>
-    <div class="ad-sky-300">
-      <script is:inline>
-        atOptions = {
-          'key' : '4a78c4d57eeab1f2d40048b11f8cc61a',
-          'format' : 'iframe',
-          'height' : 300,
-          'width' : 160,
-          'params' : {}
-        };
-      </script>
-      <script is:inline src="https://www.highperformanceformat.com/4a78c4d57eeab1f2d40048b11f8cc61a/invoke.js"></script>
-    </div>
-  </aside>
-  <aside class="adsterra-skyscraper adsterra-skyscraper-right" aria-hidden="true">
-    <div class="ad-sky-600">
-      <script is:inline>
-        atOptions = {
-          'key' : 'ecdf09ae5e8dbc5c40ebc94bc4c0e0be',
-          'format' : 'iframe',
-          'height' : 600,
-          'width' : 160,
-          'params' : {}
-        };
-      </script>
-      <script is:inline src="https://www.highperformanceformat.com/ecdf09ae5e8dbc5c40ebc94bc4c0e0be/invoke.js"></script>
-    </div>
-    <div class="ad-sky-300">
-      <script is:inline>
-        atOptions = {
-          'key' : '4a78c4d57eeab1f2d40048b11f8cc61a',
-          'format' : 'iframe',
-          'height' : 300,
-          'width' : 160,
-          'params' : {}
-        };
-      </script>
-      <script is:inline src="https://www.highperformanceformat.com/4a78c4d57eeab1f2d40048b11f8cc61a/invoke.js"></script>
-    </div>
-  </aside>
-  <style is:inline>
-    .adsterra-skyscraper .ad-sky-600, .adsterra-skyscraper .ad-sky-300 { display: none; }
-    @media (min-width: 960px) and (max-width: 1099px) {
-      .adsterra-skyscraper .ad-sky-300 { display: block; }
-    }
-    @media (min-width: 1100px) {
-      .adsterra-skyscraper .ad-sky-600 { display: block; }
-    }
-    .adsterra-skyscraper {
-      position: fixed;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 160px;
-      height: 600px;
-      z-index: 5;
-      display: none;
-    }
-    .adsterra-skyscraper-left { left: 8px; }
-    .adsterra-skyscraper-right { right: 8px; }
-    @media (min-width: 960px) and (max-width: 1099px) {
-      .adsterra-skyscraper { display: block; }
-      body > .flex-1 { padding-left: 184px; padding-right: 184px; }
-    }
-    @media (min-width: 1100px) {
-      .adsterra-skyscraper { display: block; }
-      body > .flex-1 { padding-left: 184px; padding-right: 184px; }
-    }
-  </style>
+  <script is:inline src="/ads.js" defer></script>
+  <style is:inline>[data-vdc-ad][hidden] { display: none !important; }</style>
   </body>
 </html>
