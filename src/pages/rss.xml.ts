@@ -3,6 +3,7 @@ import type { APIRoute } from 'astro';
 // Hand-curated article list. Kept in sync with the sitemap; anything with an
 // article-like URL and a real update cadence belongs here.
 const ARTICLES: { slug: string; title: string; description: string; date: string }[] = [
+  { slug: '/vitamin-d-foods/reference/', title: 'Vitamin D in Foods', description: 'Find USDA vitamin D values, serving sizes and preparation comparisons for 240 foods.', date: '2026-12-09' },
   { slug: '/vitamin-d-guide', title: 'The Complete Guide to Vitamin D', description: 'An in-depth, science-backed guide to vitamin D covering sources, deficiency risks, blood test levels, supplementation, and vitamin D winter.', date: '2026-05-01' },
   { slug: '/how-it-works', title: 'How the Vitamin D Calculator Works — The Science', description: 'The physics and physiology behind our sunlight-to-vitamin-D model.', date: '2026-05-01' },
   { slug: '/vitamin-d-reserves', title: 'Latent Vitamin D Reserves Calculator', description: 'Two-compartment pharmacokinetic model for stored cholecalciferol.', date: '2026-05-01' },
@@ -200,7 +201,7 @@ export const GET: APIRoute = async () => {
   const items = ARTICLES.map((a) => `
     <item>
       <title>${escapeXml(a.title)}</title>
-      <link>${SITE}${a.slug}</link>
+      <link>${SITE}${a.slug.replace(/\/?$/, '/')}</link>
       <guid isPermaLink="true">${SITE}${a.slug}</guid>
       <pubDate>${rfc822(a.date)}</pubDate>
       <description>${escapeXml(a.description)}</description>
