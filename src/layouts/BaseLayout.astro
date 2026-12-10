@@ -9,7 +9,7 @@ interface Props {
   noindex?: boolean;
 }
 
-const SITE_URL = 'https://vitamindcalculator.net';
+const SITE_URL = Astro.site!.origin;
 const SITE_NAME = 'Vitamin D Calculator';
 
 const {
@@ -20,7 +20,7 @@ const {
   noindex = false,
 } = Astro.props;
 
-const canonical = new URL(Astro.url.pathname, SITE_URL).toString().replace(/\/$/, '') || SITE_URL;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImageAbs = new URL(ogImage, SITE_URL).toString();
 
 // Site-wide JSON-LD: WebSite + Organization + (on homepage) WebApplication.

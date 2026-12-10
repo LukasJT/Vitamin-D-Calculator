@@ -5,13 +5,6 @@ Allow: /
 Disallow: /_build/
 Disallow: /api/
 
-# Common crawlers — explicit welcome
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
 # Sitemap
 Sitemap: https://vitamindcalculator.net/sitemap.xml
 

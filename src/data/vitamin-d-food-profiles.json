@@ -1,0 +1,4791 @@
+[
+  {
+    "slug": "sockeye-salmon",
+    "name": "Sockeye salmon",
+    "group": "Fish and shellfish",
+    "note": "Canned sockeye can include bones or be sold boneless. Use the drained weight when the reference entry gives drained solids.",
+    "records": [
+      {
+        "fdcId": 173692,
+        "name": "Fish, salmon, sockeye, cooked, dry heat",
+        "mcgPer100g": 16.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173691,
+        "name": "Fish, salmon, sockeye, raw",
+        "mcgPer100g": 14.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173693,
+        "name": "Fish, salmon, sockeye, canned, drained solids",
+        "mcgPer100g": 21.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "atlantic-salmon",
+    "name": "Atlantic salmon",
+    "group": "Fish and shellfish",
+    "note": "These records describe farmed Atlantic salmon. Use the sockeye or coho profiles if your package names one of those species.",
+    "records": [
+      {
+        "fdcId": 175168,
+        "name": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+        "mcgPer100g": 13.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175167,
+        "name": "Fish, salmon, Atlantic, farmed, raw",
+        "mcgPer100g": 11.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "pink-salmon",
+    "name": "Pink salmon",
+    "group": "Fish and shellfish",
+    "note": "Pink salmon is sold fresh and in tins. The canned-with-bones and skinless boneless entries let you compare the style you actually buy.",
+    "records": [
+      {
+        "fdcId": 175175,
+        "name": "Fish, salmon, pink, canned, drained solids",
+        "mcgPer100g": 14.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 172001,
+        "name": "Fish, salmon, pink, cooked, dry heat",
+        "mcgPer100g": 13.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173724,
+        "name": "Fish, Salmon, pink, canned, drained solids, without skin and bones",
+        "mcgPer100g": 14.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "coho-salmon",
+    "name": "Coho salmon",
+    "group": "Fish and shellfish",
+    "note": "The records describe wild coho. Compare raw and cooked portions at their actual weights if you measure before and after cooking.",
+    "records": [
+      {
+        "fdcId": 173719,
+        "name": "Fish, salmon, coho, wild, cooked, dry heat",
+        "mcgPer100g": 11.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175136,
+        "name": "Fish, salmon, coho, wild, raw",
+        "mcgPer100g": 9.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "chum-salmon",
+    "name": "Chum salmon",
+    "group": "Fish and shellfish",
+    "note": "Chum is also marketed as keta. This USDA record includes the soft bones in a drained canned portion.",
+    "records": [
+      {
+        "fdcId": 175135,
+        "name": "Fish, salmon, chum, canned, drained solids with bone",
+        "mcgPer100g": 9.6,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "smoked-chinook-salmon",
+    "name": "Smoked Chinook salmon",
+    "group": "Fish and shellfish",
+    "note": "Thin slices are often served in smaller portions than a fresh fillet. Weigh the slices you use before applying the per-100 g value.",
+    "records": [
+      {
+        "fdcId": 173687,
+        "name": "Fish, salmon, chinook, smoked",
+        "mcgPer100g": 17.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 167647,
+        "name": "Fish, salmon, king, with skin, kippered, (Alaska Native)",
+        "mcgPer100g": 1.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "rainbow-trout",
+    "name": "Rainbow trout",
+    "group": "Fish and shellfish",
+    "note": "The cooked entry describes farmed rainbow trout. A mixed-species trout record is included to show why the word trout alone is an imprecise match.",
+    "records": [
+      {
+        "fdcId": 173718,
+        "name": "Fish, trout, rainbow, farmed, cooked, dry heat",
+        "mcgPer100g": 19.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173717,
+        "name": "Fish, trout, rainbow, farmed, raw",
+        "mcgPer100g": 15.9,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175153,
+        "name": "Fish, trout, mixed species, raw",
+        "mcgPer100g": 3.9,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "atlantic-mackerel",
+    "name": "Atlantic mackerel",
+    "group": "Fish and shellfish",
+    "note": "Atlantic mackerel is a separate species from king mackerel and from canned jack mackerel. Match the species name on the package.",
+    "records": [
+      {
+        "fdcId": 175119,
+        "name": "Fish, mackerel, Atlantic, raw",
+        "mcgPer100g": 16.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "jack-mackerel",
+    "name": "Jack mackerel",
+    "group": "Fish and shellfish",
+    "note": "A canned jack mackerel value uses drained solids. The cooked comparison is a mixed Pacific and jack mackerel entry.",
+    "records": [
+      {
+        "fdcId": 175121,
+        "name": "Fish, mackerel, jack, canned, drained solids",
+        "mcgPer100g": 7.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171994,
+        "name": "Fish, mackerel, Pacific and jack, mixed species, cooked, dry heat",
+        "mcgPer100g": 11.4,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "spanish-mackerel",
+    "name": "Spanish mackerel",
+    "group": "Fish and shellfish",
+    "note": "The value describes raw Spanish mackerel. Use raw weight for this estimate if you weigh portions before cooking.",
+    "records": [
+      {
+        "fdcId": 173673,
+        "name": "Fish, mackerel, spanish, raw",
+        "mcgPer100g": 7.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "salted-mackerel",
+    "name": "Salted mackerel",
+    "group": "Fish and shellfish",
+    "note": "Water loss during salting changes the amount of fish in 100 g. If you soak or rinse the fish, the weight basis may differ from this dried or salted product.",
+    "records": [
+      {
+        "fdcId": 168149,
+        "name": "Fish, mackerel, salted",
+        "mcgPer100g": 25.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "sardines",
+    "name": "Sardines",
+    "group": "Fish and shellfish",
+    "note": "Compare sardines packed in oil and tomato sauce by the weight of drained sardines. These records include edible bones.",
+    "records": [
+      {
+        "fdcId": 175139,
+        "name": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+        "mcgPer100g": 4.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175140,
+        "name": "Fish, sardine, Pacific, canned in tomato sauce, drained solids with bone",
+        "mcgPer100g": 4.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "atlantic-herring",
+    "name": "Atlantic herring",
+    "group": "Fish and shellfish",
+    "note": "Pickled, kippered and dry-heat preparations are separate USDA records. Use the preparation that matches the plate.",
+    "records": [
+      {
+        "fdcId": 175117,
+        "name": "Fish, herring, Atlantic, cooked, dry heat",
+        "mcgPer100g": 5.4,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175118,
+        "name": "Fish, herring, Atlantic, pickled",
+        "mcgPer100g": 2.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173668,
+        "name": "Fish, herring, Atlantic, kippered",
+        "mcgPer100g": 2.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175116,
+        "name": "Fish, herring, Atlantic, raw",
+        "mcgPer100g": 4.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "light-tuna",
+    "name": "Light tuna",
+    "group": "Fish and shellfish",
+    "note": "Both canned entries describe drained fish. Oil-packed and water-packed light tuna have different source values.",
+    "records": [
+      {
+        "fdcId": 173709,
+        "name": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 1.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173708,
+        "name": "Fish, tuna, light, canned in oil, drained solids",
+        "mcgPer100g": 6.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "albacore-tuna",
+    "name": "Albacore tuna",
+    "group": "Fish and shellfish",
+    "note": "White canned tuna usually means albacore in the U.S. This entry uses the drained portion of water-packed tuna.",
+    "records": [
+      {
+        "fdcId": 175158,
+        "name": "Fish, tuna, white, canned in water, drained solids",
+        "mcgPer100g": 2.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "yellowfin-tuna",
+    "name": "Yellowfin tuna",
+    "group": "Fish and shellfish",
+    "note": "The cooked yellowfin entry is for fresh fish prepared with dry heat. Sushi and raw portions use the raw record.",
+    "records": [
+      {
+        "fdcId": 172006,
+        "name": "Fish, tuna, yellowfin, fresh, cooked, dry heat",
+        "mcgPer100g": 2.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175159,
+        "name": "Fish, tuna, fresh, yellowfin, raw",
+        "mcgPer100g": 1.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "bluefin-tuna",
+    "name": "Bluefin tuna",
+    "group": "Fish and shellfish",
+    "note": "This is a raw bluefin estimate. A portion cut for sashimi can be weighed directly and scaled from the per-100 g figure.",
+    "records": [
+      {
+        "fdcId": 173706,
+        "name": "Fish, tuna, fresh, bluefin, raw",
+        "mcgPer100g": 5.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "atlantic-cod",
+    "name": "Atlantic cod",
+    "group": "Fish and shellfish",
+    "note": "A dry-heat fillet, canned cod and salted dried cod each have separate entries. Cod liver oil is tracked in its own profile.",
+    "records": [
+      {
+        "fdcId": 171956,
+        "name": "Fish, cod, Atlantic, cooked, dry heat",
+        "mcgPer100g": 1.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171955,
+        "name": "Fish, cod, Atlantic, raw",
+        "mcgPer100g": 0.9,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174189,
+        "name": "Fish, cod, Atlantic, canned, solids and liquid",
+        "mcgPer100g": 1.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174190,
+        "name": "Fish, cod, Atlantic, dried and salted",
+        "mcgPer100g": 4.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "pacific-cod",
+    "name": "Pacific cod",
+    "group": "Fish and shellfish",
+    "note": "The cooked reference may include additives used to retain moisture. If your package lists a different preparation, expect the figure to be approximate.",
+    "records": [
+      {
+        "fdcId": 171990,
+        "name": "Fish, cod, Pacific, cooked, dry heat (may contain additives to retain moisture)",
+        "mcgPer100g": 0.6,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174191,
+        "name": "Fish, cod, Pacific, raw (may have been previously frozen)",
+        "mcgPer100g": 0.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "haddock",
+    "name": "Haddock",
+    "group": "Fish and shellfish",
+    "note": "Smoked haddock and plain cooked haddock are listed separately. Compare the records at equal weights when choosing an estimate.",
+    "records": [
+      {
+        "fdcId": 174198,
+        "name": "Fish, haddock, cooked, dry heat",
+        "mcgPer100g": 0.6,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171964,
+        "name": "Fish, haddock, raw",
+        "mcgPer100g": 0.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174199,
+        "name": "Fish, haddock, smoked",
+        "mcgPer100g": 0.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "halibut",
+    "name": "Halibut",
+    "group": "Fish and shellfish",
+    "note": "Greenland halibut carries a separate USDA name and nutrient value. The primary cooked entry covers Atlantic and Pacific halibut.",
+    "records": [
+      {
+        "fdcId": 174201,
+        "name": "Fish, halibut, Atlantic and Pacific, cooked, dry heat",
+        "mcgPer100g": 5.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174200,
+        "name": "Fish, halibut, Atlantic and Pacific, raw",
+        "mcgPer100g": 4.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171965,
+        "name": "Fish, halibut, Greenland, raw",
+        "mcgPer100g": 27.4,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "alaska-pollock",
+    "name": "Alaska pollock",
+    "group": "Fish and shellfish",
+    "note": "Pollock appears in fillets and breaded seafood products. The Alaska pollock values here describe fish flesh. A breaded item has a different composition.",
+    "records": [
+      {
+        "fdcId": 173681,
+        "name": "Fish, pollock, Alaska, cooked, dry heat (may contain additives to retain moisture)",
+        "mcgPer100g": 1.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175130,
+        "name": "Fish, pollock, Alaska, raw (may contain additives to retain moisture)",
+        "mcgPer100g": 0.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175129,
+        "name": "Fish, pollock, Atlantic, raw",
+        "mcgPer100g": 1.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "tilapia",
+    "name": "Tilapia",
+    "group": "Fish and shellfish",
+    "note": "Choose between the raw fillet and cooked dry-heat record based on when you weighed the fish.",
+    "records": [
+      {
+        "fdcId": 175177,
+        "name": "Fish, tilapia, cooked, dry heat",
+        "mcgPer100g": 3.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175176,
+        "name": "Fish, tilapia, raw",
+        "mcgPer100g": 3.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "channel-catfish",
+    "name": "Channel catfish",
+    "group": "Fish and shellfish",
+    "note": "The farmed and wild channel catfish samples differ considerably. Check the source on the package before choosing the row.",
+    "records": [
+      {
+        "fdcId": 175166,
+        "name": "Fish, catfish, channel, farmed, cooked, dry heat",
+        "mcgPer100g": 0.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175165,
+        "name": "Fish, catfish, channel, farmed, raw",
+        "mcgPer100g": 0.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174186,
+        "name": "Fish, catfish, channel, wild, raw",
+        "mcgPer100g": 12.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "flatfish-flounder-and-sole",
+    "name": "Flatfish (flounder and sole)",
+    "group": "Fish and shellfish",
+    "note": "The flounder and sole records combine species. Use them as a reference when your fishmonger labels the fillet as either one without further detail.",
+    "records": [
+      {
+        "fdcId": 174197,
+        "name": "Fish, flatfish (flounder and sole species), cooked, dry heat",
+        "mcgPer100g": 3.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174196,
+        "name": "Fish, flatfish (flounder and sole species), raw",
+        "mcgPer100g": 2.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "rockfish",
+    "name": "Rockfish",
+    "group": "Fish and shellfish",
+    "note": "These entries combine Pacific rockfish species. A fillet labeled ocean perch can have a separate Atlantic record.",
+    "records": [
+      {
+        "fdcId": 175131,
+        "name": "Fish, rockfish, Pacific, mixed species, cooked, dry heat",
+        "mcgPer100g": 4.6,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173684,
+        "name": "Fish, rockfish, Pacific, mixed species, raw",
+        "mcgPer100g": 3.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "ocean-perch",
+    "name": "Ocean perch",
+    "group": "Fish and shellfish",
+    "note": "Atlantic ocean perch and freshwater perch are listed separately by USDA. The cooked weight refers to dry-heat preparation.",
+    "records": [
+      {
+        "fdcId": 175126,
+        "name": "Fish, ocean perch, Atlantic, cooked, dry heat",
+        "mcgPer100g": 1.4,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175125,
+        "name": "Fish, ocean perch, Atlantic, raw",
+        "mcgPer100g": 1.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "freshwater-perch",
+    "name": "Freshwater perch",
+    "group": "Fish and shellfish",
+    "note": "The reference mixes perch species and reports raw weight. Fish caught from one lake can differ from this reference sample.",
+    "records": [
+      {
+        "fdcId": 173678,
+        "name": "Fish, perch, mixed species, raw",
+        "mcgPer100g": 3.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "northern-pike",
+    "name": "Northern pike",
+    "group": "Fish and shellfish",
+    "note": "The entry uses raw northern pike flesh. For a bone-in portion, base the estimate on the edible fish weight.",
+    "records": [
+      {
+        "fdcId": 173680,
+        "name": "Fish, pike, northern, raw",
+        "mcgPer100g": 2.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "carp",
+    "name": "Carp",
+    "group": "Fish and shellfish",
+    "note": "Carp is sold whole as well as in cuts. Calculate from the portion of raw fish represented by the nutrient record.",
+    "records": [
+      {
+        "fdcId": 171952,
+        "name": "Fish, carp, raw",
+        "mcgPer100g": 24.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "smoked-cisco",
+    "name": "Smoked cisco",
+    "group": "Fish and shellfish",
+    "note": "Cisco can be sold as smoked lake herring. Use the smoked fish weight and check the species if the label says only herring.",
+    "records": [
+      {
+        "fdcId": 171954,
+        "name": "Fish, cisco, smoked",
+        "mcgPer100g": 13.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "whitefish",
+    "name": "Whitefish",
+    "group": "Fish and shellfish",
+    "note": "Raw whitefish and smoked whitefish are separate records. Use the smoked comparison for a deli portion sold ready to eat.",
+    "records": [
+      {
+        "fdcId": 173712,
+        "name": "Fish, whitefish, mixed species, smoked",
+        "mcgPer100g": 12.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173711,
+        "name": "Fish, whitefish, mixed species, raw",
+        "mcgPer100g": 12.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "florida-pompano",
+    "name": "Florida pompano",
+    "group": "Fish and shellfish",
+    "note": "The record refers to Florida pompano. Other fish sold under a pompano name may have different values.",
+    "records": [
+      {
+        "fdcId": 173682,
+        "name": "Fish, pompano, florida, raw",
+        "mcgPer100g": 11.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "american-shad",
+    "name": "American shad",
+    "group": "Fish and shellfish",
+    "note": "Shad flesh and shad roe are different foods. This record covers raw fish flesh.",
+    "records": [
+      {
+        "fdcId": 173696,
+        "name": "Fish, shad, american, raw",
+        "mcgPer100g": 4.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "snapper",
+    "name": "Snapper",
+    "group": "Fish and shellfish",
+    "note": "The USDA record combines snapper species. For a labeled red snapper fillet, treat it as an estimate for the broader group.",
+    "records": [
+      {
+        "fdcId": 173698,
+        "name": "Fish, snapper, mixed species, raw",
+        "mcgPer100g": 10.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "sturgeon",
+    "name": "Sturgeon",
+    "group": "Fish and shellfish",
+    "note": "The records describe sturgeon flesh. Caviar and other roe have their own profiles and serving weights.",
+    "records": [
+      {
+        "fdcId": 175148,
+        "name": "Fish, sturgeon, mixed species, cooked, dry heat",
+        "mcgPer100g": 12.9,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 175149,
+        "name": "Fish, sturgeon, mixed species, smoked",
+        "mcgPer100g": 16.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173701,
+        "name": "Fish, sturgeon, mixed species, raw",
+        "mcgPer100g": 10.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "swordfish",
+    "name": "Swordfish",
+    "group": "Fish and shellfish",
+    "note": "The dry-heat entry is appropriate for cooked steak weight. Compare fish values by the same portion weight.",
+    "records": [
+      {
+        "fdcId": 173704,
+        "name": "Fish, swordfish, cooked, dry heat",
+        "mcgPer100g": 16.6,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173703,
+        "name": "Fish, swordfish, raw",
+        "mcgPer100g": 13.9,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "sea-bass",
+    "name": "Sea bass",
+    "group": "Fish and shellfish",
+    "note": "The raw sea bass record covers mixed species. A store label that says Chilean sea bass refers to a different fish.",
+    "records": [
+      {
+        "fdcId": 175142,
+        "name": "Fish, sea bass, mixed species, raw",
+        "mcgPer100g": 5.6,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "striped-mullet",
+    "name": "Striped mullet",
+    "group": "Fish and shellfish",
+    "note": "The USDA value covers raw striped mullet flesh. Roe sold under the mullet name has a different composition.",
+    "records": [
+      {
+        "fdcId": 175123,
+        "name": "Fish, mullet, striped, raw",
+        "mcgPer100g": 1.5,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "rainbow-smelt",
+    "name": "Rainbow smelt",
+    "group": "Fish and shellfish",
+    "note": "A raw rainbow smelt portion can contain several small fish. Use the combined edible weight for the serving estimate.",
+    "records": [
+      {
+        "fdcId": 175146,
+        "name": "Fish, smelt, rainbow, raw",
+        "mcgPer100g": 0.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "whiting",
+    "name": "Whiting",
+    "group": "Fish and shellfish",
+    "note": "Dry-heat and raw mixed-whiting values allow you to estimate from either cooking stage.",
+    "records": [
+      {
+        "fdcId": 175161,
+        "name": "Fish, whiting, mixed species, cooked, dry heat",
+        "mcgPer100g": 1.8,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 173713,
+        "name": "Fish, whiting, mixed species, raw",
+        "mcgPer100g": 1.4,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "anchovies",
+    "name": "Anchovies",
+    "group": "Fish and shellfish",
+    "note": "Anchovies are often used by the fillet as a seasoning. A tablespoon-sized amount contributes far less than the per-100 g column might suggest.",
+    "records": [
+      {
+        "fdcId": 174183,
+        "name": "Fish, anchovy, european, canned in oil, drained solids",
+        "mcgPer100g": 1.7,
+        "portion": "1 anchovy",
+        "portionGrams": 4.0
+      }
+    ]
+  },
+  {
+    "slug": "eel",
+    "name": "Eel",
+    "group": "Fish and shellfish",
+    "note": "The mixed-species entry is for raw eel. A sweetened or glazed eel dish includes ingredients outside this reference.",
+    "records": [
+      {
+        "fdcId": 174193,
+        "name": "Fish, eel, mixed species, raw",
+        "mcgPer100g": 23.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "fish-roe",
+    "name": "Fish roe",
+    "group": "Fish and shellfish",
+    "note": "The value covers raw roe from mixed fish species. Compare with caviar if you are logging a salted garnish.",
+    "records": [
+      {
+        "fdcId": 175132,
+        "name": "Fish, roe, mixed species, raw",
+        "mcgPer100g": 12.1,
+        "portion": "1 tbsp",
+        "portionGrams": 14.0
+      }
+    ]
+  },
+  {
+    "slug": "caviar",
+    "name": "Caviar",
+    "group": "Fish and shellfish",
+    "note": "A garnish is often measured by the tablespoon. The per-serving value is the better comparison for a small spoonful of caviar.",
+    "records": [
+      {
+        "fdcId": 174188,
+        "name": "Fish, caviar, black and red, granular",
+        "mcgPer100g": 2.9,
+        "portion": "1 tbsp",
+        "portionGrams": 16.0
+      }
+    ]
+  },
+  {
+    "slug": "shrimp",
+    "name": "Shrimp",
+    "group": "Fish and shellfish",
+    "note": "The reference distinguishes moist-heat, breaded and canned shrimp. Use the edible shrimp weight after removing shells.",
+    "records": [
+      {
+        "fdcId": 171971,
+        "name": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",
+        "mcgPer100g": 0.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171970,
+        "name": "Crustaceans, shrimp, mixed species, cooked, breaded and fried",
+        "mcgPer100g": 0.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171972,
+        "name": "Crustaceans, shrimp, mixed species, canned",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "blue-crab",
+    "name": "Blue crab",
+    "group": "Fish and shellfish",
+    "note": "The entry covers canned blue crab. For whole crab, the shell weight should be left out of any comparison by grams.",
+    "records": [
+      {
+        "fdcId": 171966,
+        "name": "Crustaceans, crab, blue, canned",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "clams",
+    "name": "Clams",
+    "group": "Fish and shellfish",
+    "note": "The canned clam entry refers to drained solids. Clam juice and chowder require their own label or recipe calculation.",
+    "records": [
+      {
+        "fdcId": 171976,
+        "name": "Mollusks, clam, mixed species, canned, drained solids",
+        "mcgPer100g": 0.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "oysters",
+    "name": "Oysters",
+    "group": "Fish and shellfish",
+    "note": "The records are for Eastern oysters. Use shucked meat for a comparison by grams and keep canned and fresh products separate.",
+    "records": [
+      {
+        "fdcId": 171980,
+        "name": "Mollusks, oyster, eastern, wild, cooked, moist heat",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171978,
+        "name": "Mollusks, oyster, eastern, wild, raw",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 171981,
+        "name": "Mollusks, oyster, eastern, canned",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "scallops",
+    "name": "Scallops",
+    "group": "Fish and shellfish",
+    "note": "The USDA sample combines steamed bay and sea scallops. Count and size vary, so grams make portions easier to compare.",
+    "records": [
+      {
+        "fdcId": 167742,
+        "name": "Mollusks, scallop, (bay and sea), cooked, steamed",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "northern-lobster",
+    "name": "Northern lobster",
+    "group": "Fish and shellfish",
+    "note": "The records are for northern lobster, also called American lobster. Use edible meat, excluding shell.",
+    "records": [
+      {
+        "fdcId": 174209,
+        "name": "Crustaceans, lobster, northern, cooked, moist heat",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174208,
+        "name": "Crustaceans, lobster, northern, raw",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "crayfish",
+    "name": "Crayfish",
+    "group": "Fish and shellfish",
+    "note": "The records cover mixed wild crayfish species. Compare the edible portion after peeling rather than the full shell-on weight.",
+    "records": [
+      {
+        "fdcId": 174207,
+        "name": "Crustaceans, crayfish, mixed species, wild, cooked, moist heat",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174206,
+        "name": "Crustaceans, crayfish, mixed species, wild, raw",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "blue-mussels",
+    "name": "Blue mussels",
+    "group": "Fish and shellfish",
+    "note": "The figure is for raw blue mussel meat on the USDA weight basis. Shell-on weight would overstate the edible portion.",
+    "records": [
+      {
+        "fdcId": 174216,
+        "name": "Mollusks, mussel, blue, raw",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "octopus",
+    "name": "Octopus",
+    "group": "Fish and shellfish",
+    "note": "Choose the moist-heat record for a plainly cooked portion. Marinade or sauce changes the portion's overall composition.",
+    "records": [
+      {
+        "fdcId": 174249,
+        "name": "Mollusks, octopus, common, cooked, moist heat",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 174218,
+        "name": "Mollusks, octopus, common, raw",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "squid",
+    "name": "Squid",
+    "group": "Fish and shellfish",
+    "note": "The plain raw value does not describe battered calamari. Use a separate record or label for a breaded product.",
+    "records": [
+      {
+        "fdcId": 174223,
+        "name": "Mollusks, squid, mixed species, raw",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "fish-sticks",
+    "name": "Fish sticks",
+    "group": "Fish and shellfish",
+    "note": "The frozen prepared fish-stick record includes its coating. A plain fillet value would give a different estimate for the same total weight.",
+    "records": [
+      {
+        "fdcId": 174195,
+        "name": "Fish, fish sticks, frozen, prepared",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "whole-milk",
+    "name": "Whole milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Compare whole milk with and without added vitamin D. Fat percentage alone does not identify fortification.",
+    "records": [
+      {
+        "fdcId": 171265,
+        "name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+        "mcgPer100g": 1.3,
+        "portion": "1 cup",
+        "portionGrams": 244.0
+      },
+      {
+        "fdcId": 172217,
+        "name": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+        "mcgPer100g": 0.1,
+        "portion": "1 cup",
+        "portionGrams": 244.0
+      }
+    ]
+  },
+  {
+    "slug": "2-percent-milk",
+    "name": "2% milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Both reference drinks have 2% milk fat. The key label difference for vitamin D is whether the manufacturer added it.",
+    "records": [
+      {
+        "fdcId": 171267,
+        "name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup",
+        "portionGrams": 244.0
+      },
+      {
+        "fdcId": 172205,
+        "name": "Milk, reduced fat, fluid, 2% milkfat, without added vitamin A and vitamin D",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 246.0
+      }
+    ]
+  },
+  {
+    "slug": "1-percent-milk",
+    "name": "1% milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "The USDA entries are fortified. If you buy a different brand, use the vitamin D amount per cup shown on its carton.",
+    "records": [
+      {
+        "fdcId": 170872,
+        "name": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup",
+        "portionGrams": 244.0
+      },
+      {
+        "fdcId": 170873,
+        "name": "Milk, lowfat, fluid, 1% milkfat, with added nonfat milk solids, vitamin A and vitamin D",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 245.0
+      }
+    ]
+  },
+  {
+    "slug": "skim-milk",
+    "name": "Skim milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "The listed skim milk entries contain vitamin D despite having little or no fat. Check for added vitamin D on the specific carton.",
+    "records": [
+      {
+        "fdcId": 171269,
+        "name": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 169868,
+        "name": "Milk, fluid, nonfat, calcium fortified (fat free or skim)",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup",
+        "portionGrams": 247.0
+      }
+    ]
+  },
+  {
+    "slug": "chocolate-milk",
+    "name": "Chocolate milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "These chocolate milk records differ in fat content. They all specify added vitamin D, which matters more for the comparison than the chocolate flavor.",
+    "records": [
+      {
+        "fdcId": 170879,
+        "name": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+        "mcgPer100g": 1.3,
+        "portion": "1 cup",
+        "portionGrams": 250.0
+      },
+      {
+        "fdcId": 170880,
+        "name": "Milk, chocolate, fluid, commercial, reduced fat, with added vitamin A and vitamin D",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup",
+        "portionGrams": 250.0
+      },
+      {
+        "fdcId": 170881,
+        "name": "Milk, chocolate, lowfat, with added vitamin A and vitamin D",
+        "mcgPer100g": 1.1,
+        "portion": "1 cup",
+        "portionGrams": 250.0
+      },
+      {
+        "fdcId": 171303,
+        "name": "Milk, chocolate, fat free, with added vitamin A and vitamin D",
+        "mcgPer100g": 1.1,
+        "portion": "1 cup",
+        "portionGrams": 250.0
+      }
+    ]
+  },
+  {
+    "slug": "goat-milk",
+    "name": "Goat milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "This goat milk reference includes added vitamin D. A local dairy or imported carton may be formulated differently.",
+    "records": [
+      {
+        "fdcId": 171278,
+        "name": "Milk, goat, fluid, with added vitamin D",
+        "mcgPer100g": 1.3,
+        "portion": "1 cup",
+        "portionGrams": 244.0
+      }
+    ]
+  },
+  {
+    "slug": "buttermilk",
+    "name": "Buttermilk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Fluid cultured buttermilk and dried buttermilk powder require separate weights and conversions. Use a powder entry for the dry ingredient.",
+    "records": [
+      {
+        "fdcId": 170874,
+        "name": "Milk, buttermilk, fluid, cultured, lowfat",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 172225,
+        "name": "Milk, buttermilk, fluid, whole",
+        "mcgPer100g": 1.3,
+        "portion": "1 cup",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 171274,
+        "name": "Milk, buttermilk, dried",
+        "mcgPer100g": 0.5,
+        "portion": "1 cup",
+        "portionGrams": 120.0
+      }
+    ]
+  },
+  {
+    "slug": "powdered-milk",
+    "name": "Powdered milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "These values are for the dry powder. For reconstituted milk, use the grams of powder actually used or the prepared-serving label.",
+    "records": [
+      {
+        "fdcId": 172195,
+        "name": "Milk, dry, nonfat, regular, with added vitamin A and vitamin D",
+        "mcgPer100g": 11.0,
+        "portion": "1 cup",
+        "portionGrams": 120.0
+      },
+      {
+        "fdcId": 170876,
+        "name": "Milk, dry, whole, with added vitamin D",
+        "mcgPer100g": 10.5,
+        "portion": "1 cup",
+        "portionGrams": 128.0
+      },
+      {
+        "fdcId": 170877,
+        "name": "Milk, dry, nonfat, regular, without added vitamin A and vitamin D",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 120.0
+      }
+    ]
+  },
+  {
+    "slug": "evaporated-milk",
+    "name": "Evaporated milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "These estimates apply to the concentrated contents of the can. Diluting evaporated milk spreads its vitamin D across a larger volume.",
+    "records": [
+      {
+        "fdcId": 171276,
+        "name": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+        "mcgPer100g": 2.0,
+        "portion": "1 cup",
+        "portionGrams": 252.0
+      },
+      {
+        "fdcId": 170878,
+        "name": "Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",
+        "mcgPer100g": 2.0,
+        "portion": "1 cup",
+        "portionGrams": 256.0
+      },
+      {
+        "fdcId": 171302,
+        "name": "Milk, evaporated, 2% fat, with added vitamin A and vitamin D",
+        "mcgPer100g": 4.0,
+        "portion": "1 cup",
+        "portionGrams": 252.0
+      }
+    ]
+  },
+  {
+    "slug": "sweetened-condensed-milk",
+    "name": "Sweetened condensed milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "A tablespoon is often a more useful measure than a cup for this concentrated ingredient. Do not substitute the evaporated milk entry.",
+    "records": [
+      {
+        "fdcId": 171275,
+        "name": "Milk, canned, condensed, sweetened",
+        "mcgPer100g": 0.2,
+        "portion": "1 fl oz",
+        "portionGrams": 38.2
+      }
+    ]
+  },
+  {
+    "slug": "greek-yogurt",
+    "name": "Greek yogurt",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Plain and flavored Greek yogurt can differ in vitamin D. Compare the amount on the tub per 100 g when serving sizes differ.",
+    "records": [
+      {
+        "fdcId": 170894,
+        "name": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 container",
+        "portionGrams": 170.0
+      },
+      {
+        "fdcId": 171304,
+        "name": "Yogurt, Greek, plain, whole milk",
+        "mcgPer100g": 0.0
+      },
+      {
+        "fdcId": 170901,
+        "name": "Yogurt, Greek, strawberry, nonfat",
+        "mcgPer100g": 1.0,
+        "portion": "1 container (5.3 oz)",
+        "portionGrams": 150.0
+      },
+      {
+        "fdcId": 170902,
+        "name": "Yogurt, Greek, vanilla, nonfat",
+        "mcgPer100g": 0.9,
+        "portion": "1 container (5.3 oz)",
+        "portionGrams": 150.0
+      }
+    ]
+  },
+  {
+    "slug": "plain-yogurt",
+    "name": "Plain yogurt",
+    "group": "Milk, yogurt and alternatives",
+    "note": "These plain reference foods span several fat levels. A plain product sold with added vitamin D should be logged from its label.",
+    "records": [
+      {
+        "fdcId": 171284,
+        "name": "Yogurt, plain, whole milk",
+        "mcgPer100g": 0.1,
+        "portion": "1 cup (8 fl oz)",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 170886,
+        "name": "Yogurt, plain, low fat",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup (8 fl oz)",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 170887,
+        "name": "Yogurt, plain, skim milk",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup (8 fl oz)",
+        "portionGrams": 245.0
+      }
+    ]
+  },
+  {
+    "slug": "fortified-yogurt",
+    "name": "Fortified yogurt",
+    "group": "Milk, yogurt and alternatives",
+    "note": "The USDA has entries for fortified flavored yogurts. Compare them by the weight in the container and check whether your product lists vitamin D.",
+    "records": [
+      {
+        "fdcId": 172219,
+        "name": "Yogurt, vanilla, low fat, fortified with vitamin D",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup (8 fl oz)",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 172218,
+        "name": "Yogurt, fruit, lowfat, with low calorie sweetener, fortified with vitamin D",
+        "mcgPer100g": 1.3,
+        "portion": "1 cup (8 fl oz)",
+        "portionGrams": 245.0
+      },
+      {
+        "fdcId": 172220,
+        "name": "Yogurt, vanilla or lemon flavor, nonfat milk, sweetened with low-calorie sweetener, fortified with vitamin D",
+        "mcgPer100g": 1.2,
+        "portion": "1 container (6 oz)",
+        "portionGrams": 170.0
+      },
+      {
+        "fdcId": 172221,
+        "name": "Yogurt, chocolate, nonfat milk, fortified with vitamin D",
+        "mcgPer100g": 1.2,
+        "portion": "1 container (6 oz)",
+        "portionGrams": 170.0
+      }
+    ]
+  },
+  {
+    "slug": "frozen-yogurt",
+    "name": "Frozen yogurt",
+    "group": "Milk, yogurt and alternatives",
+    "note": "A frozen dessert can have a different nutrient profile from yogurt sold in refrigerated cups. Use the frozen product's label when available.",
+    "records": [
+      {
+        "fdcId": 170908,
+        "name": "Yogurt, frozen, flavors other than chocolate, lowfat",
+        "mcgPer100g": 0.0
+      }
+    ]
+  },
+  {
+    "slug": "kefir",
+    "name": "Kefir",
+    "group": "Milk, yogurt and alternatives",
+    "note": "The records describe historical branded low-fat kefir samples. Use a current bottle label to check whether the product still matches.",
+    "records": [
+      {
+        "fdcId": 170904,
+        "name": "Kefir, lowfat, plain, LIFEWAY",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 243.0
+      },
+      {
+        "fdcId": 171301,
+        "name": "Kefir, lowfat, strawberry, LIFEWAY",
+        "mcgPer100g": 1.1,
+        "portion": "1 cup",
+        "portionGrams": 247.0
+      }
+    ]
+  },
+  {
+    "slug": "soy-milk",
+    "name": "Soy milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Many soy drinks are fortified but some are not. The fortified and unfortified entries show why reading the carton matters.",
+    "records": [
+      {
+        "fdcId": 172456,
+        "name": "Soymilk, original and vanilla, with added calcium, vitamins A and D",
+        "mcgPer100g": 1.1,
+        "portion": "1 cup",
+        "portionGrams": 243.0
+      },
+      {
+        "fdcId": 172446,
+        "name": "Soymilk, original and vanilla, unfortified",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 243.0
+      },
+      {
+        "fdcId": 175215,
+        "name": "Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D",
+        "mcgPer100g": 1.2,
+        "portion": "1 cup",
+        "portionGrams": 243.0
+      }
+    ]
+  },
+  {
+    "slug": "almond-milk",
+    "name": "Almond milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "For carton almond drinks, check the listed micrograms per cup. Sweetened and unsweetened versions can use different vitamin blends.",
+    "records": [
+      {
+        "fdcId": 174832,
+        "name": "Beverages, almond milk, unsweetened, shelf stable",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 262.0
+      },
+      {
+        "fdcId": 168751,
+        "name": "Beverages, almond milk, sweetened, vanilla flavor, ready-to-drink",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 240.0
+      },
+      {
+        "fdcId": 173187,
+        "name": "Beverages, chocolate almond milk, unsweetened, shelf-stable, fortified with vitamin D2 and E",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 240.0
+      }
+    ]
+  },
+  {
+    "slug": "rice-milk",
+    "name": "Rice milk",
+    "group": "Milk, yogurt and alternatives",
+    "note": "The reference is for a ready-to-drink unsweetened rice beverage. A homemade rice drink has no label value for added vitamin D.",
+    "records": [
+      {
+        "fdcId": 171942,
+        "name": "Beverages, rice milk, unsweetened",
+        "mcgPer100g": 1.0,
+        "portion": "8 fl oz (approximate weight, 1 serving)",
+        "portionGrams": 240.0
+      }
+    ]
+  },
+  {
+    "slug": "coconut-milk-beverage",
+    "name": "Coconut milk beverage",
+    "group": "Milk, yogurt and alternatives",
+    "note": "This is a fortified drinking beverage. Culinary coconut milk from a can serves a different purpose and should be logged separately.",
+    "records": [
+      {
+        "fdcId": 174116,
+        "name": "Beverages, coconut milk, sweetened, fortified with calcium, vitamins A, B12, D2",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 240.0
+      }
+    ]
+  },
+  {
+    "slug": "cream",
+    "name": "Cream",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Coffee cream and whipping cream are different products. A spoonful in coffee is a more useful portion than 100 g for evaluating a drink.",
+    "records": [
+      {
+        "fdcId": 170859,
+        "name": "Cream, fluid, heavy whipping",
+        "mcgPer100g": 1.6,
+        "portion": "1 tbsp",
+        "portionGrams": 15.0
+      },
+      {
+        "fdcId": 170857,
+        "name": "Cream, fluid, light (coffee cream or table cream)",
+        "mcgPer100g": 1.1,
+        "portion": "1 tbsp",
+        "portionGrams": 15.0
+      },
+      {
+        "fdcId": 170858,
+        "name": "Cream, fluid, light whipping",
+        "mcgPer100g": 0.6,
+        "portion": "1 tbsp",
+        "portionGrams": 15.0
+      }
+    ]
+  },
+  {
+    "slug": "half-and-half",
+    "name": "Half-and-half",
+    "group": "Milk, yogurt and alternatives",
+    "note": "The USDA rows include regular, fat-free and low-fat half-and-half. Use a current label for products made with a different mix of milk and cream.",
+    "records": [
+      {
+        "fdcId": 171255,
+        "name": "Cream, fluid, half and half",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 15.0
+      },
+      {
+        "fdcId": 172212,
+        "name": "Cream, half and half, fat free",
+        "mcgPer100g": 0.0,
+        "portion": "2 tbsp",
+        "portionGrams": 29.0
+      },
+      {
+        "fdcId": 171308,
+        "name": "Cream, half and half, lowfat",
+        "mcgPer100g": 0.0
+      }
+    ]
+  },
+  {
+    "slug": "sour-cream",
+    "name": "Sour cream",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Compare the cultured cream and imitation entries directly at equal spoonful weights. The values are small even before adjusting to a garnish-sized portion.",
+    "records": [
+      {
+        "fdcId": 171257,
+        "name": "Cream, sour, cultured",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 12.0
+      },
+      {
+        "fdcId": 171256,
+        "name": "Cream, sour, reduced fat, cultured",
+        "mcgPer100g": 0.2,
+        "portion": "1 tbsp",
+        "portionGrams": 15.0
+      },
+      {
+        "fdcId": 170869,
+        "name": "Sour cream, imitation, cultured",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 230.0
+      }
+    ]
+  },
+  {
+    "slug": "vanilla-ice-cream",
+    "name": "Vanilla ice cream",
+    "group": "Milk, yogurt and alternatives",
+    "note": "These vanilla ice creams differ in formulation. Weigh a scoop for a comparison because scoop sizes and density vary.",
+    "records": [
+      {
+        "fdcId": 167575,
+        "name": "Ice creams, vanilla",
+        "mcgPer100g": 0.2,
+        "portion": "1 serving 1/2 cup",
+        "portionGrams": 66.0
+      },
+      {
+        "fdcId": 167573,
+        "name": "Ice creams, vanilla, rich",
+        "mcgPer100g": 0.3,
+        "portion": "0.5 cup",
+        "portionGrams": 107.0
+      },
+      {
+        "fdcId": 167572,
+        "name": "Ice creams, vanilla, light",
+        "mcgPer100g": 0.1,
+        "portion": "1 serving 1/2 cup",
+        "portionGrams": 76.0
+      }
+    ]
+  },
+  {
+    "slug": "chocolate-ice-cream",
+    "name": "Chocolate ice cream",
+    "group": "Milk, yogurt and alternatives",
+    "note": "Light, regular and rich chocolate ice creams carry separate USDA records. Measure by serving weight when comparing cartons.",
+    "records": [
+      {
+        "fdcId": 168809,
+        "name": "Ice creams, chocolate",
+        "mcgPer100g": 0.2,
+        "portion": "1 individual (3.5 fl oz)",
+        "portionGrams": 58.0
+      },
+      {
+        "fdcId": 168136,
+        "name": "Ice creams, chocolate, rich",
+        "mcgPer100g": 0.3,
+        "portion": "1 cup",
+        "portionGrams": 148.0
+      },
+      {
+        "fdcId": 167585,
+        "name": "Ice creams, chocolate, light",
+        "mcgPer100g": 0.1,
+        "portion": "1 serving",
+        "portionGrams": 68.0
+      }
+    ]
+  },
+  {
+    "slug": "chicken-eggs",
+    "name": "Chicken eggs",
+    "group": "Eggs and cheeses",
+    "note": "A large hard-boiled egg is an easy serving estimate. For eggs sold as vitamin D-enriched, use the package details.",
+    "records": [
+      {
+        "fdcId": 173424,
+        "name": "Egg, whole, cooked, hard-boiled",
+        "mcgPer100g": 2.2,
+        "portion": "1 cup, chopped",
+        "portionGrams": 136.0
+      },
+      {
+        "fdcId": 171287,
+        "name": "Egg, whole, raw, fresh",
+        "mcgPer100g": 2.0,
+        "portion": "1 medium",
+        "portionGrams": 44.0
+      },
+      {
+        "fdcId": 172186,
+        "name": "Egg, whole, cooked, poached",
+        "mcgPer100g": 2.0,
+        "portion": "1 large",
+        "portionGrams": 50.0
+      },
+      {
+        "fdcId": 172187,
+        "name": "Egg, whole, cooked, scrambled",
+        "mcgPer100g": 1.8,
+        "portion": "1 cup",
+        "portionGrams": 220.0
+      },
+      {
+        "fdcId": 173423,
+        "name": "Egg, whole, cooked, fried",
+        "mcgPer100g": 2.2,
+        "portion": "1 large",
+        "portionGrams": 46.0
+      }
+    ]
+  },
+  {
+    "slug": "egg-yolks",
+    "name": "Egg yolks",
+    "group": "Eggs and cheeses",
+    "note": "The yolk entry isolates the part of a chicken egg containing most of the measured vitamin D. Use one yolk's weight when a recipe separates eggs.",
+    "records": [
+      {
+        "fdcId": 172184,
+        "name": "Egg, yolk, raw, fresh",
+        "mcgPer100g": 5.4,
+        "portion": "1 cup",
+        "portionGrams": 243.0
+      }
+    ]
+  },
+  {
+    "slug": "egg-whites",
+    "name": "Egg whites",
+    "group": "Eggs and cheeses",
+    "note": "Fresh whites and dried whites are recorded separately. A carton of egg whites can be checked against its own label.",
+    "records": [
+      {
+        "fdcId": 172183,
+        "name": "Egg, white, raw, fresh",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 243.0
+      },
+      {
+        "fdcId": 172204,
+        "name": "Egg, white, dried",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.0
+      }
+    ]
+  },
+  {
+    "slug": "duck-eggs",
+    "name": "Duck eggs",
+    "group": "Eggs and cheeses",
+    "note": "One duck egg can weigh more than a chicken egg. Compare eggs at the same edible weight if you want to compare concentrations.",
+    "records": [
+      {
+        "fdcId": 172189,
+        "name": "Egg, duck, whole, fresh, raw",
+        "mcgPer100g": 1.7,
+        "portion": "1 egg",
+        "portionGrams": 70.0
+      }
+    ]
+  },
+  {
+    "slug": "goose-eggs",
+    "name": "Goose eggs",
+    "group": "Eggs and cheeses",
+    "note": "Use the edible portion of the egg if you share it or use only part of it in baking.",
+    "records": [
+      {
+        "fdcId": 172190,
+        "name": "Egg, goose, whole, fresh, raw",
+        "mcgPer100g": 1.7,
+        "portion": "1 egg",
+        "portionGrams": 144.0
+      }
+    ]
+  },
+  {
+    "slug": "quail-eggs",
+    "name": "Quail eggs",
+    "group": "Eggs and cheeses",
+    "note": "Several small quail eggs can make up one portion. Multiply the edible weight of one egg by how many you use.",
+    "records": [
+      {
+        "fdcId": 172191,
+        "name": "Egg, quail, whole, fresh, raw",
+        "mcgPer100g": 1.4,
+        "portion": "1 egg",
+        "portionGrams": 9.0
+      }
+    ]
+  },
+  {
+    "slug": "cheddar",
+    "name": "Cheddar",
+    "group": "Eggs and cheeses",
+    "note": "Shredded, sliced and reduced-fat cheddar need different portion weights. The table makes equal-weight comparisons easier.",
+    "records": [
+      {
+        "fdcId": 173414,
+        "name": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 170899,
+        "name": "Cheese, cheddar, sharp, sliced",
+        "mcgPer100g": 1.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 171292,
+        "name": "Cheese, cheddar, reduced fat (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.3,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "mozzarella",
+    "name": "Mozzarella",
+    "group": "Eggs and cheeses",
+    "note": "Whole-milk, part-skim and shredded low-moisture mozzarella are represented. For pizza, calculate from the cheese amount rather than the slice weight.",
+    "records": [
+      {
+        "fdcId": 170845,
+        "name": "Cheese, mozzarella, whole milk",
+        "mcgPer100g": 0.4,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 170847,
+        "name": "Cheese, mozzarella, part skim milk",
+        "mcgPer100g": 0.3,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 170900,
+        "name": "Cheese, mozzarella, low moisture, part-skim, shredded",
+        "mcgPer100g": 0.4,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "parmesan",
+    "name": "Parmesan",
+    "group": "Eggs and cheeses",
+    "note": "A grated sprinkle and a cut piece have very different serving weights. Weighing the grated Parmesan avoids assuming a cup measure for hard cheese.",
+    "records": [
+      {
+        "fdcId": 170848,
+        "name": "Cheese, parmesan, hard",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 171247,
+        "name": "Cheese, parmesan, grated",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 167705,
+        "name": "Cheese, parmesan, low sodium",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "ricotta",
+    "name": "Ricotta",
+    "group": "Eggs and cheeses",
+    "note": "Compare whole-milk and part-skim ricotta using the weight added to a dish. A filled pasta portion also includes the pasta and other ingredients.",
+    "records": [
+      {
+        "fdcId": 170851,
+        "name": "Cheese, ricotta, whole milk",
+        "mcgPer100g": 0.2,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 171248,
+        "name": "Cheese, ricotta, part skim milk",
+        "mcgPer100g": 0.1,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "cottage-cheese",
+    "name": "Cottage cheese",
+    "group": "Eggs and cheeses",
+    "note": "Creamed, low-fat and nonfat cottage cheese have separate entries. Look at the vitamin D line on the tub if it claims fortification.",
+    "records": [
+      {
+        "fdcId": 172179,
+        "name": "Cheese, cottage, creamed, large or small curd",
+        "mcgPer100g": 0.1,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 172182,
+        "name": "Cheese, cottage, lowfat, 2% milkfat",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 172181,
+        "name": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "cream-cheese",
+    "name": "Cream cheese",
+    "group": "Eggs and cheeses",
+    "note": "Regular cream cheese, low-fat cream cheese and fat-free cream cheese differ in formulation. For a bagel, count the spread and bagel separately.",
+    "records": [
+      {
+        "fdcId": 173418,
+        "name": "Cheese, cream",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 169079,
+        "name": "Cheese, cream, low fat",
+        "mcgPer100g": 0.3,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 172207,
+        "name": "Cheese, cream, fat free",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "gouda",
+    "name": "Gouda",
+    "group": "Eggs and cheeses",
+    "note": "A deli slice and a cube can weigh different amounts. A weight-based estimate lets you compare with a portion of Edam or other sliced cheese.",
+    "records": [
+      {
+        "fdcId": 171241,
+        "name": "Cheese, gouda",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "gruyere",
+    "name": "Gruyere",
+    "group": "Eggs and cheeses",
+    "note": "If melted into a sauce, estimate the Gruyere amount in the full recipe and divide it by the number of portions served.",
+    "records": [
+      {
+        "fdcId": 171242,
+        "name": "Cheese, gruyere",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "limburger",
+    "name": "Limburger",
+    "group": "Eggs and cheeses",
+    "note": "The reference is for the cheese itself. Use the amount of cheese on the sandwich rather than the total sandwich weight.",
+    "records": [
+      {
+        "fdcId": 171243,
+        "name": "Cheese, limburger",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "muenster",
+    "name": "Muenster",
+    "group": "Eggs and cheeses",
+    "note": "The records cover regular and low-fat Muenster. Compare packages per equal slice weight when slices are cut to different thicknesses.",
+    "records": [
+      {
+        "fdcId": 171245,
+        "name": "Cheese, muenster",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 169050,
+        "name": "Cheese, muenster, low fat",
+        "mcgPer100g": 0.3,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "provolone",
+    "name": "Provolone",
+    "group": "Eggs and cheeses",
+    "note": "Reduced-fat and regular provolone have separate entries. When weighing a sandwich, isolate the cheese quantity first.",
+    "records": [
+      {
+        "fdcId": 170850,
+        "name": "Cheese, provolone",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 172215,
+        "name": "Cheese, provolone, reduced fat",
+        "mcgPer100g": 0.3,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "romano",
+    "name": "Romano",
+    "group": "Eggs and cheeses",
+    "note": "A grated finishing portion can be small. Estimate the amount by grams if you are dividing one dish among several people.",
+    "records": [
+      {
+        "fdcId": 171249,
+        "name": "Cheese, romano",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "swiss-cheese",
+    "name": "Swiss cheese",
+    "group": "Eggs and cheeses",
+    "note": "The generic Swiss entry differs from the low-sodium and low-fat records. Use the row closest to the package.",
+    "records": [
+      {
+        "fdcId": 171251,
+        "name": "Cheese, swiss",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 168124,
+        "name": "Cheese, swiss, low sodium",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 168141,
+        "name": "Cheese, swiss, low fat",
+        "mcgPer100g": 0.1,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "feta",
+    "name": "Feta",
+    "group": "Eggs and cheeses",
+    "note": "The figure applies to cheese itself. For a salad with brined feta, use the amount of feta added rather than the weight of the salad.",
+    "records": [
+      {
+        "fdcId": 173420,
+        "name": "Cheese, feta",
+        "mcgPer100g": 0.4,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "goat-cheese",
+    "name": "Goat cheese",
+    "group": "Eggs and cheeses",
+    "note": "This USDA entry is for hard goat cheese. Soft chèvre and goat-milk beverages require different data.",
+    "records": [
+      {
+        "fdcId": 172197,
+        "name": "Cheese, goat, hard type",
+        "mcgPer100g": 0.7,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "blue-cheese",
+    "name": "Blue cheese",
+    "group": "Eggs and cheeses",
+    "note": "The reference covers cheese rather than salad dressing. Use only the actual quantity crumbled into the recipe for the calculation.",
+    "records": [
+      {
+        "fdcId": 172175,
+        "name": "Cheese, blue",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "brie",
+    "name": "Brie",
+    "group": "Eggs and cheeses",
+    "note": "An ounce of Brie is easier to compare with other cheeses than a wedge whose size varies from package to package.",
+    "records": [
+      {
+        "fdcId": 172177,
+        "name": "Cheese, brie",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "camembert",
+    "name": "Camembert",
+    "group": "Eggs and cheeses",
+    "note": "Use the edible cheese weight if comparing a portion of Camembert with Brie or another soft cheese.",
+    "records": [
+      {
+        "fdcId": 172178,
+        "name": "Cheese, camembert",
+        "mcgPer100g": 0.4,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "edam",
+    "name": "Edam",
+    "group": "Eggs and cheeses",
+    "note": "For wax-coated Edam, use the cheese weight after removing the wax before scaling the reference amount.",
+    "records": [
+      {
+        "fdcId": 173419,
+        "name": "Cheese, edam",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "fontina",
+    "name": "Fontina",
+    "group": "Eggs and cheeses",
+    "note": "Compare by cheese weight if using Fontina in a melt, because the amount per sandwich varies with slice thickness.",
+    "records": [
+      {
+        "fdcId": 170843,
+        "name": "Cheese, fontina",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "monterey-jack",
+    "name": "Monterey Jack",
+    "group": "Eggs and cheeses",
+    "note": "The USDA distinguishes regular Monterey cheese from its low-fat version. A blend with cheddar requires its own weight or label.",
+    "records": [
+      {
+        "fdcId": 170844,
+        "name": "Cheese, monterey",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 168098,
+        "name": "Cheese, monterey, low fat",
+        "mcgPer100g": 0.4,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "port-salut",
+    "name": "Port Salut",
+    "group": "Eggs and cheeses",
+    "note": "A wedge cut from a wheel can be weighed like any other cheese portion. Use the quantity actually eaten.",
+    "records": [
+      {
+        "fdcId": 170849,
+        "name": "Cheese, port de salut",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "brick-cheese",
+    "name": "Brick cheese",
+    "group": "Eggs and cheeses",
+    "note": "The record describes brick cheese itself. For pizza, separate the brick cheese weight from the crust and other toppings.",
+    "records": [
+      {
+        "fdcId": 172176,
+        "name": "Cheese, brick",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "cotija",
+    "name": "Cotija",
+    "group": "Eggs and cheeses",
+    "note": "Finely grated Cotija can be a small garnish. Use the actual crumble weight if an ounce overstates your serving.",
+    "records": [
+      {
+        "fdcId": 170898,
+        "name": "Cheese, mexican, queso cotija",
+        "mcgPer100g": 0.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "queso-fresco",
+    "name": "Queso fresco",
+    "group": "Eggs and cheeses",
+    "note": "Queso fresco and queso blanco are listed as separate cheese records. Check the package name when choosing a reference.",
+    "records": [
+      {
+        "fdcId": 172223,
+        "name": "Cheese, fresh, queso fresco",
+        "mcgPer100g": 2.7,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 172224,
+        "name": "Cheese, white, queso blanco",
+        "mcgPer100g": 0.7,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "american-cheese",
+    "name": "American cheese",
+    "group": "Eggs and cheeses",
+    "note": "One USDA record expressly lists added vitamin D. Compare regular and fortified slices by equal weight and confirm your label.",
+    "records": [
+      {
+        "fdcId": 171290,
+        "name": "Cheese, pasteurized process, American, without added vitamin D",
+        "mcgPer100g": 0.6,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 170853,
+        "name": "Cheese, pasteurized process, American, fortified with vitamin D",
+        "mcgPer100g": 7.5,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      },
+      {
+        "fdcId": 170863,
+        "name": "Cheese, American, nonfat or fat free",
+        "mcgPer100g": 0.1,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "white-button-mushrooms",
+    "name": "White button mushrooms",
+    "group": "Mushrooms",
+    "note": "The reference distinguishes plain raw, boiled, stir-fried and canned mushrooms. Use drained weight for a canned serving.",
+    "records": [
+      {
+        "fdcId": 169251,
+        "name": "Mushrooms, white, raw",
+        "mcgPer100g": 0.2,
+        "portion": "1 medium",
+        "portionGrams": 18.0
+      },
+      {
+        "fdcId": 169252,
+        "name": "Mushrooms, white, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.2,
+        "portion": "1 cup pieces",
+        "portionGrams": 156.0
+      },
+      {
+        "fdcId": 169253,
+        "name": "Mushrooms, white, stir-fried",
+        "mcgPer100g": 0.2,
+        "portion": "1 cup sliced",
+        "portionGrams": 108.0
+      },
+      {
+        "fdcId": 169254,
+        "name": "Mushrooms, canned, drained solids",
+        "mcgPer100g": 0.2,
+        "portion": "1 medium",
+        "portionGrams": 12.0
+      }
+    ]
+  },
+  {
+    "slug": "cremini-mushrooms",
+    "name": "Cremini mushrooms",
+    "group": "Mushrooms",
+    "note": "The UV-treated and ordinary cremini records show a large difference. Look for UV treatment or a vitamin D claim on the package.",
+    "records": [
+      {
+        "fdcId": 168434,
+        "name": "Mushrooms, brown, italian, or crimini, raw",
+        "mcgPer100g": 0.1,
+        "portion": "1 cup whole",
+        "portionGrams": 87.0
+      },
+      {
+        "fdcId": 168557,
+        "name": "Mushrooms, brown, italian, or crimini, exposed to ultraviolet light, raw",
+        "mcgPer100g": 31.9,
+        "portion": "1 cup whole",
+        "portionGrams": 87.0
+      }
+    ]
+  },
+  {
+    "slug": "portobello-mushrooms",
+    "name": "Portobello mushrooms",
+    "group": "Mushrooms",
+    "note": "Use the matching UV treatment and raw or grilled entry. A cap sold as portobello does not specify whether it was exposed to UV.",
+    "records": [
+      {
+        "fdcId": 169377,
+        "name": "Mushrooms, portabella, exposed to ultraviolet light, grilled",
+        "mcgPer100g": 13.1,
+        "portion": "1 cup sliced",
+        "portionGrams": 121.0
+      },
+      {
+        "fdcId": 169243,
+        "name": "Mushrooms, portabella, grilled",
+        "mcgPer100g": 0.3,
+        "portion": "1 cup sliced",
+        "portionGrams": 121.0
+      },
+      {
+        "fdcId": 170143,
+        "name": "Mushrooms, portabella, exposed to ultraviolet light, raw",
+        "mcgPer100g": 28.4,
+        "portion": "1 cup diced",
+        "portionGrams": 86.0
+      },
+      {
+        "fdcId": 169255,
+        "name": "Mushrooms, portabella, raw",
+        "mcgPer100g": 0.3,
+        "portion": "1 cup diced",
+        "portionGrams": 86.0
+      }
+    ]
+  },
+  {
+    "slug": "shiitake-mushrooms",
+    "name": "Shiitake mushrooms",
+    "group": "Mushrooms",
+    "note": "Dried shiitake weigh less per mushroom. Use dry grams before soaking if you calculate from the dried entry.",
+    "records": [
+      {
+        "fdcId": 169242,
+        "name": "Mushrooms, shiitake, raw",
+        "mcgPer100g": 0.4,
+        "portion": "1 piece whole",
+        "portionGrams": 19.0
+      },
+      {
+        "fdcId": 168436,
+        "name": "Mushrooms, shiitake, dried",
+        "mcgPer100g": 3.9,
+        "portion": "1 mushroom",
+        "portionGrams": 3.6
+      },
+      {
+        "fdcId": 168437,
+        "name": "Mushrooms, shiitake, cooked, without salt",
+        "mcgPer100g": 0.7,
+        "portion": "1 cup pieces",
+        "portionGrams": 145.0
+      },
+      {
+        "fdcId": 168435,
+        "name": "Mushrooms, shiitake, stir-fried",
+        "mcgPer100g": 0.5,
+        "portion": "1 cup whole",
+        "portionGrams": 89.0
+      }
+    ]
+  },
+  {
+    "slug": "oyster-mushrooms",
+    "name": "Oyster mushrooms",
+    "group": "Mushrooms",
+    "note": "The raw record describes oyster mushrooms, a fungus. Use oyster shellfish data for seafood.",
+    "records": [
+      {
+        "fdcId": 168580,
+        "name": "Mushrooms, oyster, raw",
+        "mcgPer100g": 0.7,
+        "portion": "1 cup sliced",
+        "portionGrams": 86.0
+      }
+    ]
+  },
+  {
+    "slug": "maitake-mushrooms",
+    "name": "Maitake mushrooms",
+    "group": "Mushrooms",
+    "note": "Maitake, also called hen of the woods, has its own USDA record. Treat the sample value as an estimate for fresh mushrooms.",
+    "records": [
+      {
+        "fdcId": 169403,
+        "name": "Mushrooms, maitake, raw",
+        "mcgPer100g": 28.1,
+        "portion": "1 cup diced",
+        "portionGrams": 70.0
+      }
+    ]
+  },
+  {
+    "slug": "chanterelle-mushrooms",
+    "name": "Chanterelle mushrooms",
+    "group": "Mushrooms",
+    "note": "This record is for raw chanterelles. Weigh fresh edible mushrooms before cooking if you use the raw value.",
+    "records": [
+      {
+        "fdcId": 168422,
+        "name": "Mushrooms, Chanterelle, raw",
+        "mcgPer100g": 5.3,
+        "portion": "1 cup",
+        "portionGrams": 54.0
+      }
+    ]
+  },
+  {
+    "slug": "morel-mushrooms",
+    "name": "Morel mushrooms",
+    "group": "Mushrooms",
+    "note": "The USDA value uses raw weight as the measurement basis. Use the weight before cooking when estimating a recipe.",
+    "records": [
+      {
+        "fdcId": 168423,
+        "name": "Mushrooms, morel, raw",
+        "mcgPer100g": 5.1,
+        "portion": "1 cup",
+        "portionGrams": 66.0
+      }
+    ]
+  },
+  {
+    "slug": "enoki-mushrooms",
+    "name": "Enoki mushrooms",
+    "group": "Mushrooms",
+    "note": "Use the edible enoki weight for this record. The weight of a packaged cluster may include the base that gets trimmed away.",
+    "records": [
+      {
+        "fdcId": 169382,
+        "name": "Mushrooms, enoki, raw",
+        "mcgPer100g": 0.1,
+        "portion": "1 medium",
+        "portionGrams": 3.0
+      }
+    ]
+  },
+  {
+    "slug": "orange-juice",
+    "name": "Orange juice",
+    "group": "Fortified foods and breakfast",
+    "note": "Fortified orange juice and plain orange juice have separate values. Check for added vitamin D alongside calcium on the carton.",
+    "records": [
+      {
+        "fdcId": 169101,
+        "name": "Orange juice, chilled, includes from concentrate, with added calcium and vitamin D",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 249.0
+      },
+      {
+        "fdcId": 169098,
+        "name": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 248.0
+      },
+      {
+        "fdcId": 167794,
+        "name": "Orange juice, chilled, includes from concentrate, with added calcium and vitamins A, D, E",
+        "mcgPer100g": 1.0,
+        "portion": "1 cup",
+        "portionGrams": 249.0
+      }
+    ]
+  },
+  {
+    "slug": "margarine",
+    "name": "Margarine",
+    "group": "Fortified foods and breakfast",
+    "note": "Vitamin D differs between USDA margarine entries with and without added vitamin D. Compare the amount per tablespoon on the container.",
+    "records": [
+      {
+        "fdcId": 171435,
+        "name": "Margarine, regular, 80% fat, composite, stick, with salt, with added vitamin D",
+        "mcgPer100g": 10.7,
+        "portion": "1 tablespoon",
+        "portionGrams": 14.0
+      },
+      {
+        "fdcId": 172346,
+        "name": "Margarine, regular, 80% fat, composite, stick, with salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 14.0
+      },
+      {
+        "fdcId": 171436,
+        "name": "Margarine, regular, 80% fat, composite, tub, with salt, with added vitamin D",
+        "mcgPer100g": 10.7,
+        "portion": "1 tbsp",
+        "portionGrams": 14.0
+      },
+      {
+        "fdcId": 172347,
+        "name": "Margarine, regular, 80% fat, composite, tub, with salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 14.2
+      }
+    ]
+  },
+  {
+    "slug": "butter",
+    "name": "Butter",
+    "group": "Fortified foods and breakfast",
+    "note": "The USDA value is for the salted butter record. If a spread is labeled as a butter blend or fortified, check that product's own data.",
+    "records": [
+      {
+        "fdcId": 173410,
+        "name": "Butter, salted",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 14.2
+      }
+    ]
+  },
+  {
+    "slug": "cheerios",
+    "name": "Cheerios",
+    "group": "Fortified foods and breakfast",
+    "note": "The value comes from a historical plain Cheerios record. Check a current box, particularly if you buy a different flavor or shop outside the U.S.",
+    "records": [
+      {
+        "fdcId": 173884,
+        "name": "Cereals ready-to-eat, GENERAL MILLS, CHEERIOS",
+        "mcgPer100g": 3.6,
+        "portion": "1 cup",
+        "portionGrams": 28.0
+      }
+    ]
+  },
+  {
+    "slug": "corn-flakes",
+    "name": "Corn flakes",
+    "group": "Fortified foods and breakfast",
+    "note": "The USDA value represents Ralston Corn Flakes. Other brands, and current formulations, can use different vitamin blends.",
+    "records": [
+      {
+        "fdcId": 174648,
+        "name": "Cereals ready-to-eat, RALSTON Corn Flakes",
+        "mcgPer100g": 7.1,
+        "portion": "1 cup",
+        "portionGrams": 28.0
+      }
+    ]
+  },
+  {
+    "slug": "frosted-flakes",
+    "name": "Frosted flakes",
+    "group": "Fortified foods and breakfast",
+    "note": "The historical sample is a Malt-O-Meal cereal. Separate the cereal estimate from any vitamin D in milk poured over it.",
+    "records": [
+      {
+        "fdcId": 172990,
+        "name": "Cereals ready-to-eat, MALT-O-MEAL, Frosted Flakes",
+        "mcgPer100g": 3.2,
+        "portion": "0.75 cup",
+        "portionGrams": 31.0
+      }
+    ]
+  },
+  {
+    "slug": "raisin-bran",
+    "name": "Raisin bran",
+    "group": "Fortified foods and breakfast",
+    "note": "Post and Malt-O-Meal records show how the amount can vary by brand. Compare amounts at identical dry serving weights.",
+    "records": [
+      {
+        "fdcId": 171650,
+        "name": "Cereals ready-to-eat, POST Raisin Bran Cereal",
+        "mcgPer100g": 1.7,
+        "portion": "1 cup",
+        "portionGrams": 59.0
+      },
+      {
+        "fdcId": 172996,
+        "name": "Cereals ready-to-eat, MALT-O-MEAL, Raisin Bran Cereal",
+        "mcgPer100g": 2.5,
+        "portion": "1 cup",
+        "portionGrams": 59.0
+      }
+    ]
+  },
+  {
+    "slug": "honey-bunches-of-oats",
+    "name": "Honey Bunches of Oats",
+    "group": "Fortified foods and breakfast",
+    "note": "The historical honey-roasted and almond versions have separate values. Read the current box for the flavor you buy.",
+    "records": [
+      {
+        "fdcId": 168138,
+        "name": "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, honey roasted",
+        "mcgPer100g": 4.6,
+        "portion": "0.75 cup",
+        "portionGrams": 30.0
+      },
+      {
+        "fdcId": 169859,
+        "name": "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, with almonds",
+        "mcgPer100g": 3.1,
+        "portion": "0.75 cup",
+        "portionGrams": 32.0
+      }
+    ]
+  },
+  {
+    "slug": "granola",
+    "name": "Granola",
+    "group": "Fortified foods and breakfast",
+    "note": "These examples cover homemade and packaged oat granola records. If you serve it with yogurt, add the yogurt's vitamin D separately.",
+    "records": [
+      {
+        "fdcId": 171646,
+        "name": "Cereals ready-to-eat, granola, homemade",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 122.0
+      },
+      {
+        "fdcId": 172975,
+        "name": "Cereals ready-to-eat, QUAKER, QUAKER 100% Natural Granola with Oats, Wheat, Honey, and Raisins",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup",
+        "portionGrams": 51.0
+      },
+      {
+        "fdcId": 172976,
+        "name": "Cereals ready-to-eat, QUAKER, Low Fat 100% Natural Granola with Raisins",
+        "mcgPer100g": 0.0,
+        "portion": "0.66 cup",
+        "portionGrams": 55.0
+      }
+    ]
+  },
+  {
+    "slug": "shredded-wheat",
+    "name": "Shredded wheat",
+    "group": "Fortified foods and breakfast",
+    "note": "The dry cereal entries cover plain shredded wheat products with differing ingredients. Check a frosted or fortified version separately.",
+    "records": [
+      {
+        "fdcId": 167715,
+        "name": "Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size",
+        "mcgPer100g": 0.0,
+        "portion": "1.25 cup",
+        "portionGrams": 59.0
+      },
+      {
+        "fdcId": 172987,
+        "name": "Cereals ready-to-eat, QUAKER, Shredded Wheat, bagged cereal",
+        "mcgPer100g": 0.0,
+        "portion": "3 biscuits",
+        "portionGrams": 63.0
+      }
+    ]
+  },
+  {
+    "slug": "muesli",
+    "name": "Muesli",
+    "group": "Fortified foods and breakfast",
+    "note": "Two historical packaged muesli records are included. For a bowl made with fortified milk, count the milk in addition to the dry cereal.",
+    "records": [
+      {
+        "fdcId": 169075,
+        "name": "Cereals ready-to-eat, ALPEN",
+        "mcgPer100g": 0.0,
+        "portion": "0.67 cup",
+        "portionGrams": 55.0
+      },
+      {
+        "fdcId": 169076,
+        "name": "Cereals ready-to-eat, FAMILIA",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 122.0
+      }
+    ]
+  },
+  {
+    "slug": "puffed-rice-cereal",
+    "name": "Puffed rice cereal",
+    "group": "Fortified foods and breakfast",
+    "note": "Puffed rice and Malt-O-Meal Crispy Rice have different historical values. Match the cereal and check its current Nutrition Facts.",
+    "records": [
+      {
+        "fdcId": 171651,
+        "name": "Cereals ready-to-eat, QUAKER, QUAKER Puffed Rice",
+        "mcgPer100g": 0.0,
+        "portion": "0.75 cup",
+        "portionGrams": 14.0
+      },
+      {
+        "fdcId": 172983,
+        "name": "Cereals ready-to-eat, MALT-O-MEAL, Crispy Rice",
+        "mcgPer100g": 3.0,
+        "portion": "1.25 cup",
+        "portionGrams": 33.0
+      }
+    ]
+  },
+  {
+    "slug": "grape-nuts",
+    "name": "Grape-Nuts",
+    "group": "Fortified foods and breakfast",
+    "note": "The cereal and flakes have distinct USDA records. Compare them without added milk to see the difference in the cereal alone.",
+    "records": [
+      {
+        "fdcId": 171647,
+        "name": "Cereals ready-to-eat, POST, GRAPE-NUTS Cereal",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup",
+        "portionGrams": 58.0
+      },
+      {
+        "fdcId": 171648,
+        "name": "Cereals ready-to-eat, POST, GRAPE-NUTS Flakes",
+        "mcgPer100g": 3.4,
+        "portion": "0.75 cup",
+        "portionGrams": 29.0
+      }
+    ]
+  },
+  {
+    "slug": "oat-life-cereal",
+    "name": "Oat Life cereal",
+    "group": "Fortified foods and breakfast",
+    "note": "The historical record covers plain Quaker Oat Life. A current multigrain or flavored version can have a different Nutrition Facts panel.",
+    "records": [
+      {
+        "fdcId": 173891,
+        "name": "Cereals ready-to-eat, QUAKER, QUAKER OAT LIFE, plain",
+        "mcgPer100g": 0.0,
+        "portion": "0.75 cup",
+        "portionGrams": 32.0
+      }
+    ]
+  },
+  {
+    "slug": "wheat-bran-flakes",
+    "name": "Wheat bran flakes",
+    "group": "Fortified foods and breakfast",
+    "note": "The selected entries illustrate formulation differences. For a dry cereal serving, use the grams on the current box.",
+    "records": [
+      {
+        "fdcId": 173002,
+        "name": "Cereals ready-to-eat, RALSTON Enriched Wheat Bran flakes",
+        "mcgPer100g": 8.6,
+        "portion": "1 cup",
+        "portionGrams": 42.0
+      },
+      {
+        "fdcId": 169077,
+        "name": "Cereals ready-to-eat, wheat and bran, presweetened with nuts and fruits",
+        "mcgPer100g": 1.8,
+        "portion": "1 cup",
+        "portionGrams": 55.0
+      }
+    ]
+  },
+  {
+    "slug": "fruity-pebbles",
+    "name": "Fruity Pebbles",
+    "group": "Fortified foods and breakfast",
+    "note": "Compare the historical value with a current box. Measuring a bowl with a kitchen scale avoids treating a heaped cup as a label serving.",
+    "records": [
+      {
+        "fdcId": 171645,
+        "name": "Cereals ready-to-eat, POST, FRUITY PEBBLES",
+        "mcgPer100g": 7.4,
+        "portion": "0.75 cup",
+        "portionGrams": 27.0
+      }
+    ]
+  },
+  {
+    "slug": "golden-crisp",
+    "name": "Golden Crisp",
+    "group": "Fortified foods and breakfast",
+    "note": "The historical sample describes Post Golden Crisp. Use the current U.S. label to confirm the amount per dry serving.",
+    "records": [
+      {
+        "fdcId": 171652,
+        "name": "Cereals ready-to-eat, POST, GOLDEN CRISP",
+        "mcgPer100g": 7.4,
+        "portion": "0.75 cup",
+        "portionGrams": 27.0
+      }
+    ]
+  },
+  {
+    "slug": "frosted-oat-cereal-with-marshmallows",
+    "name": "Frosted oat cereal with marshmallows",
+    "group": "Fortified foods and breakfast",
+    "note": "This is a generic dry cereal record. Brand-specific fortification can change the amount in an equal-weight serving.",
+    "records": [
+      {
+        "fdcId": 169039,
+        "name": "Cereals ready-to-eat, frosted oat cereal with marshmallows",
+        "mcgPer100g": 3.6,
+        "portion": "0.75 cup",
+        "portionGrams": 30.0
+      }
+    ]
+  },
+  {
+    "slug": "corn-biscuits-cereal",
+    "name": "Corn biscuits cereal",
+    "group": "Fortified foods and breakfast",
+    "note": "This historical example describes Ralston corn biscuits breakfast cereal. It does not describe a baked cornmeal biscuit.",
+    "records": [
+      {
+        "fdcId": 173003,
+        "name": "Cereals ready-to-eat, RALSTON Corn Biscuits",
+        "mcgPer100g": 8.3,
+        "portion": "1 cup",
+        "portionGrams": 30.0
+      }
+    ]
+  },
+  {
+    "slug": "malted-milk-drink",
+    "name": "Malted milk drink",
+    "group": "Fortified foods and breakfast",
+    "note": "These prepared drinks use milks with different composition. A dry malt powder label uses a different weight basis from a prepared cup.",
+    "records": [
+      {
+        "fdcId": 171874,
+        "name": "Beverages, chocolate malt powder, prepared with 1% milk, fortified",
+        "mcgPer100g": 2.5,
+        "portion": "1 cup prepared",
+        "portionGrams": 251.0
+      },
+      {
+        "fdcId": 173184,
+        "name": "Beverages, chocolate malt, powder, prepared with fat free milk",
+        "mcgPer100g": 1.5,
+        "portion": "1 serving",
+        "portionGrams": 256.0
+      },
+      {
+        "fdcId": 174865,
+        "name": "Beverages, Malted drink mix, chocolate, with added nutrients, powder, prepared with whole milk",
+        "mcgPer100g": 3.1,
+        "portion": "1 cup (8 fl oz)",
+        "portionGrams": 265.0
+      }
+    ]
+  },
+  {
+    "slug": "cod-liver-oil",
+    "name": "Cod liver oil",
+    "group": "Fortified foods and breakfast",
+    "note": "Reference oil and a commercial bottle may have different vitamin D concentrations. Read the specific label when comparing oils or capsules.",
+    "records": [
+      {
+        "fdcId": 173577,
+        "name": "Fish oil, cod liver",
+        "mcgPer100g": 250.0,
+        "portion": "1 tsp",
+        "portionGrams": 4.5
+      }
+    ]
+  },
+  {
+    "slug": "sardine-oil",
+    "name": "Sardine oil",
+    "group": "Fortified foods and breakfast",
+    "note": "This record describes extracted oil. Oil remaining in a can of sardines can be a different product and should use package data if available.",
+    "records": [
+      {
+        "fdcId": 173578,
+        "name": "Fish oil, sardine",
+        "mcgPer100g": 8.3,
+        "portion": "1 tsp",
+        "portionGrams": 4.5
+      }
+    ]
+  },
+  {
+    "slug": "bananas",
+    "name": "Bananas",
+    "group": "Fruit",
+    "note": "A banana's edible weight excludes the peel. In a smoothie, count the liquid base independently if it has added vitamin D.",
+    "records": [
+      {
+        "fdcId": 173944,
+        "name": "Bananas, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (7\" to 7-7/8\" long)",
+        "portionGrams": 118.0
+      }
+    ]
+  },
+  {
+    "slug": "apples",
+    "name": "Apples",
+    "group": "Fruit",
+    "note": "The USDA record includes skin. Adding fortified yogurt to sliced apple changes the dish's vitamin D through the yogurt.",
+    "records": [
+      {
+        "fdcId": 171688,
+        "name": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (3\" dia)",
+        "portionGrams": 182.0
+      },
+      {
+        "fdcId": 171689,
+        "name": "Apples, raw, without skin",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (3\" dia)",
+        "portionGrams": 161.0
+      }
+    ]
+  },
+  {
+    "slug": "oranges",
+    "name": "Oranges",
+    "group": "Fruit",
+    "note": "These records cover fruit. Added vitamin D in a carton of juice is a separate product characteristic.",
+    "records": [
+      {
+        "fdcId": 169097,
+        "name": "Oranges, raw, all commercial varieties",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, sections",
+        "portionGrams": 180.0
+      },
+      {
+        "fdcId": 169917,
+        "name": "Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup sections, without membranes",
+        "portionGrams": 165.0
+      }
+    ]
+  },
+  {
+    "slug": "pears",
+    "name": "Pears",
+    "group": "Fruit",
+    "note": "European and Asian pear records are included. Compare edible flesh portions after leaving out the core.",
+    "records": [
+      {
+        "fdcId": 169118,
+        "name": "Pears, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium",
+        "portionGrams": 178.0
+      },
+      {
+        "fdcId": 168177,
+        "name": "Pears, asian, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 fruit 2-1/4\" high x 2-1/2\" dia",
+        "portionGrams": 122.0
+      }
+    ]
+  },
+  {
+    "slug": "grapes",
+    "name": "Grapes",
+    "group": "Fruit",
+    "note": "This profile uses raw grapes. Raisins are dried fruit and have a different serving-weight basis.",
+    "records": [
+      {
+        "fdcId": 174683,
+        "name": "Grapes, red or green (European type, such as Thompson seedless), raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 151.0
+      }
+    ]
+  },
+  {
+    "slug": "peaches",
+    "name": "Peaches",
+    "group": "Fruit",
+    "note": "Use edible yellow peach weight and leave out the pit. A cup of peaches packed with syrup is a different USDA food.",
+    "records": [
+      {
+        "fdcId": 169928,
+        "name": "Peaches, yellow, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (2-2/3\" dia)",
+        "portionGrams": 150.0
+      }
+    ]
+  },
+  {
+    "slug": "plums",
+    "name": "Plums",
+    "group": "Fruit",
+    "note": "The comparison covers fresh plums and dried prunes. Use the weight of the fruit in the form you eat.",
+    "records": [
+      {
+        "fdcId": 169949,
+        "name": "Plums, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, sliced",
+        "portionGrams": 165.0
+      },
+      {
+        "fdcId": 168162,
+        "name": "Plums, dried (prunes), uncooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, pitted",
+        "portionGrams": 174.0
+      }
+    ]
+  },
+  {
+    "slug": "sweet-cherries",
+    "name": "Sweet cherries",
+    "group": "Fruit",
+    "note": "A serving by weight excludes the pits. Chocolate-covered or dairy-based cherry desserts require separate ingredient totals.",
+    "records": [
+      {
+        "fdcId": 171719,
+        "name": "Cherries, sweet, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, with pits, yields",
+        "portionGrams": 138.0
+      }
+    ]
+  },
+  {
+    "slug": "strawberries",
+    "name": "Strawberries",
+    "group": "Fruit",
+    "note": "Fresh and unsweetened frozen strawberries have comparable vitamin D records. Cream or fortified yogurt on top can change the total.",
+    "records": [
+      {
+        "fdcId": 167762,
+        "name": "Strawberries, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (1-1/4\" dia)",
+        "portionGrams": 12.0
+      },
+      {
+        "fdcId": 168173,
+        "name": "Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, thawed",
+        "portionGrams": 221.0
+      }
+    ]
+  },
+  {
+    "slug": "blueberries",
+    "name": "Blueberries",
+    "group": "Fruit",
+    "note": "The base value covers blueberries alone. To estimate a muffin, calculate from its other ingredients and yield as well.",
+    "records": [
+      {
+        "fdcId": 171711,
+        "name": "Blueberries, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 148.0
+      }
+    ]
+  },
+  {
+    "slug": "raspberries",
+    "name": "Raspberries",
+    "group": "Fruit",
+    "note": "This raw reference applies to the berries alone. Compare a cup of fruit separately from a ready-made yogurt and fruit mix.",
+    "records": [
+      {
+        "fdcId": 167755,
+        "name": "Raspberries, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 123.0
+      }
+    ]
+  },
+  {
+    "slug": "blackberries",
+    "name": "Blackberries",
+    "group": "Fruit",
+    "note": "Use edible berry weight for this profile. A blackberry smoothie can have vitamin D from its milk or fortified beverage base.",
+    "records": [
+      {
+        "fdcId": 173946,
+        "name": "Blackberries, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 144.0
+      }
+    ]
+  },
+  {
+    "slug": "pineapple",
+    "name": "Pineapple",
+    "group": "Fruit",
+    "note": "The fresh values use edible pineapple, excluding peel and other discarded parts. Canned pineapple includes different packing media.",
+    "records": [
+      {
+        "fdcId": 169124,
+        "name": "Pineapple, raw, all varieties",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, chunks",
+        "portionGrams": 165.0
+      },
+      {
+        "fdcId": 168193,
+        "name": "Pineapple, raw, traditional varieties",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, chunks",
+        "portionGrams": 165.0
+      }
+    ]
+  },
+  {
+    "slug": "mango",
+    "name": "Mango",
+    "group": "Fruit",
+    "note": "The listed serving weights refer to edible mango. Do not use the weight of a whole unpeeled mango with the pit in it.",
+    "records": [
+      {
+        "fdcId": 169910,
+        "name": "Mangos, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup pieces",
+        "portionGrams": 165.0
+      }
+    ]
+  },
+  {
+    "slug": "avocado",
+    "name": "Avocado",
+    "group": "Fruit",
+    "note": "Weigh the flesh after removing the peel and stone. A sandwich with avocado can also contain cheese or other separate ingredients.",
+    "records": [
+      {
+        "fdcId": 171705,
+        "name": "Avocados, raw, all commercial varieties",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 150.0
+      }
+    ]
+  },
+  {
+    "slug": "kiwifruit",
+    "name": "Kiwifruit",
+    "group": "Fruit",
+    "note": "The records compare green and gold kiwi. Use edible weight for a fruit salad portion.",
+    "records": [
+      {
+        "fdcId": 168153,
+        "name": "Kiwifruit, green, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, sliced",
+        "portionGrams": 180.0
+      },
+      {
+        "fdcId": 168211,
+        "name": "Kiwifruit, ZESPRI SunGold, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 fruit",
+        "portionGrams": 81.0
+      }
+    ]
+  },
+  {
+    "slug": "watermelon",
+    "name": "Watermelon",
+    "group": "Fruit",
+    "note": "A whole melon weight includes rind. Estimate from edible slices or diced flesh.",
+    "records": [
+      {
+        "fdcId": 167765,
+        "name": "Watermelon, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, balls",
+        "portionGrams": 154.0
+      }
+    ]
+  },
+  {
+    "slug": "cantaloupe",
+    "name": "Cantaloupe",
+    "group": "Fruit",
+    "note": "Use edible melon flesh for the gram calculation. The seeds and rind are outside the serving weight.",
+    "records": [
+      {
+        "fdcId": 169092,
+        "name": "Melons, cantaloupe, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, balls",
+        "portionGrams": 177.0
+      }
+    ]
+  },
+  {
+    "slug": "grapefruit",
+    "name": "Grapefruit",
+    "group": "Fruit",
+    "note": "The raw grapefruit record uses edible fruit. If you have a fortified juice blend, check the carton separately.",
+    "records": [
+      {
+        "fdcId": 174673,
+        "name": "Grapefruit, raw, pink and red, all areas",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup sections, with juice",
+        "portionGrams": 230.0
+      }
+    ]
+  },
+  {
+    "slug": "lemon",
+    "name": "Lemon",
+    "group": "Fruit",
+    "note": "The whole-fruit reference excludes peel. The second row covers juice when you are tracking a squeeze rather than a weighed portion of flesh.",
+    "records": [
+      {
+        "fdcId": 167746,
+        "name": "Lemons, raw, without peel",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, sections",
+        "portionGrams": 212.0
+      },
+      {
+        "fdcId": 167747,
+        "name": "Lemon juice, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 244.0
+      }
+    ]
+  },
+  {
+    "slug": "mandarin-orange",
+    "name": "Mandarin orange",
+    "group": "Fruit",
+    "note": "The reference covers raw tangerines or mandarins. A fruit cup may also include syrup, which changes the portion weight.",
+    "records": [
+      {
+        "fdcId": 169105,
+        "name": "Tangerines, (mandarin oranges), raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (2-1/2\" dia)",
+        "portionGrams": 88.0
+      }
+    ]
+  },
+  {
+    "slug": "broccoli",
+    "name": "Broccoli",
+    "group": "Vegetables",
+    "note": "For cooked broccoli, use the cooked and drained weight. Cheese sauce contributes its own nutrients and can be counted separately.",
+    "records": [
+      {
+        "fdcId": 169967,
+        "name": "Broccoli, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup, chopped",
+        "portionGrams": 78.0
+      },
+      {
+        "fdcId": 169969,
+        "name": "Broccoli, frozen, chopped, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 184.0
+      }
+    ]
+  },
+  {
+    "slug": "cauliflower",
+    "name": "Cauliflower",
+    "group": "Vegetables",
+    "note": "This row covers plain raw cauliflower. A cauliflower bake can also contain dairy, eggs or a fortified plant beverage.",
+    "records": [
+      {
+        "fdcId": 169986,
+        "name": "Cauliflower, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup chopped (1/2\" pieces)",
+        "portionGrams": 107.0
+      }
+    ]
+  },
+  {
+    "slug": "carrots",
+    "name": "Carrots",
+    "group": "Vegetables",
+    "note": "Use the edible carrot weight. A creamy carrot soup requires the combined amounts from the full recipe.",
+    "records": [
+      {
+        "fdcId": 170393,
+        "name": "Carrots, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium",
+        "portionGrams": 61.0
+      }
+    ]
+  },
+  {
+    "slug": "sweet-potatoes",
+    "name": "Sweet potatoes",
+    "group": "Vegetables",
+    "note": "The baked record specifies flesh cooked in the skin. For plain mashed sweet potato, count any milk or butter added separately.",
+    "records": [
+      {
+        "fdcId": 168483,
+        "name": "Sweet potato, cooked, baked in skin, flesh, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (2\" dia, 5\" long, raw)",
+        "portionGrams": 114.0
+      },
+      {
+        "fdcId": 168482,
+        "name": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 133.0
+      }
+    ]
+  },
+  {
+    "slug": "potatoes",
+    "name": "Potatoes",
+    "group": "Vegetables",
+    "note": "This baked potato is plain on the USDA basis. Log sour cream or cheese separately if added.",
+    "records": [
+      {
+        "fdcId": 170093,
+        "name": "Potatoes, baked, flesh and skin, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 NLEA serving",
+        "portionGrams": 148.0
+      }
+    ]
+  },
+  {
+    "slug": "spinach",
+    "name": "Spinach",
+    "group": "Vegetables",
+    "note": "Raw and cooked spinach weigh differently by volume. Compare grams when a recipe calls for cups of one form and you have the other.",
+    "records": [
+      {
+        "fdcId": 168462,
+        "name": "Spinach, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 30.0
+      },
+      {
+        "fdcId": 168463,
+        "name": "Spinach, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 180.0
+      }
+    ]
+  },
+  {
+    "slug": "kale",
+    "name": "Kale",
+    "group": "Vegetables",
+    "note": "The plain raw and cooked records use different portion weights. A kale smoothie made with fortified milk has a separate source of vitamin D.",
+    "records": [
+      {
+        "fdcId": 168421,
+        "name": "Kale, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 21.0
+      },
+      {
+        "fdcId": 169238,
+        "name": "Kale, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 118.0
+      }
+    ]
+  },
+  {
+    "slug": "cabbage",
+    "name": "Cabbage",
+    "group": "Vegetables",
+    "note": "Use the record matching raw, cooked or red cabbage. Coleslaw dressing is outside these values.",
+    "records": [
+      {
+        "fdcId": 169975,
+        "name": "Cabbage, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, chopped",
+        "portionGrams": 89.0
+      },
+      {
+        "fdcId": 169976,
+        "name": "Cabbage, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup, shredded",
+        "portionGrams": 75.0
+      },
+      {
+        "fdcId": 169977,
+        "name": "Cabbage, red, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, chopped",
+        "portionGrams": 89.0
+      }
+    ]
+  },
+  {
+    "slug": "brussels-sprouts",
+    "name": "Brussels sprouts",
+    "group": "Vegetables",
+    "note": "This entry is boiled and drained. When using a gratin recipe, calculate from the sauce ingredients as well as the sprouts.",
+    "records": [
+      {
+        "fdcId": 169971,
+        "name": "Brussels sprouts, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 sprout",
+        "portionGrams": 21.0
+      }
+    ]
+  },
+  {
+    "slug": "romaine-lettuce",
+    "name": "Romaine lettuce",
+    "group": "Vegetables",
+    "note": "A salad's vitamin D can come from toppings such as egg or a fish ingredient. This entry isolates the lettuce.",
+    "records": [
+      {
+        "fdcId": 169247,
+        "name": "Lettuce, cos or romaine, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup shredded",
+        "portionGrams": 47.0
+      }
+    ]
+  },
+  {
+    "slug": "iceberg-lettuce",
+    "name": "Iceberg lettuce",
+    "group": "Vegetables",
+    "note": "A wedge salad and shredded iceberg use the same kind of lettuce but different weights. Track cheese and dressing separately.",
+    "records": [
+      {
+        "fdcId": 169248,
+        "name": "Lettuce, iceberg (includes crisphead types), raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup shredded",
+        "portionGrams": 72.0
+      }
+    ]
+  },
+  {
+    "slug": "green-beans",
+    "name": "Green beans",
+    "group": "Vegetables",
+    "note": "These USDA entries describe snap beans, including the pod. They differ from dried beans or lima beans.",
+    "records": [
+      {
+        "fdcId": 169141,
+        "name": "Beans, snap, green, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 125.0
+      },
+      {
+        "fdcId": 169961,
+        "name": "Beans, snap, green, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup 1/2\" pieces",
+        "portionGrams": 100.0
+      }
+    ]
+  },
+  {
+    "slug": "sweet-corn",
+    "name": "Sweet corn",
+    "group": "Vegetables",
+    "note": "Use the kernel weight after removing the cob. Creamed corn is a separate food with different ingredients.",
+    "records": [
+      {
+        "fdcId": 169999,
+        "name": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup cut",
+        "portionGrams": 149.0
+      },
+      {
+        "fdcId": 169998,
+        "name": "Corn, sweet, yellow, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 145.0
+      }
+    ]
+  },
+  {
+    "slug": "tomatoes",
+    "name": "Tomatoes",
+    "group": "Vegetables",
+    "note": "The entry covers raw ripe tomato. A tomato sauce can carry vitamin D from other ingredients such as fish.",
+    "records": [
+      {
+        "fdcId": 170457,
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium whole (2-3/5\" dia)",
+        "portionGrams": 123.0
+      }
+    ]
+  },
+  {
+    "slug": "cucumber",
+    "name": "Cucumber",
+    "group": "Vegetables",
+    "note": "Compare peeled and unpeeled records as needed. A cucumber salad with a yogurt dressing should count dressing separately.",
+    "records": [
+      {
+        "fdcId": 168409,
+        "name": "Cucumber, with peel, raw",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup slices",
+        "portionGrams": 52.0
+      },
+      {
+        "fdcId": 169225,
+        "name": "Cucumber, peeled, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium",
+        "portionGrams": 201.0
+      }
+    ]
+  },
+  {
+    "slug": "bell-peppers",
+    "name": "Bell peppers",
+    "group": "Vegetables",
+    "note": "The records show plain yellow and red sweet peppers. For stuffed peppers, check the filling as a separate part of the recipe.",
+    "records": [
+      {
+        "fdcId": 169383,
+        "name": "Peppers, sweet, yellow, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 pepper, large (3-3/4\" long, 3\" dia)",
+        "portionGrams": 186.0
+      },
+      {
+        "fdcId": 170108,
+        "name": "Peppers, sweet, red, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (approx 2-3/4\" long, 2-1/2 dia.)",
+        "portionGrams": 119.0
+      }
+    ]
+  },
+  {
+    "slug": "yellow-onion",
+    "name": "Yellow onion",
+    "group": "Vegetables",
+    "note": "These general onion entries are for plain raw or boiled onion. Onion rings with a batter use a different food record.",
+    "records": [
+      {
+        "fdcId": 170000,
+        "name": "Onions, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium (2-1/2\" dia)",
+        "portionGrams": 110.0
+      },
+      {
+        "fdcId": 170001,
+        "name": "Onions, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium",
+        "portionGrams": 94.0
+      }
+    ]
+  },
+  {
+    "slug": "garlic",
+    "name": "Garlic",
+    "group": "Vegetables",
+    "note": "A clove is much smaller than 100 g. Use clove weight or the amount of chopped garlic actually in a recipe.",
+    "records": [
+      {
+        "fdcId": 169230,
+        "name": "Garlic, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 clove",
+        "portionGrams": 3.0
+      }
+    ]
+  },
+  {
+    "slug": "leeks",
+    "name": "Leeks",
+    "group": "Vegetables",
+    "note": "The USDA basis is the bulb and lower part of the leaves. The discarded dark tops should not be included in the portion weight.",
+    "records": [
+      {
+        "fdcId": 169246,
+        "name": "Leeks, (bulb and lower leaf-portion), raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 89.0
+      },
+      {
+        "fdcId": 168426,
+        "name": "Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 leek",
+        "portionGrams": 124.0
+      }
+    ]
+  },
+  {
+    "slug": "celery",
+    "name": "Celery",
+    "group": "Vegetables",
+    "note": "These entries cover stalk celery. Celery root is a different vegetable and has its own data.",
+    "records": [
+      {
+        "fdcId": 169988,
+        "name": "Celery, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup chopped",
+        "portionGrams": 101.0
+      },
+      {
+        "fdcId": 169989,
+        "name": "Celery, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, diced",
+        "portionGrams": 150.0
+      }
+    ]
+  },
+  {
+    "slug": "asparagus",
+    "name": "Asparagus",
+    "group": "Vegetables",
+    "note": "Use trimmed edible weight rather than the full bunch. The frozen cooked entry is available if that matches preparation.",
+    "records": [
+      {
+        "fdcId": 168389,
+        "name": "Asparagus, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 134.0
+      },
+      {
+        "fdcId": 169209,
+        "name": "Asparagus, frozen, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 180.0
+      }
+    ]
+  },
+  {
+    "slug": "artichokes",
+    "name": "Artichokes",
+    "group": "Vegetables",
+    "note": "Only the edible parts belong in the serving weight. Oil-packed marinated hearts need a separate label if you use them.",
+    "records": [
+      {
+        "fdcId": 168386,
+        "name": "Artichokes, (globe or french), cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 artichoke, medium",
+        "portionGrams": 120.0
+      },
+      {
+        "fdcId": 169205,
+        "name": "Artichokes, (globe or french), raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 artichoke, medium",
+        "portionGrams": 128.0
+      }
+    ]
+  },
+  {
+    "slug": "beets",
+    "name": "Beets",
+    "group": "Vegetables",
+    "note": "The raw beet entry refers to the root. Beet greens are a separate ingredient.",
+    "records": [
+      {
+        "fdcId": 169145,
+        "name": "Beets, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 136.0
+      }
+    ]
+  },
+  {
+    "slug": "eggplant",
+    "name": "Eggplant",
+    "group": "Vegetables",
+    "note": "These entries cover plain eggplant. In eggplant Parmesan, cheese and any egg in the coating are separate inputs.",
+    "records": [
+      {
+        "fdcId": 169228,
+        "name": "Eggplant, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 82.0
+      },
+      {
+        "fdcId": 169229,
+        "name": "Eggplant, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup (1\" cubes)",
+        "portionGrams": 99.0
+      }
+    ]
+  },
+  {
+    "slug": "zucchini",
+    "name": "Zucchini",
+    "group": "Vegetables",
+    "note": "Raw and boiled zucchini are both represented. For zucchini bread, track the other batter ingredients before dividing by slices.",
+    "records": [
+      {
+        "fdcId": 169291,
+        "name": "Squash, summer, zucchini, includes skin, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 medium",
+        "portionGrams": 196.0
+      },
+      {
+        "fdcId": 169292,
+        "name": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, sliced",
+        "portionGrams": 180.0
+      }
+    ]
+  },
+  {
+    "slug": "butternut-squash",
+    "name": "Butternut squash",
+    "group": "Vegetables",
+    "note": "The first record describes baked squash without salt. A puréed soup often adds a dairy or fortified beverage ingredient.",
+    "records": [
+      {
+        "fdcId": 169296,
+        "name": "Squash, winter, butternut, cooked, baked, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 205.0
+      },
+      {
+        "fdcId": 169295,
+        "name": "Squash, winter, butternut, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 140.0
+      }
+    ]
+  },
+  {
+    "slug": "acorn-squash",
+    "name": "Acorn squash",
+    "group": "Vegetables",
+    "note": "Use baked flesh weight when calculating a serving. Seeds and discarded skin should be left out if you do not eat them.",
+    "records": [
+      {
+        "fdcId": 169293,
+        "name": "Squash, winter, acorn, cooked, baked, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 205.0
+      },
+      {
+        "fdcId": 168472,
+        "name": "Squash, winter, acorn, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 140.0
+      }
+    ]
+  },
+  {
+    "slug": "spaghetti-squash",
+    "name": "Spaghetti squash",
+    "group": "Vegetables",
+    "note": "The cooked record covers squash strands as food, independent of the pasta sauce or cheese you serve with them.",
+    "records": [
+      {
+        "fdcId": 169299,
+        "name": "Squash, winter, spaghetti, cooked, boiled, drained, or baked, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 155.0
+      },
+      {
+        "fdcId": 169298,
+        "name": "Squash, winter, spaghetti, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, cubes",
+        "portionGrams": 101.0
+      }
+    ]
+  },
+  {
+    "slug": "okra",
+    "name": "Okra",
+    "group": "Vegetables",
+    "note": "Compare plain boiled or raw okra using eligible weights. Breaded fried okra includes ingredients outside both records.",
+    "records": [
+      {
+        "fdcId": 169261,
+        "name": "Okra, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup slices",
+        "portionGrams": 80.0
+      },
+      {
+        "fdcId": 169260,
+        "name": "Okra, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 100.0
+      }
+    ]
+  },
+  {
+    "slug": "white-rice",
+    "name": "White rice",
+    "group": "Grains, beans and nuts",
+    "note": "The entries include cooked and raw rice. Added nutrients in enriched rice are identified separately from the vitamin D field.",
+    "records": [
+      {
+        "fdcId": 168878,
+        "name": "Rice, white, long-grain, regular, enriched, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 158.0
+      },
+      {
+        "fdcId": 168877,
+        "name": "Rice, white, long-grain, regular, raw, enriched",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 185.0
+      },
+      {
+        "fdcId": 169759,
+        "name": "Rice, white, long-grain, parboiled, unenriched, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 158.0
+      }
+    ]
+  },
+  {
+    "slug": "brown-rice",
+    "name": "Brown rice",
+    "group": "Grains, beans and nuts",
+    "note": "Weigh cooked rice against a cooked row because absorbed water changes the serving mass.",
+    "records": [
+      {
+        "fdcId": 169704,
+        "name": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 202.0
+      },
+      {
+        "fdcId": 169703,
+        "name": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 185.0
+      }
+    ]
+  },
+  {
+    "slug": "wild-rice",
+    "name": "Wild rice",
+    "group": "Grains, beans and nuts",
+    "note": "A packaged wild-rice blend can include other grains and seasonings. The records here describe plain wild rice.",
+    "records": [
+      {
+        "fdcId": 168897,
+        "name": "Wild rice, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 164.0
+      },
+      {
+        "fdcId": 169726,
+        "name": "Wild rice, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 160.0
+      }
+    ]
+  },
+  {
+    "slug": "quinoa",
+    "name": "Quinoa",
+    "group": "Grains, beans and nuts",
+    "note": "Use cooked quinoa for a plated serving. A dry weight can be more useful when calculating the nutrient contribution of a whole recipe.",
+    "records": [
+      {
+        "fdcId": 168917,
+        "name": "Quinoa, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 185.0
+      },
+      {
+        "fdcId": 168874,
+        "name": "Quinoa, uncooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 170.0
+      }
+    ]
+  },
+  {
+    "slug": "millet",
+    "name": "Millet",
+    "group": "Grains, beans and nuts",
+    "note": "Plain cooked and raw millet are available. In a porridge, the liquid used to cook the grain may add vitamin D.",
+    "records": [
+      {
+        "fdcId": 168871,
+        "name": "Millet, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 174.0
+      },
+      {
+        "fdcId": 169702,
+        "name": "Millet, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 200.0
+      }
+    ]
+  },
+  {
+    "slug": "barley",
+    "name": "Barley",
+    "group": "Grains, beans and nuts",
+    "note": "The entry covers pearled barley cooked on its own. A soup with barley can contain other ingredients that change the total.",
+    "records": [
+      {
+        "fdcId": 170285,
+        "name": "Barley, pearled, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 157.0
+      }
+    ]
+  },
+  {
+    "slug": "bulgur",
+    "name": "Bulgur",
+    "group": "Grains, beans and nuts",
+    "note": "Prepared bulgur is listed by cooked weight. Use the weight of the grain component if it is mixed with dressing or dairy.",
+    "records": [
+      {
+        "fdcId": 170287,
+        "name": "Bulgur, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 182.0
+      }
+    ]
+  },
+  {
+    "slug": "buckwheat-groats",
+    "name": "Buckwheat groats",
+    "group": "Grains, beans and nuts",
+    "note": "The reference is for cooked groats. Pancakes made with buckwheat flour have a different ingredient and weight basis.",
+    "records": [
+      {
+        "fdcId": 170686,
+        "name": "Buckwheat groats, roasted, cooked",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 168.0
+      }
+    ]
+  },
+  {
+    "slug": "oats",
+    "name": "Oats",
+    "group": "Grains, beans and nuts",
+    "note": "Plain oats and prepared instant oatmeal can have different fortification. Check individual sachets and count fortified cooking liquid separately.",
+    "records": [
+      {
+        "fdcId": 173904,
+        "name": "Cereals, oats, regular and quick, not fortified, dry",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 81.0
+      }
+    ]
+  },
+  {
+    "slug": "pasta",
+    "name": "Pasta",
+    "group": "Grains, beans and nuts",
+    "note": "Plain cooked pasta is the base. In a meal, account for fish, cheese or egg in the sauce separately.",
+    "records": [
+      {
+        "fdcId": 169737,
+        "name": "Pasta, cooked, enriched, without added salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup spaghetti not packed",
+        "portionGrams": 124.0
+      },
+      {
+        "fdcId": 168910,
+        "name": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup spaghetti not packed",
+        "portionGrams": 117.0
+      },
+      {
+        "fdcId": 168928,
+        "name": "Pasta, cooked, unenriched, without added salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup spaghetti not packed",
+        "portionGrams": 124.0
+      }
+    ]
+  },
+  {
+    "slug": "egg-noodles",
+    "name": "Egg noodles",
+    "group": "Grains, beans and nuts",
+    "note": "The reference is for cooked spinach egg noodles. Other egg noodles can differ in how much egg they contain.",
+    "records": [
+      {
+        "fdcId": 169734,
+        "name": "Noodles, egg, spinach, enriched, cooked",
+        "mcgPer100g": 0.1,
+        "portion": "1 cup",
+        "portionGrams": 160.0
+      }
+    ]
+  },
+  {
+    "slug": "lentils",
+    "name": "Lentils",
+    "group": "Grains, beans and nuts",
+    "note": "Use drained cooked weight for lentils served plain. Lentil soup has a different ingredient-to-water ratio.",
+    "records": [
+      {
+        "fdcId": 172421,
+        "name": "Lentils, mature seeds, cooked, boiled, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 198.0
+      }
+    ]
+  },
+  {
+    "slug": "chickpeas",
+    "name": "Chickpeas",
+    "group": "Grains, beans and nuts",
+    "note": "The entrée or salad may count chickpeas by drained weight. Hummus has a separate recipe profile.",
+    "records": [
+      {
+        "fdcId": 173757,
+        "name": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 164.0
+      }
+    ]
+  },
+  {
+    "slug": "black-beans",
+    "name": "Black beans",
+    "group": "Grains, beans and nuts",
+    "note": "The reference is for cooked mature beans. Seasoned canned black beans can include sauce and should use a label if available.",
+    "records": [
+      {
+        "fdcId": 173735,
+        "name": "Beans, black, mature seeds, cooked, boiled, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 172.0
+      }
+    ]
+  },
+  {
+    "slug": "kidney-beans",
+    "name": "Kidney beans",
+    "group": "Grains, beans and nuts",
+    "note": "Use cooked and drained beans for this entry. Mixed chili can draw vitamin D from its other ingredients.",
+    "records": [
+      {
+        "fdcId": 175194,
+        "name": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 177.0
+      }
+    ]
+  },
+  {
+    "slug": "pinto-beans",
+    "name": "Pinto beans",
+    "group": "Grains, beans and nuts",
+    "note": "The record covers plain cooked pinto beans. Refried beans can include different fats or other added ingredients.",
+    "records": [
+      {
+        "fdcId": 175200,
+        "name": "Beans, pinto, mature seeds, cooked, boiled, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 171.0
+      }
+    ]
+  },
+  {
+    "slug": "navy-beans",
+    "name": "Navy beans",
+    "group": "Grains, beans and nuts",
+    "note": "Plain navy beans are separate from baked beans in sauce. Use the record matching what you serve.",
+    "records": [
+      {
+        "fdcId": 173746,
+        "name": "Beans, navy, mature seeds, cooked, boiled, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 182.0
+      }
+    ]
+  },
+  {
+    "slug": "lima-beans",
+    "name": "Lima beans",
+    "group": "Grains, beans and nuts",
+    "note": "These entries describe immature lima beans. Dried mature lima beans use a separate reference.",
+    "records": [
+      {
+        "fdcId": 169135,
+        "name": "Lima beans, immature seeds, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 170.0
+      },
+      {
+        "fdcId": 168396,
+        "name": "Lima beans, immature seeds, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 156.0
+      }
+    ]
+  },
+  {
+    "slug": "mung-bean-sprouts",
+    "name": "Mung bean sprouts",
+    "group": "Grains, beans and nuts",
+    "note": "The raw and cooked records cover sprouts. Whole cooked mung beans are a separate ingredient.",
+    "records": [
+      {
+        "fdcId": 169957,
+        "name": "Mung beans, mature seeds, sprouted, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 104.0
+      },
+      {
+        "fdcId": 169137,
+        "name": "Mung beans, mature seeds, sprouted, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 124.0
+      }
+    ]
+  },
+  {
+    "slug": "green-peas",
+    "name": "Green peas",
+    "group": "Grains, beans and nuts",
+    "note": "This record is for plain boiled peas. Peas in a cream sauce need the values of the sauce ingredients as well.",
+    "records": [
+      {
+        "fdcId": 170420,
+        "name": "Peas, green, cooked, boiled, drained, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 160.0
+      }
+    ]
+  },
+  {
+    "slug": "tofu",
+    "name": "Tofu",
+    "group": "Grains, beans and nuts",
+    "note": "Calcium-set tofu can contain added calcium independently of vitamin D. Any vitamin D fortification should be identified separately.",
+    "records": [
+      {
+        "fdcId": 172475,
+        "name": "Tofu, raw, firm, prepared with calcium sulfate",
+        "mcgPer100g": 0.0,
+        "portion": "0.5 cup",
+        "portionGrams": 126.0
+      }
+    ]
+  },
+  {
+    "slug": "tempeh",
+    "name": "Tempeh",
+    "group": "Grains, beans and nuts",
+    "note": "The plain cooked reference is for fermented soybeans. Compare a packaged flavored product using the information on its label.",
+    "records": [
+      {
+        "fdcId": 172467,
+        "name": "Tempeh, cooked",
+        "mcgPer100g": 0.0
+      }
+    ]
+  },
+  {
+    "slug": "edamame",
+    "name": "Edamame",
+    "group": "Grains, beans and nuts",
+    "note": "Use the edible bean weight. For edamame served in pods, leave the pods out of the calculation.",
+    "records": [
+      {
+        "fdcId": 168411,
+        "name": "Edamame, frozen, prepared",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 155.0
+      }
+    ]
+  },
+  {
+    "slug": "almonds",
+    "name": "Almonds",
+    "group": "Grains, beans and nuts",
+    "note": "Whole almonds differ from almond beverages with added vitamin D. Use the nut weight for this entry.",
+    "records": [
+      {
+        "fdcId": 170567,
+        "name": "Nuts, almonds",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz (23 whole kernels)",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "walnuts",
+    "name": "Walnuts",
+    "group": "Grains, beans and nuts",
+    "note": "The USDA reference covers edible kernels. Do not use shell-on weight for a portion.",
+    "records": [
+      {
+        "fdcId": 170187,
+        "name": "Nuts, walnuts, english",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz (14 halves)",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "cashews",
+    "name": "Cashews",
+    "group": "Grains, beans and nuts",
+    "note": "The record describes plain raw cashew kernels. A fortified cashew drink is a separate formulated food.",
+    "records": [
+      {
+        "fdcId": 170162,
+        "name": "Nuts, cashew nuts, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "pistachios",
+    "name": "Pistachios",
+    "group": "Grains, beans and nuts",
+    "note": "Use shelled kernel weight when comparing servings. In-shell weight includes material that is typically discarded.",
+    "records": [
+      {
+        "fdcId": 170184,
+        "name": "Nuts, pistachio nuts, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 oz (49 kernels)",
+        "portionGrams": 28.35
+      }
+    ]
+  },
+  {
+    "slug": "peanuts",
+    "name": "Peanuts",
+    "group": "Grains, beans and nuts",
+    "note": "The listing is for edible peanut kernels. In a peanut butter sandwich, use the peanut butter and bread weights separately.",
+    "records": [
+      {
+        "fdcId": 172430,
+        "name": "Peanuts, all types, raw",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 146.0
+      }
+    ]
+  },
+  {
+    "slug": "peanut-butter",
+    "name": "Peanut butter",
+    "group": "Grains, beans and nuts",
+    "note": "This reference is for smooth unsalted spread. Measure the spread amount and check the label for other formulations.",
+    "records": [
+      {
+        "fdcId": 172470,
+        "name": "Peanut butter, smooth style, without salt",
+        "mcgPer100g": 0.0,
+        "portion": "2 tbsp",
+        "portionGrams": 32.0
+      }
+    ]
+  },
+  {
+    "slug": "sunflower-seeds",
+    "name": "Sunflower seeds",
+    "group": "Grains, beans and nuts",
+    "note": "Use the weight of kernels rather than whole seeds in their hulls.",
+    "records": [
+      {
+        "fdcId": 170562,
+        "name": "Seeds, sunflower seed kernels, dried",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup, with hulls, edible yield",
+        "portionGrams": 46.0
+      }
+    ]
+  },
+  {
+    "slug": "pumpkin-seeds",
+    "name": "Pumpkin seeds",
+    "group": "Grains, beans and nuts",
+    "note": "The record covers dried kernels, often sold as pepitas. Pumpkin flesh and shell-on roasted seeds use other records.",
+    "records": [
+      {
+        "fdcId": 170556,
+        "name": "Seeds, pumpkin and squash seed kernels, dried",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 129.0
+      }
+    ]
+  },
+  {
+    "slug": "hummus",
+    "name": "Hummus",
+    "group": "Grains, beans and nuts",
+    "note": "The USDA has records for both home-prepared and commercial hummus. For a snack plate, calculate the hummus and any accompanying cheese or bread separately.",
+    "records": [
+      {
+        "fdcId": 172454,
+        "name": "Hummus, home prepared",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 246.0
+      },
+      {
+        "fdcId": 174289,
+        "name": "Hummus, commercial",
+        "mcgPer100g": 0.0,
+        "portion": "1 cup",
+        "portionGrams": 246.0
+      }
+    ]
+  },
+  {
+    "slug": "flaxseed",
+    "name": "Flaxseed",
+    "group": "Grains, beans and nuts",
+    "note": "A small spoonful is a convenient unit for a recipe. The weight and vitamin D contribution are independent of any fortified ingredient mixed with it.",
+    "records": [
+      {
+        "fdcId": 169414,
+        "name": "Seeds, flaxseed",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp, whole",
+        "portionGrams": 10.3
+      }
+    ]
+  },
+  {
+    "slug": "sesame-seeds",
+    "name": "Sesame seeds",
+    "group": "Grains, beans and nuts",
+    "note": "Whole seeds and tahini are separate forms. Use this record for the weight of dry seeds used as a topping.",
+    "records": [
+      {
+        "fdcId": 170150,
+        "name": "Seeds, sesame seeds, whole, dried",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 9.0
+      }
+    ]
+  },
+  {
+    "slug": "tahini",
+    "name": "Tahini",
+    "group": "Grains, beans and nuts",
+    "note": "This record uses sesame paste. When estimating hummus, scale the tahini by its contribution to the recipe.",
+    "records": [
+      {
+        "fdcId": 170189,
+        "name": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+        "mcgPer100g": 0.0,
+        "portion": "1 tbsp",
+        "portionGrams": 15.0
+      }
+    ]
+  },
+  {
+    "slug": "chicken-breast",
+    "name": "Chicken breast",
+    "group": "Meat and poultry",
+    "note": "The reference excludes skin and bones. For a skin-on portion, match the preparation and edible weight to a suitable record.",
+    "records": [
+      {
+        "fdcId": 171477,
+        "name": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+        "mcgPer100g": 0.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "chicken-thigh",
+    "name": "Chicken thigh",
+    "group": "Meat and poultry",
+    "note": "Use roasted thigh meat after removing bones and skin. A breaded or sauced thigh can have other sources of vitamin D in the recipe.",
+    "records": [
+      {
+        "fdcId": 172388,
+        "name": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+        "mcgPer100g": 0.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "chicken-liver",
+    "name": "Chicken liver",
+    "group": "Meat and poultry",
+    "note": "The reference uses simmered liver weight. Pâté includes other ingredients and its serving size can differ.",
+    "records": [
+      {
+        "fdcId": 171061,
+        "name": "Chicken, liver, all classes, cooked, simmered",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "turkey-breast",
+    "name": "Turkey breast",
+    "group": "Meat and poultry",
+    "note": "The record is for roasted meat from a whole turkey. Packaged deli turkey may contain additional ingredients.",
+    "records": [
+      {
+        "fdcId": 171496,
+        "name": "Turkey, whole, breast, meat only, cooked, roasted",
+        "mcgPer100g": 0.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "pork-tenderloin",
+    "name": "Pork tenderloin",
+    "group": "Meat and poultry",
+    "note": "Use the cooked lean portion. Other loin cuts and sausages have different fat and ingredient profiles.",
+    "records": [
+      {
+        "fdcId": 168250,
+        "name": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted",
+        "mcgPer100g": 0.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "beef-liver",
+    "name": "Beef liver",
+    "group": "Meat and poultry",
+    "note": "The braised record is for cooked liver. An estimate for liver pâté would also need the fat and other ingredients.",
+    "records": [
+      {
+        "fdcId": 168626,
+        "name": "Beef, variety meats and by-products, liver, cooked, braised",
+        "mcgPer100g": 1.2,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "ground-beef",
+    "name": "Ground beef",
+    "group": "Meat and poultry",
+    "note": "The value applies to a specific lean-to-fat ratio and cooking method. Use cooked patty weight without the bun and toppings.",
+    "records": [
+      {
+        "fdcId": 174031,
+        "name": "Beef, ground, 90% lean meat / 10% fat, patty, cooked, broiled",
+        "mcgPer100g": 0.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "bacon",
+    "name": "Bacon",
+    "group": "Meat and poultry",
+    "note": "Cooked slice weight reflects rendered fat and moisture loss. Use the cooked record if you weigh after frying.",
+    "records": [
+      {
+        "fdcId": 168322,
+        "name": "Pork, cured, bacon, pre-sliced, cooked, pan-fried",
+        "mcgPer100g": 0.4,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      },
+      {
+        "fdcId": 167712,
+        "name": "Pork, cured, bacon, cooked, broiled, pan-fried or roasted, reduced sodium",
+        "mcgPer100g": 1.0,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "salami",
+    "name": "Salami",
+    "group": "Meat and poultry",
+    "note": "A few thin slices usually weigh much less than 100 g. Check a packaged salami's label if the meat blend differs.",
+    "records": [
+      {
+        "fdcId": 174582,
+        "name": "Salami, dry or hard, pork, beef",
+        "mcgPer100g": 0.9,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "pepperoni",
+    "name": "Pepperoni",
+    "group": "Meat and poultry",
+    "note": "Calculate from the pepperoni's weight separately from the crust and cheese in pizza.",
+    "records": [
+      {
+        "fdcId": 174575,
+        "name": "Pepperoni, beef and pork, sliced",
+        "mcgPer100g": 1.3,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "ham",
+    "name": "Ham",
+    "group": "Meat and poultry",
+    "note": "Use the weight of the actual deli portion rather than the sandwich it is served in.",
+    "records": [
+      {
+        "fdcId": 173864,
+        "name": "Ham, sliced, regular (approximately 11% fat)",
+        "mcgPer100g": 0.7,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  },
+  {
+    "slug": "roast-duck",
+    "name": "Roast duck",
+    "group": "Meat and poultry",
+    "note": "The reference excludes skin. A portion served with skin has a different composition.",
+    "records": [
+      {
+        "fdcId": 172411,
+        "name": "Duck, domesticated, meat only, cooked, roasted",
+        "mcgPer100g": 0.1,
+        "portion": "Approx. 3 oz",
+        "portionGrams": 85
+      }
+    ]
+  }
+]

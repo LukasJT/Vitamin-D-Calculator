@@ -1,0 +1,6299 @@
+[
+  {
+    "slug": "pancakes",
+    "name": "Pancakes",
+    "group": "Breakfast and brunch",
+    "note": "Compare an unadorned pancake with the fruit version before adding butter, milk or other sides.",
+    "records": [
+      {
+        "fdcId": 2708304,
+        "name": "Pancakes, plain",
+        "mcgPer100g": 1.0,
+        "foodCode": "55101000",
+        "portion": "1 medium pancake",
+        "portionGrams": 50,
+        "otherPortions": [
+          {
+            "portion": "1 miniature/bite size pancake",
+            "portionGrams": 10
+          },
+          {
+            "portion": "1 silver dollar pancake",
+            "portionGrams": 20
+          }
+        ]
+      },
+      {
+        "fdcId": 2708306,
+        "name": "Pancakes, fruit",
+        "mcgPer100g": 0.7,
+        "foodCode": "55103000",
+        "portion": "1 medium pancake",
+        "portionGrams": 50
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Pancakes, plain, dry mix, incomplete (includes buttermilk)",
+      "Eggs, Grade A, Large, egg whole",
+      "Oil or table fat, NFS"
+    ]
+  },
+  {
+    "slug": "waffles",
+    "name": "Waffles",
+    "group": "Breakfast and brunch",
+    "note": "Count waffles by their actual size. A small toaster waffle and a large Belgian-style waffle can have different weights.",
+    "records": [
+      {
+        "fdcId": 2708325,
+        "name": "Waffle, plain",
+        "mcgPer100g": 1.1,
+        "foodCode": "55201000",
+        "portion": "1 medium waffle",
+        "portionGrams": 75,
+        "otherPortions": [
+          {
+            "portion": "1 thick / Belgian waffle",
+            "portionGrams": 135
+          },
+          {
+            "portion": "1 miniature/bite size waffle",
+            "portionGrams": 10
+          }
+        ]
+      },
+      {
+        "fdcId": 2708326,
+        "name": "Waffle, fruit",
+        "mcgPer100g": 0.9,
+        "foodCode": "55203000",
+        "portion": "1 medium waffle",
+        "portionGrams": 75
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Pancakes, plain, dry mix, incomplete (includes buttermilk)",
+      "Eggs, Grade A, Large, egg whole",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "french-toast",
+    "name": "French toast",
+    "group": "Breakfast and brunch",
+    "note": "The dip mixture contributes alongside the bread. Compare plain, frozen and stick forms using the portion that matches what you ate.",
+    "records": [
+      {
+        "fdcId": 2708335,
+        "name": "French toast, plain",
+        "mcgPer100g": 1.2,
+        "foodCode": "55301000",
+        "portion": "1 slice, any size",
+        "portionGrams": 65
+      },
+      {
+        "fdcId": 2708332,
+        "name": "French toast, frozen",
+        "mcgPer100g": 0.7,
+        "foodCode": "55300020",
+        "portion": "1 slice, NFS",
+        "portionGrams": 60
+      },
+      {
+        "fdcId": 2708338,
+        "name": "French toast sticks",
+        "mcgPer100g": 0.4,
+        "foodCode": "55301031",
+        "portion": "1 stick",
+        "portionGrams": 45
+      }
+    ],
+    "ingredients": [
+      "Bread, white, commercially prepared",
+      "Eggs, Grade A, Large, egg whole",
+      "Milk, NFS",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "crepes",
+    "name": "Crêpes",
+    "group": "Breakfast and brunch",
+    "note": "A plain crêpe is the baseline. Fruit and chocolate fillings add weight and change the value per crêpe.",
+    "records": [
+      {
+        "fdcId": 2708342,
+        "name": "Crepe, plain",
+        "mcgPer100g": 1.5,
+        "foodCode": "55401000",
+        "portion": "1 crepe, any size",
+        "portionGrams": 65
+      },
+      {
+        "fdcId": 2708037,
+        "name": "Crepe, fruit filled",
+        "mcgPer100g": 1.0,
+        "foodCode": "53430200",
+        "portion": "1 crepe with filling, any size",
+        "portionGrams": 80
+      },
+      {
+        "fdcId": 2708036,
+        "name": "Crepe, chocolate filled",
+        "mcgPer100g": 0.7,
+        "foodCode": "53430100",
+        "portion": "1 crepe with filling, any size",
+        "portionGrams": 80
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Eggs, Grade A, Large, egg whole",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Shortening, vegetable, household, composite"
+    ]
+  },
+  {
+    "slug": "spinach-quiche",
+    "name": "Spinach quiche",
+    "group": "Breakfast and brunch",
+    "note": "Compare the spinach and cheese-only examples by slice weight. Account separately for sides served with quiche.",
+    "records": [
+      {
+        "fdcId": 2708732,
+        "name": "Spinach quiche, meatless",
+        "mcgPer100g": 0.9,
+        "foodCode": "58125120",
+        "portion": "1 piece (1/8 of 9\" dia)",
+        "portionGrams": 143,
+        "otherPortions": [
+          {
+            "portion": "1 individual quiche",
+            "portionGrams": 113
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 160
+          }
+        ]
+      },
+      {
+        "fdcId": 2708733,
+        "name": "Cheese quiche, meatless",
+        "mcgPer100g": 1.2,
+        "foodCode": "58125180",
+        "portion": "1 piece (1/8 of 9\" dia)",
+        "portionGrams": 192
+      }
+    ],
+    "ingredients": [
+      "Cream, heavy",
+      "Spinach, cooked, as ingredient",
+      "Cheese, swiss",
+      "Eggs, Grade A, Large, egg whole"
+    ]
+  },
+  {
+    "slug": "huevos-rancheros",
+    "name": "Huevos rancheros",
+    "group": "Breakfast and brunch",
+    "note": "Use the whole assembled serving for this reference, including the egg and tortilla.",
+    "records": [
+      {
+        "fdcId": 2707191,
+        "name": "Huevos rancheros",
+        "mcgPer100g": 1.1,
+        "foodCode": "32105180",
+        "portion": "1 egg",
+        "portionGrams": 118,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 135
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Sauce, salsa, ready-to-serve",
+      "Eggs, Grade A, Large, egg whole",
+      "Tortillas, ready-to-bake or -fry, corn",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "chilaquiles",
+    "name": "Chilaquiles",
+    "group": "Breakfast and brunch",
+    "note": "This is a prepared plate estimate. Add a separately served fried egg only if it is absent from the portion you logged.",
+    "records": [
+      {
+        "fdcId": 2708505,
+        "name": "Chilaquiles",
+        "mcgPer100g": 0.8,
+        "foodCode": "58100360",
+        "portion": "1 cup",
+        "portionGrams": 170
+      }
+    ],
+    "ingredients": [
+      "Tortillas, ready-to-bake or -fry, corn",
+      "Egg, whole, fried no added fat",
+      "Cheese and Queso as ingredient",
+      "Tomatoes as ingredient in omelet"
+    ]
+  },
+  {
+    "slug": "hash-browns",
+    "name": "Hash browns",
+    "group": "Breakfast and brunch",
+    "note": "Fresh, fast-food and cheese versions illustrate why a patty is easier to compare by grams than by count.",
+    "records": [
+      {
+        "fdcId": 2709483,
+        "name": "Potato, hash brown, from fresh",
+        "mcgPer100g": 0.0,
+        "foodCode": "71405010",
+        "portion": "1 cup",
+        "portionGrams": 160
+      },
+      {
+        "fdcId": 2709478,
+        "name": "Potato, hash brown, from fast food",
+        "mcgPer100g": 0.0,
+        "foodCode": "71404010",
+        "portion": "1 patty",
+        "portionGrams": 55
+      },
+      {
+        "fdcId": 2709484,
+        "name": "Potato, hash brown, from fresh, with cheese",
+        "mcgPer100g": 0.1,
+        "foodCode": "71405019",
+        "portion": "1 cup",
+        "portionGrams": 160
+      }
+    ],
+    "ingredients": [
+      "Potatoes, baked, flesh, without salt",
+      "Potatoes, baked, flesh and skin, without salt",
+      "Vegetable oil, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "cheese-grits",
+    "name": "Cheese grits",
+    "group": "Breakfast and brunch",
+    "note": "Use the cooked grits weight rather than the dry grain weight. The listed records differ by whether fat was added.",
+    "records": [
+      {
+        "fdcId": 2708369,
+        "name": "Grits, with cheese, fat added",
+        "mcgPer100g": 0.1,
+        "foodCode": "56201092",
+        "portion": "1 cup, cooked",
+        "portionGrams": 240,
+        "otherPortions": [
+          {
+            "portion": "1 packet, dry, yields",
+            "portionGrams": 148
+          },
+          {
+            "portion": "1 oz, dry, yields",
+            "portionGrams": 185
+          }
+        ]
+      },
+      {
+        "fdcId": 2708368,
+        "name": "Grits, with cheese, no added fat",
+        "mcgPer100g": 0.1,
+        "foodCode": "56201091",
+        "portion": "1 cup, cooked",
+        "portionGrams": 240
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Cereals, corn grits, white, regular and quick, enriched, dry",
+      "Cheese, cheddar",
+      "Table fat, NFS"
+    ]
+  },
+  {
+    "slug": "croissants",
+    "name": "Croissants",
+    "group": "Breakfast and brunch",
+    "note": "Butter pastry, cheese filling and chocolate filling have separate records. A mini croissant weighs less than a regular pastry.",
+    "records": [
+      {
+        "fdcId": 2707678,
+        "name": "Croissant",
+        "mcgPer100g": 0.0,
+        "foodCode": "51166000",
+        "portion": "1 medium croissant",
+        "portionGrams": 57,
+        "otherPortions": [
+          {
+            "portion": "1 crescent roll",
+            "portionGrams": 28
+          },
+          {
+            "portion": "1 small croissant",
+            "portionGrams": 42
+          }
+        ]
+      },
+      {
+        "fdcId": 2707679,
+        "name": "Croissant, cheese",
+        "mcgPer100g": 0.0,
+        "foodCode": "51166100",
+        "portion": "1 croissant",
+        "portionGrams": 57
+      },
+      {
+        "fdcId": 2707680,
+        "name": "Croissant, chocolate",
+        "mcgPer100g": 0.0,
+        "foodCode": "51166200",
+        "portion": "1 croissant",
+        "portionGrams": 57
+      }
+    ],
+    "ingredients": [
+      "Croissants, butter"
+    ]
+  },
+  {
+    "slug": "cinnamon-rolls",
+    "name": "Cinnamon rolls",
+    "group": "Breakfast and brunch",
+    "note": "The frosted and unfrosted examples include the whole roll. Record icing separately only if your chosen reference excludes it.",
+    "records": [
+      {
+        "fdcId": 2707668,
+        "name": "Roll, sweet, cinnamon bun, frosted",
+        "mcgPer100g": 0.0,
+        "foodCode": "51160110",
+        "portion": "1 medium",
+        "portionGrams": 90,
+        "otherPortions": [
+          {
+            "portion": "1 Little Debbie",
+            "portionGrams": 66
+          },
+          {
+            "portion": "1 Cinnabon",
+            "portionGrams": 240
+          }
+        ]
+      },
+      {
+        "fdcId": 2707667,
+        "name": "Roll, sweet, cinnamon bun, no frosting",
+        "mcgPer100g": 0.0,
+        "foodCode": "51160100",
+        "portion": "1 medium",
+        "portionGrams": 90
+      }
+    ],
+    "ingredients": [
+      "Cinnamon buns, frosted (includes honey buns)"
+    ]
+  },
+  {
+    "slug": "pumpkin-muffins",
+    "name": "Pumpkin muffins",
+    "group": "Breakfast and brunch",
+    "note": "Use the muffin's baked weight if it comes from a jumbo bakery pan.",
+    "records": [
+      {
+        "fdcId": 2707843,
+        "name": "Muffin, pumpkin",
+        "mcgPer100g": 0.5,
+        "foodCode": "52306500",
+        "portion": "1 medium",
+        "portionGrams": 130,
+        "otherPortions": [
+          {
+            "portion": "1 miniature",
+            "portionGrams": 25
+          },
+          {
+            "portion": "1 small",
+            "portionGrams": 70
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Pumpkin, canned, without salt",
+      "Milk, NFS",
+      "Sugars, brown"
+    ]
+  },
+  {
+    "slug": "chocolate-chip-muffins",
+    "name": "Chocolate chip muffins",
+    "group": "Breakfast and brunch",
+    "note": "This entry is for the muffin, including the chips. A mini muffin should use its own portion weight.",
+    "records": [
+      {
+        "fdcId": 2707832,
+        "name": "Muffin, chocolate chip",
+        "mcgPer100g": 0.5,
+        "foodCode": "52302500",
+        "portion": "1 medium",
+        "portionGrams": 130,
+        "otherPortions": [
+          {
+            "portion": "1 100 calorie package",
+            "portionGrams": 25
+          },
+          {
+            "portion": "1 small",
+            "portionGrams": 70
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Milk, NFS",
+      "Candies, semisweet chocolate",
+      "Sugars, brown"
+    ]
+  },
+  {
+    "slug": "apple-strudel",
+    "name": "Apple strudel",
+    "group": "Breakfast and brunch",
+    "note": "A slice weighed with added ice cream will overstate the strudel contribution. Use the pastry weight first.",
+    "records": [
+      {
+        "fdcId": 2708039,
+        "name": "Strudel, apple",
+        "mcgPer100g": 0.1,
+        "foodCode": "53440000",
+        "portion": "1 piece",
+        "portionGrams": 125
+      }
+    ],
+    "ingredients": [
+      "Applesauce, canned, unsweetened, without added ascorbic acid",
+      "Flour, pastry, unenriched, unbleached",
+      "Sugars, granulated",
+      "Butter, stick, unsalted"
+    ]
+  },
+  {
+    "slug": "scones",
+    "name": "Scones",
+    "group": "Breakfast and brunch",
+    "note": "Compare plain and fruit scones at the same baked weight. Count any clotted cream as a separate ingredient.",
+    "records": [
+      {
+        "fdcId": 2707808,
+        "name": "Scone",
+        "mcgPer100g": 0.5,
+        "foodCode": "52105100",
+        "portion": "1 regular",
+        "portionGrams": 70,
+        "otherPortions": [
+          {
+            "portion": "1 miniature",
+            "portionGrams": 20
+          }
+        ]
+      },
+      {
+        "fdcId": 2707809,
+        "name": "Scone, with fruit",
+        "mcgPer100g": 0.5,
+        "foodCode": "52105200",
+        "portion": "1 regular",
+        "portionGrams": 70
+      }
+    ],
+    "ingredients": [
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Milk, NFS",
+      "Butter, stick, unsalted",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "congee",
+    "name": "Congee",
+    "group": "Breakfast and brunch",
+    "note": "The egg version and plain rice porridge have separate records. Pick the one that includes your topping.",
+    "records": [
+      {
+        "fdcId": 2708418,
+        "name": "Congee",
+        "mcgPer100g": 0.0,
+        "foodCode": "56205101",
+        "portion": "1 cup",
+        "portionGrams": 255
+      },
+      {
+        "fdcId": 2708984,
+        "name": "Congee, with egg",
+        "mcgPer100g": 0.5,
+        "foodCode": "58157330",
+        "portion": "1 cup",
+        "portionGrams": 255
+      },
+      {
+        "fdcId": 2708983,
+        "name": "Congee, with vegetables",
+        "mcgPer100g": 0.0,
+        "foodCode": "58157320",
+        "portion": "1 cup",
+        "portionGrams": 255
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Rice, white, long-grain, regular, enriched, cooked",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "egg-foo-yung",
+    "name": "Egg foo yung",
+    "group": "Breakfast and brunch",
+    "note": "The shrimp and beef examples represent different patties. Check whether sauce or rice is included in what you weigh.",
+    "records": [
+      {
+        "fdcId": 2707193,
+        "name": "Egg foo yung, NFS",
+        "mcgPer100g": 1.1,
+        "foodCode": "32105200",
+        "portion": "1 patty",
+        "portionGrams": 86,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 175
+          }
+        ]
+      },
+      {
+        "fdcId": 2707196,
+        "name": "Shrimp egg foo yung",
+        "mcgPer100g": 1.1,
+        "foodCode": "32105230",
+        "portion": "1 cup",
+        "portionGrams": 175
+      },
+      {
+        "fdcId": 2707197,
+        "name": "Beef egg foo yung",
+        "mcgPer100g": 1.1,
+        "foodCode": "32105240",
+        "portion": "1 patty",
+        "portionGrams": 86
+      }
+    ],
+    "ingredients": [
+      "Shrimp egg foo yung"
+    ]
+  },
+  {
+    "slug": "breakfast-pizza",
+    "name": "Breakfast pizza",
+    "group": "Breakfast and brunch",
+    "note": "The record includes egg. Use a conventional cheese pizza reference for a slice without the breakfast topping.",
+    "records": [
+      {
+        "fdcId": 2708699,
+        "name": "Breakfast pizza with egg",
+        "mcgPer100g": 0.5,
+        "foodCode": "58109210",
+        "portion": "1 piece, NFS",
+        "portionGrams": 144,
+        "otherPortions": [
+          {
+            "portion": "1 piece, medium pizza",
+            "portionGrams": 102
+          },
+          {
+            "portion": "1 personal size pizza (5-7\" diameter)",
+            "portionGrams": 212
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Bread, Italian",
+      "Cheese, mozzarella, low moisture, part-skim",
+      "Egg omelet or scrambled egg, no added fat",
+      "Olive oil"
+    ]
+  },
+  {
+    "slug": "deviled-eggs",
+    "name": "Deviled eggs",
+    "group": "Breakfast and brunch",
+    "note": "Two filled halves make one whole egg by count. Choose the listed portion by matching what you were served.",
+    "records": [
+      {
+        "fdcId": 2707181,
+        "name": "Egg, deviled",
+        "mcgPer100g": 2.0,
+        "foodCode": "32102000",
+        "portion": "1 egg",
+        "portionGrams": 30
+      }
+    ],
+    "ingredients": [
+      "Egg, whole, cooked, hard-boiled",
+      "Salad dressing, mayonnaise, regular",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "egg-salad",
+    "name": "Egg salad",
+    "group": "Breakfast and brunch",
+    "note": "The two records cover regular and light mayonnaise. For a sandwich, use a whole-sandwich entry if the bread is on the scale with the filling.",
+    "records": [
+      {
+        "fdcId": 2707182,
+        "name": "Egg salad, made with mayonnaise",
+        "mcgPer100g": 1.8,
+        "foodCode": "32103000",
+        "portion": "1 medium egg",
+        "portionGrams": 68,
+        "otherPortions": [
+          {
+            "portion": "1 egg, NS as to size",
+            "portionGrams": 74
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 222
+          }
+        ]
+      },
+      {
+        "fdcId": 2707183,
+        "name": "Egg salad, made with light mayonnaise",
+        "mcgPer100g": 1.7,
+        "foodCode": "32103015",
+        "portion": "1 medium egg",
+        "portionGrams": 68
+      }
+    ],
+    "ingredients": [
+      "Egg, whole, cooked, hard-boiled",
+      "Salad dressing, mayonnaise, regular",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "breakfast-burrito",
+    "name": "Breakfast burrito",
+    "group": "Breakfast and brunch",
+    "note": "Egg, sausage and bacon versions represent complete wraps. Salsa served on the side can be weighed separately.",
+    "records": [
+      {
+        "fdcId": 2707343,
+        "name": "Egg burrito",
+        "mcgPer100g": 1.5,
+        "foodCode": "34003100",
+        "portion": "1 item, any size",
+        "portionGrams": 180
+      },
+      {
+        "fdcId": 2707344,
+        "name": "Egg burrito, with sausage",
+        "mcgPer100g": 1.5,
+        "foodCode": "34003120",
+        "portion": "1 item, any size",
+        "portionGrams": 190
+      },
+      {
+        "fdcId": 2707345,
+        "name": "Egg burrito, with bacon",
+        "mcgPer100g": 1.5,
+        "foodCode": "34003130",
+        "portion": "1 item, any size",
+        "portionGrams": 190
+      }
+    ],
+    "ingredients": [
+      "Egg omelet or scrambled egg, with cheese, made with oil",
+      "Tortillas, ready-to-bake or -fry, flour, refrigerated"
+    ]
+  },
+  {
+    "slug": "egg-breakfast-sandwich",
+    "name": "Egg breakfast sandwich",
+    "group": "Breakfast and brunch",
+    "note": "English muffin and bagel sandwiches differ in the weight contributed by bread. Compare the entire sandwich as served.",
+    "records": [
+      {
+        "fdcId": 2707315,
+        "name": "Egg sandwich on English muffin",
+        "mcgPer100g": 1.5,
+        "foodCode": "34001300",
+        "portion": "1 regular",
+        "portionGrams": 135,
+        "otherPortions": [
+          {
+            "portion": "1 large",
+            "portionGrams": 205
+          }
+        ]
+      },
+      {
+        "fdcId": 2707316,
+        "name": "Egg sandwich on English muffin, with sausage",
+        "mcgPer100g": 1.5,
+        "foodCode": "34001310",
+        "portion": "1 regular",
+        "portionGrams": 180
+      },
+      {
+        "fdcId": 2707328,
+        "name": "Egg sandwich on bagel",
+        "mcgPer100g": 1.1,
+        "foodCode": "34001600",
+        "portion": "1 regular",
+        "portionGrams": 185
+      }
+    ],
+    "ingredients": [
+      "Muffins, English, plain, enriched, with ca prop (includes sourdough)",
+      "Egg, whole, fried, NS as to fat",
+      "Cheese as ingredient in sandwiches"
+    ]
+  },
+  {
+    "slug": "cornbread",
+    "name": "Cornbread",
+    "group": "Breakfast and brunch",
+    "note": "A prepared mix and a home-recipe alternative contain different ingredients. Use baked weight in either case.",
+    "records": [
+      {
+        "fdcId": 2707810,
+        "name": "Cornbread, prepared from mix",
+        "mcgPer100g": 0.0,
+        "foodCode": "52201000",
+        "portion": "1 cup, crumbled",
+        "portionGrams": 89,
+        "otherPortions": [
+          {
+            "portion": "1 square cornbread (8\" pan)",
+            "portionGrams": 541
+          },
+          {
+            "portion": "1 piece",
+            "portionGrams": 60
+          }
+        ]
+      },
+      {
+        "fdcId": 2707814,
+        "name": "Cornbread muffin, stick, round, made from home recipe",
+        "mcgPer100g": 0.7,
+        "foodCode": "52206060",
+        "portion": "1 medium",
+        "portionGrams": 113
+      }
+    ],
+    "ingredients": [
+      "Bread, cornbread, dry mix, prepared with 2% milk, 80% margarine, and eggs"
+    ]
+  },
+  {
+    "slug": "buttermilk-biscuits",
+    "name": "Buttermilk biscuits",
+    "group": "Breakfast and brunch",
+    "note": "Homemade and refrigerated-dough biscuits have separate estimates. Add sausage gravy separately.",
+    "records": [
+      {
+        "fdcId": 2707804,
+        "name": "Biscuit, home recipe",
+        "mcgPer100g": 0.5,
+        "foodCode": "52104010",
+        "portion": "1 biscuit",
+        "portionGrams": 45
+      },
+      {
+        "fdcId": 2707802,
+        "name": "Biscuit, from refrigerated dough",
+        "mcgPer100g": 0.0,
+        "foodCode": "52102040",
+        "portion": "1 biscuit",
+        "portionGrams": 45
+      }
+    ],
+    "ingredients": [
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Milk, NFS",
+      "Butter, stick, unsalted",
+      "Leavening agents, baking powder, double-acting, sodium aluminum sulfate"
+    ]
+  },
+  {
+    "slug": "salmon-cakes",
+    "name": "Salmon cakes",
+    "group": "Seafood meals",
+    "note": "Use the weight of the cooked patty. A sandwich made with the patty has a separate survey record.",
+    "records": [
+      {
+        "fdcId": 2706552,
+        "name": "Fish, salmon cake or patty",
+        "mcgPer100g": 7.7,
+        "foodCode": "27250070",
+        "portion": "1 ball",
+        "portionGrams": 85
+      }
+    ],
+    "ingredients": [
+      "Fish, salmon, Atlantic, farmed, raw",
+      "Fish, salmon, pink, raw",
+      "Eggs, Grade A, Large, egg whole",
+      "Salad dressing, mayonnaise, regular"
+    ]
+  },
+  {
+    "slug": "fish-tacos",
+    "name": "Fish tacos",
+    "group": "Seafood meals",
+    "note": "Weigh the assembled taco including its tortilla. Side dishes such as rice and beans belong in a separate total.",
+    "records": [
+      {
+        "fdcId": 2708529,
+        "name": "Taco, fish",
+        "mcgPer100g": 2.5,
+        "foodCode": "58102210",
+        "portion": "1 cup",
+        "portionGrams": 120,
+        "otherPortions": [
+          {
+            "portion": "1 miniature",
+            "portionGrams": 50
+          },
+          {
+            "portion": "1 small/regular",
+            "portionGrams": 100
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Fish, NS as to type, fried",
+      "Tortillas, ready-to-bake or -fry, corn",
+      "Vegetable oil, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "fish-sandwiches",
+    "name": "Fish sandwiches",
+    "group": "Seafood meals",
+    "note": "The fried white-bun and grilled examples are complete sandwiches. Use the filet alone only when working from a plain fish record.",
+    "records": [
+      {
+        "fdcId": 2707027,
+        "name": "Fish sandwich, fried, on white bun",
+        "mcgPer100g": 0.3,
+        "foodCode": "27550400",
+        "portion": "1 regular sandwich",
+        "portionGrams": 130,
+        "otherPortions": [
+          {
+            "portion": "1 submarine",
+            "portionGrams": 260
+          },
+          {
+            "portion": "1 sandwich (1 slice bread)",
+            "portionGrams": 65
+          }
+        ]
+      },
+      {
+        "fdcId": 2707031,
+        "name": "Fish sandwich, grilled",
+        "mcgPer100g": 0.4,
+        "foodCode": "27550420",
+        "portion": "1 regular sandwich",
+        "portionGrams": 130
+      }
+    ],
+    "ingredients": [
+      "Fish fillet, fried as ingredient in sandwiches",
+      "Rolls, hamburger or hotdog, plain",
+      "Industrial oil as ingredient in food",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "crab-cake-sandwich",
+    "name": "Crab cake sandwich",
+    "group": "Seafood meals",
+    "note": "Crab, binder and bread all count toward the sandwich weight. A lone crab cake calls for a different comparison.",
+    "records": [
+      {
+        "fdcId": 2707022,
+        "name": "Crab cake sandwich",
+        "mcgPer100g": 0.2,
+        "foodCode": "27550110",
+        "portion": "1 regular sandwich",
+        "portionGrams": 180,
+        "otherPortions": [
+          {
+            "portion": "1 submarine",
+            "portionGrams": 360
+          },
+          {
+            "portion": "1 miniature/slider",
+            "portionGrams": 90
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Crab, cake",
+      "Bread, white, commercially prepared"
+    ]
+  },
+  {
+    "slug": "shrimp-cocktail",
+    "name": "Shrimp cocktail",
+    "group": "Seafood meals",
+    "note": "The entry represents the named dish. Keep chips, crackers or other accompaniments outside its serving weight.",
+    "records": [
+      {
+        "fdcId": 2706449,
+        "name": "Shrimp cocktail",
+        "mcgPer100g": 0.1,
+        "foodCode": "27150110",
+        "portion": "1 cup",
+        "portionGrams": 250,
+        "otherPortions": [
+          {
+            "portion": "1 shrimp with sauce",
+            "portionGrams": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Shrimp, steamed or boiled",
+      "Sauce, cocktail, ready-to-serve"
+    ]
+  },
+  {
+    "slug": "shrimp-scampi",
+    "name": "Shrimp scampi",
+    "group": "Seafood meals",
+    "note": "The survey entry describes scampi. If you serve it on pasta, calculate the pasta separately when it is outside the reference.",
+    "records": [
+      {
+        "fdcId": 2706458,
+        "name": "Shrimp scampi",
+        "mcgPer100g": 0.1,
+        "foodCode": "27150230",
+        "portion": "1 cup",
+        "portionGrams": 250,
+        "otherPortions": [
+          {
+            "portion": "1 shrimp",
+            "portionGrams": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
+      "Butter, stick, salted",
+      "Olive oil",
+      "Garlic, raw"
+    ]
+  },
+  {
+    "slug": "tuna-salad-sandwiches",
+    "name": "Tuna salad sandwiches",
+    "group": "Seafood meals",
+    "note": "Compare a wheat sandwich with a wrap using the weight of the complete serving, including the bread or tortilla.",
+    "records": [
+      {
+        "fdcId": 2707036,
+        "name": "Tuna salad sandwich on wheat",
+        "mcgPer100g": 0.4,
+        "foodCode": "27550735",
+        "portion": "1 regular",
+        "portionGrams": 180,
+        "otherPortions": [
+          {
+            "portion": "1 regular or 6\" submarine",
+            "portionGrams": 270
+          },
+          {
+            "portion": "1 miniature/slider",
+            "portionGrams": 90
+          }
+        ]
+      },
+      {
+        "fdcId": 2707038,
+        "name": "Tuna salad sandwich wrap",
+        "mcgPer100g": 0.8,
+        "foodCode": "27550755",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Tuna salad, made with mayonnaise",
+      "Wheat bread as ingredient in sandwiches"
+    ]
+  },
+  {
+    "slug": "tuna-salad",
+    "name": "Tuna salad",
+    "group": "Seafood meals",
+    "note": "The survey distinguishes tuna salad with egg from tuna salad with cheese. The recorded amount applies to the combined mixture.",
+    "records": [
+      {
+        "fdcId": 2706840,
+        "name": "Tuna salad with egg",
+        "mcgPer100g": 0.8,
+        "foodCode": "27450100",
+        "portion": "1 cup",
+        "portionGrams": 238
+      },
+      {
+        "fdcId": 2706839,
+        "name": "Tuna salad with cheese",
+        "mcgPer100g": 0.7,
+        "foodCode": "27450090",
+        "portion": "1 cup",
+        "portionGrams": 238
+      }
+    ],
+    "ingredients": [
+      "Fish, tuna, light, canned in water, drained solids",
+      "Celery, raw",
+      "Salad dressing, mayonnaise, regular",
+      "Egg, whole, cooked, hard-boiled"
+    ]
+  },
+  {
+    "slug": "tuna-casserole",
+    "name": "Tuna casserole",
+    "group": "Seafood meals",
+    "note": "One USDA example uses vegetables and mushroom sauce without noodles. The macaroni-and-tuna example is useful if your dish has pasta.",
+    "records": [
+      {
+        "fdcId": 2706858,
+        "name": "Tuna casserole with vegetables and mushroom sauce, no noodles",
+        "mcgPer100g": 0.6,
+        "foodCode": "27450510",
+        "portion": "1 cup",
+        "portionGrams": 224
+      },
+      {
+        "fdcId": 2708817,
+        "name": "Macaroni or noodles with cheese and tuna",
+        "mcgPer100g": 0.4,
+        "foodCode": "58145120",
+        "portion": "1 cup",
+        "portionGrams": 230
+      }
+    ],
+    "ingredients": [
+      "Fish, tuna, light, canned in water, drained solids",
+      "Soup, cream of mushroom, canned, condensed",
+      "Milk, NFS",
+      "Mushrooms, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "ceviche",
+    "name": "Ceviche",
+    "group": "Seafood meals",
+    "note": "The seafood mixture is the reference serving. Weigh tostadas or chips alongside it separately.",
+    "records": [
+      {
+        "fdcId": 2706463,
+        "name": "Ceviche",
+        "mcgPer100g": 5.1,
+        "foodCode": "27151030",
+        "portion": "1 cup",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Fish, snapper, mixed species, raw",
+      "Lime juice, raw",
+      "Lemon juice, raw",
+      "Tomatoes, red, ripe, raw, year round average"
+    ]
+  },
+  {
+    "slug": "sushi-rolls",
+    "name": "Sushi rolls",
+    "group": "Seafood meals",
+    "note": "Salmon, tuna and eel rolls are separate survey entries. Compare by roll weight because piece counts vary.",
+    "records": [
+      {
+        "fdcId": 2708963,
+        "name": "Sushi roll, salmon",
+        "mcgPer100g": 3.4,
+        "foodCode": "58151200",
+        "portion": "1 piece",
+        "portionGrams": 30,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 150
+          }
+        ]
+      },
+      {
+        "fdcId": 2708965,
+        "name": "Sushi roll tuna",
+        "mcgPer100g": 0.4,
+        "foodCode": "58151220",
+        "portion": "1 piece",
+        "portionGrams": 30
+      },
+      {
+        "fdcId": 2708962,
+        "name": "Sushi roll, eel",
+        "mcgPer100g": 5.7,
+        "foodCode": "58151190",
+        "portion": "1 piece",
+        "portionGrams": 30
+      }
+    ],
+    "ingredients": [
+      "Rice, white, glutinous, unenriched, cooked",
+      "Fish, salmon, sockeye, raw",
+      "Vinegar, distilled",
+      "Seaweed, laver, raw"
+    ]
+  },
+  {
+    "slug": "calamari",
+    "name": "Calamari",
+    "group": "Seafood meals",
+    "note": "Fried and plainly cooked versions carry different values. Keep dipping sauce separate when the reference describes the squid alone.",
+    "records": [
+      {
+        "fdcId": 2706334,
+        "name": "Calamari, fried",
+        "mcgPer100g": 0.0,
+        "foodCode": "26213140",
+        "portion": "1 item",
+        "portionGrams": 15,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 135
+          }
+        ]
+      },
+      {
+        "fdcId": 2706333,
+        "name": "Calamari, cooked",
+        "mcgPer100g": 0.0,
+        "foodCode": "26213120",
+        "portion": "1 item",
+        "portionGrams": 15
+      }
+    ],
+    "ingredients": [
+      "Mollusks, squid, mixed species, raw",
+      "Breading or batter as ingredient in food",
+      "Vegetable oil, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "salmon-salad",
+    "name": "Salmon salad",
+    "group": "Seafood meals",
+    "note": "Using a whole-salad record accounts for the non-fish ingredients. A plain cooked salmon figure is for the fish portion.",
+    "records": [
+      {
+        "fdcId": 2706826,
+        "name": "Salmon salad",
+        "mcgPer100g": 7.4,
+        "foodCode": "27450030",
+        "portion": "1 cup",
+        "portionGrams": 208
+      }
+    ],
+    "ingredients": [
+      "Fish, salmon, pink, canned, total can contents",
+      "Celery, raw",
+      "Salad dressing, mayonnaise, regular",
+      "Pickle relish, sweet"
+    ]
+  },
+  {
+    "slug": "shrimp-fried-rice",
+    "name": "Shrimp fried rice",
+    "group": "Seafood meals",
+    "note": "The amount applies to cooked rice and shrimp together. It is useful when a serving is already mixed and cannot easily be separated.",
+    "records": [
+      {
+        "fdcId": 2708956,
+        "name": "Rice, fried, with shrimp",
+        "mcgPer100g": 0.0,
+        "foodCode": "58150510",
+        "portion": "1 cup",
+        "portionGrams": 198
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, fried rice, without meat",
+      "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)"
+    ]
+  },
+  {
+    "slug": "seafood-paella",
+    "name": "Seafood paella",
+    "group": "Seafood meals",
+    "note": "The two examples cover general seafood paella and the Puerto Rican-style dish. A specific shellfish mix can shift the estimate.",
+    "records": [
+      {
+        "fdcId": 2706711,
+        "name": "Paella with seafood",
+        "mcgPer100g": 0.0,
+        "foodCode": "27350020",
+        "portion": "1 cup",
+        "portionGrams": 240
+      },
+      {
+        "fdcId": 2708973,
+        "name": "Seafood paella, Puerto Rican style",
+        "mcgPer100g": 0.5,
+        "foodCode": "58155320",
+        "portion": "1 cup",
+        "portionGrams": 230
+      }
+    ],
+    "ingredients": [
+      "Soup, chicken broth, ready-to-serve",
+      "Rice, white, long-grain, regular, raw, enriched",
+      "Chicken, NS as to part, rotisserie, skin not eaten",
+      "Mollusks, clam, mixed species, raw"
+    ]
+  },
+  {
+    "slug": "bouillabaisse",
+    "name": "Bouillabaisse",
+    "group": "Seafood meals",
+    "note": "The serving is the soup as eaten. Bread and rouille served alongside require separate entries.",
+    "records": [
+      {
+        "fdcId": 2706717,
+        "name": "Soup, bouillabaisse",
+        "mcgPer100g": 0.1,
+        "foodCode": "27350110",
+        "portion": "1 cup",
+        "portionGrams": 255
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Fish, pollock, raw",
+      "Fish, haddock, raw",
+      "Tomatoes, raw"
+    ]
+  },
+  {
+    "slug": "clam-chowder",
+    "name": "Clam chowder",
+    "group": "Seafood meals",
+    "note": "The cream-based and tomato-based chowders have distinct records. A cup and a bowl may represent very different portions.",
+    "records": [
+      {
+        "fdcId": 2707139,
+        "name": "Soup, New England clam chowder",
+        "mcgPer100g": 0.2,
+        "foodCode": "28355110",
+        "portion": "1 cup",
+        "portionGrams": 255,
+        "otherPortions": [
+          {
+            "portion": "1 can",
+            "portionGrams": 525
+          },
+          {
+            "portion": "1 individual container",
+            "portionGrams": 440
+          }
+        ]
+      },
+      {
+        "fdcId": 2707138,
+        "name": "Soup, Manhattan clam chowder",
+        "mcgPer100g": 0.0,
+        "foodCode": "28350220",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Potato, cooked, as ingredient",
+      "Cream, heavy",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "shrimp-gumbo",
+    "name": "Shrimp gumbo",
+    "group": "Seafood meals",
+    "note": "One example identifies shrimp and the other shows gumbo with rice. Check how your serving is composed before choosing an estimate.",
+    "records": [
+      {
+        "fdcId": 2707142,
+        "name": "Shrimp gumbo",
+        "mcgPer100g": 0.0,
+        "foodCode": "28355440",
+        "portion": "1 cup",
+        "portionGrams": 244
+      },
+      {
+        "fdcId": 2706726,
+        "name": "Gumbo with rice",
+        "mcgPer100g": 0.1,
+        "foodCode": "27363000",
+        "portion": "1 cup",
+        "portionGrams": 244
+      }
+    ],
+    "ingredients": [
+      "Fish broth",
+      "Crustaceans, shrimp, mixed species, canned",
+      "Tomato products, canned, puree, without salt added",
+      "Okra, frozen, cooked, boiled, drained, without salt"
+    ]
+  },
+  {
+    "slug": "chicken-noodle-soup",
+    "name": "Chicken noodle soup",
+    "group": "Soups and stews",
+    "note": "Compare the prepared and canned soup examples. Use the label for a condensed product mixed with a different amount of liquid.",
+    "records": [
+      {
+        "fdcId": 2709149,
+        "name": "Soup, chicken noodle",
+        "mcgPer100g": 0.0,
+        "foodCode": "58403040",
+        "portion": "1 cup",
+        "portionGrams": 245
+      },
+      {
+        "fdcId": 2709148,
+        "name": "Soup, chicken noodle, canned",
+        "mcgPer100g": 0.0,
+        "foodCode": "58403010",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Vegetables as ingredient in soups",
+      "Noodles, egg, enriched, cooked",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "tomato-soup",
+    "name": "Tomato soup",
+    "group": "Soups and stews",
+    "note": "The canned and general prepared examples are separate. Added milk can affect your bowl's total.",
+    "records": [
+      {
+        "fdcId": 2709757,
+        "name": "Soup, tomato",
+        "mcgPer100g": 0.0,
+        "foodCode": "74601000",
+        "portion": "1 cup",
+        "portionGrams": 245
+      },
+      {
+        "fdcId": 2709759,
+        "name": "Soup, tomato, canned",
+        "mcgPer100g": 0.0,
+        "foodCode": "74602010",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Tomato products, canned, puree, without salt added",
+      "Tomatoes, cooked, as ingredient",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "minestrone",
+    "name": "Minestrone",
+    "group": "Soups and stews",
+    "note": "Use the finished soup weight, including beans, vegetables, pasta and broth in the proportion served.",
+    "records": [
+      {
+        "fdcId": 2710114,
+        "name": "Soup, minestrone",
+        "mcgPer100g": 0.0,
+        "foodCode": "75651000",
+        "portion": "1 cup",
+        "portionGrams": 245,
+        "otherPortions": [
+          {
+            "portion": "1 can",
+            "portionGrams": 525
+          },
+          {
+            "portion": "1 individual container",
+            "portionGrams": 440
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Vegetables as ingredient in soups",
+      "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "cream-of-mushroom-soup",
+    "name": "Cream of mushroom soup",
+    "group": "Soups and stews",
+    "note": "A prepared bowl differs from undiluted condensed soup. Count extra milk if your preparation adds it beyond the reference.",
+    "records": [
+      {
+        "fdcId": 2710107,
+        "name": "Soup, cream of mushroom",
+        "mcgPer100g": 0.2,
+        "foodCode": "75607060",
+        "portion": "1 cup",
+        "portionGrams": 255,
+        "otherPortions": [
+          {
+            "portion": "1 can",
+            "portionGrams": 525
+          },
+          {
+            "portion": "1 individual container",
+            "portionGrams": 440
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Mushrooms, cooked, as ingredient",
+      "Beverages, water, tap, drinking",
+      "Cream, heavy",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "miso-soup",
+    "name": "Miso soup",
+    "group": "Soups and stews",
+    "note": "The entry includes miso or tofu soup. A larger serving with added seafood or egg needs a separate ingredient estimate.",
+    "records": [
+      {
+        "fdcId": 2707455,
+        "name": "Soup, miso or tofu",
+        "mcgPer100g": 0.0,
+        "foodCode": "41601070",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Soup, broth",
+      "Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",
+      "Onions, spring or scallions (includes tops and bulb), raw",
+      "Miso"
+    ]
+  },
+  {
+    "slug": "lentil-soup",
+    "name": "Lentil soup",
+    "group": "Soups and stews",
+    "note": "Match plain, canned or meat-containing soup to the recipe on your plate.",
+    "records": [
+      {
+        "fdcId": 2707462,
+        "name": "Soup, lentil",
+        "mcgPer100g": 0.0,
+        "foodCode": "41603010",
+        "portion": "1 cup",
+        "portionGrams": 255
+      },
+      {
+        "fdcId": 2707460,
+        "name": "Soup, lentil, canned",
+        "mcgPer100g": 0.0,
+        "foodCode": "41603000",
+        "portion": "1 cup",
+        "portionGrams": 255
+      },
+      {
+        "fdcId": 2707463,
+        "name": "Soup, lentil, with meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "41603020",
+        "portion": "1 cup",
+        "portionGrams": 255
+      }
+    ],
+    "ingredients": [
+      "Lentils, mature seeds, cooked, boiled, without salt",
+      "Beverages, water, tap, drinking",
+      "Mirepoix, cooked, as ingredient",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "split-pea-soup",
+    "name": "Split pea soup",
+    "group": "Soups and stews",
+    "note": "The meat version is listed separately. Compare bowls with the same weight if one contains more broth.",
+    "records": [
+      {
+        "fdcId": 2707459,
+        "name": "Soup, split pea",
+        "mcgPer100g": 0.0,
+        "foodCode": "41602050",
+        "portion": "1 cup",
+        "portionGrams": 255,
+        "otherPortions": [
+          {
+            "portion": "1 can",
+            "portionGrams": 525
+          },
+          {
+            "portion": "1 individual container",
+            "portionGrams": 440
+          }
+        ]
+      },
+      {
+        "fdcId": 2707458,
+        "name": "Soup, split pea, with meat",
+        "mcgPer100g": 0.1,
+        "foodCode": "41602030",
+        "portion": "1 cup",
+        "portionGrams": 255
+      }
+    ],
+    "ingredients": [
+      "Peas, split, mature seeds, cooked, boiled, without salt",
+      "Beverages, water, tap, drinking",
+      "Mirepoix, cooked, as ingredient",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "matzo-ball-soup",
+    "name": "Matzo ball soup",
+    "group": "Soups and stews",
+    "note": "A bowl can contain one large dumpling or several small ones. Use the cooked soup and dumpling weight together.",
+    "records": [
+      {
+        "fdcId": 2709151,
+        "name": "Soup, Matzo ball",
+        "mcgPer100g": 0.4,
+        "foodCode": "58404500",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Mirepoix, cooked, as ingredient",
+      "Eggs, Grade A, Large, egg whole",
+      "Crackers, matzo, plain"
+    ]
+  },
+  {
+    "slug": "gazpacho",
+    "name": "Gazpacho",
+    "group": "Soups and stews",
+    "note": "The reference is the cold soup base. Weigh any egg garnish or dairy added at the table separately.",
+    "records": [
+      {
+        "fdcId": 2710106,
+        "name": "Soup, gazpacho",
+        "mcgPer100g": 0.0,
+        "foodCode": "75604600",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Tomatoes, raw",
+      "LOW SODIUM: Tomato juice, canned",
+      "Peppers, raw, NFS",
+      "Onions, raw"
+    ]
+  },
+  {
+    "slug": "beef-stew-with-potatoes",
+    "name": "Beef stew with potatoes",
+    "group": "Soups and stews",
+    "note": "The record uses Puerto Rican-style beef stew with potatoes. Its value applies to the mixed serving rather than the beef on its own.",
+    "records": [
+      {
+        "fdcId": 2706503,
+        "name": "Beef stew with potatoes, Puerto Rican style",
+        "mcgPer100g": 0.1,
+        "foodCode": "27218210",
+        "portion": "1 cup",
+        "portionGrams": 212
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Beef, round, full cut, separable lean and fat, trimmed to 1/8\" fat, choice, raw",
+      "Potatoes, flesh and skin, raw",
+      "Puerto Rican seasoning with ham"
+    ]
+  },
+  {
+    "slug": "wonton-soup",
+    "name": "Wonton soup",
+    "group": "Soups and stews",
+    "note": "The database value describes soup and dumplings together. If you eat only the dumplings, look for a dumpling-specific reference.",
+    "records": [
+      {
+        "fdcId": 2709160,
+        "name": "Soup, wonton",
+        "mcgPer100g": 0.0,
+        "foodCode": "58408010",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Soup, broth",
+      "Wonton, dumpling or pot sticker, steamed"
+    ]
+  },
+  {
+    "slug": "hot-and-sour-soup",
+    "name": "Hot and sour soup",
+    "group": "Soups and stews",
+    "note": "The prepared soup is the reference amount. A cup with extra egg or meat can differ from the survey mix.",
+    "records": [
+      {
+        "fdcId": 2707136,
+        "name": "Soup, hot and sour",
+        "mcgPer100g": 0.1,
+        "foodCode": "28340750",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Soup, hot and sour, Chinese restaurant"
+    ]
+  },
+  {
+    "slug": "pho",
+    "name": "Pho",
+    "group": "Soups and stews",
+    "note": "Choose between meat-containing and meatless pho. The amount shown is for the prepared soup, including its broth.",
+    "records": [
+      {
+        "fdcId": 2707124,
+        "name": "Soup, pho, with meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "28310330",
+        "portion": "1 cup",
+        "portionGrams": 245
+      },
+      {
+        "fdcId": 2707125,
+        "name": "Soup, pho, no meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "28310335",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Beef as ingredient in recipes",
+      "Rice noodles, cooked",
+      "Mung beans, mature seeds, sprouted, raw"
+    ]
+  },
+  {
+    "slug": "pozole",
+    "name": "Pozole",
+    "group": "Soups and stews",
+    "note": "Weigh the hominy and broth that you actually ate. Added meat or toppings can change the figure for a specific bowl.",
+    "records": [
+      {
+        "fdcId": 2707129,
+        "name": "Soup, pozole",
+        "mcgPer100g": 0.0,
+        "foodCode": "28315150",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Vegetables as ingredient in soups",
+      "Hominy, canned, white",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "potato-soup",
+    "name": "Potato soup",
+    "group": "Soups and stews",
+    "note": "A meat-containing potato soup is available for comparison. If packaged, compare with the label for the reconstituted portion.",
+    "records": [
+      {
+        "fdcId": 2709556,
+        "name": "Soup, potato",
+        "mcgPer100g": 0.2,
+        "foodCode": "71801000",
+        "portion": "1 cup",
+        "portionGrams": 255,
+        "otherPortions": [
+          {
+            "portion": "1 can",
+            "portionGrams": 525
+          },
+          {
+            "portion": "1 individual container",
+            "portionGrams": 440
+          }
+        ]
+      },
+      {
+        "fdcId": 2709557,
+        "name": "Soup, potato with meat",
+        "mcgPer100g": 0.3,
+        "foodCode": "71801005",
+        "portion": "1 cup",
+        "portionGrams": 255
+      }
+    ],
+    "ingredients": [
+      "Potato, cooked, as ingredient",
+      "Beverages, water, tap, drinking",
+      "Cream, heavy",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "borscht",
+    "name": "Borscht",
+    "group": "Soups and stews",
+    "note": "The reference is for the soup. Any spoonful of sour cream served on top can be counted separately.",
+    "records": [
+      {
+        "fdcId": 2710105,
+        "name": "Soup, borscht",
+        "mcgPer100g": 0.0,
+        "foodCode": "75601100",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Beets, canned, no salt added, solids and liquids",
+      "Vegetables as ingredient in soups",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "egg-drop-soup",
+    "name": "Egg drop soup",
+    "group": "Soups and stews",
+    "note": "Compare bowls by weight since the amount of egg per ladle changes with the mix of solids and broth.",
+    "records": [
+      {
+        "fdcId": 2707282,
+        "name": "Soup, egg drop",
+        "mcgPer100g": 0.2,
+        "foodCode": "32300100",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Soup, egg drop, Chinese restaurant"
+    ]
+  },
+  {
+    "slug": "grilled-cheese",
+    "name": "Grilled cheese",
+    "group": "Sandwiches and burgers",
+    "note": "Cheddar versus American cheese and white versus wheat bread are separate survey formulations.",
+    "records": [
+      {
+        "fdcId": 2705804,
+        "name": "Grilled cheese sandwich, cheddar cheese, on white bread",
+        "mcgPer100g": 0.4,
+        "foodCode": "14640125",
+        "portion": "1 sandwich",
+        "portionGrams": 116
+      },
+      {
+        "fdcId": 2705805,
+        "name": "Grilled cheese sandwich, cheddar cheese, on wheat bread",
+        "mcgPer100g": 0.4,
+        "foodCode": "14640130",
+        "portion": "1 sandwich",
+        "portionGrams": 116
+      },
+      {
+        "fdcId": 2705803,
+        "name": "Grilled cheese sandwich, American cheese, on wheat bread",
+        "mcgPer100g": 2.6,
+        "foodCode": "14640110",
+        "portion": "1 sandwich",
+        "portionGrams": 116
+      }
+    ],
+    "ingredients": [
+      "Bread, white, commercially prepared",
+      "Cheese, cheddar",
+      "Table fat, NFS"
+    ]
+  },
+  {
+    "slug": "cheeseburgers",
+    "name": "Cheeseburgers",
+    "group": "Sandwiches and burgers",
+    "note": "A slider can be useful for comparison, but its weight differs from a full-size burger. Use the weight of the entire sandwich.",
+    "records": [
+      {
+        "fdcId": 2706888,
+        "name": "Cheeseburger, NFS",
+        "mcgPer100g": 0.6,
+        "foodCode": "27510155",
+        "portion": "1 cheeseburger",
+        "portionGrams": 165
+      },
+      {
+        "fdcId": 2706894,
+        "name": "Cheeseburger slider",
+        "mcgPer100g": 0.5,
+        "foodCode": "27510191",
+        "portion": "1 miniature",
+        "portionGrams": 80
+      }
+    ],
+    "ingredients": [
+      "Cheeseburger, on white bun, 1 medium patty"
+    ]
+  },
+  {
+    "slug": "hamburgers",
+    "name": "Hamburgers",
+    "group": "Sandwiches and burgers",
+    "note": "Compare a full-size hamburger with a slider. Add cheese separately or use the cheeseburger reference if already included.",
+    "records": [
+      {
+        "fdcId": 2706920,
+        "name": "Hamburger, NFS",
+        "mcgPer100g": 0.1,
+        "foodCode": "27510521",
+        "portion": "1 hamburger",
+        "portionGrams": 145
+      },
+      {
+        "fdcId": 2706926,
+        "name": "Hamburger slider",
+        "mcgPer100g": 0.1,
+        "foodCode": "27510573",
+        "portion": "1 miniature hamburger",
+        "portionGrams": 70
+      }
+    ],
+    "ingredients": [
+      "Hamburger, on white bun, 1 medium patty"
+    ]
+  },
+  {
+    "slug": "club-sandwiches",
+    "name": "Club sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "The examples differ in bread and inclusion of cheese. Record the fraction of the sandwich you ate if it was cut into quarters.",
+    "records": [
+      {
+        "fdcId": 2706993,
+        "name": "Club sandwich on white",
+        "mcgPer100g": 0.2,
+        "foodCode": "27540123",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 130
+      },
+      {
+        "fdcId": 2706996,
+        "name": "Club sandwich on wheat, with cheese",
+        "mcgPer100g": 0.7,
+        "foodCode": "27540126",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 155
+      }
+    ],
+    "ingredients": [
+      "Bread, white, commercially prepared",
+      "Turkey breast, sliced, prepackaged",
+      "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",
+      "Pork, cured, bacon, pre-sliced, cooked, pan-fried"
+    ]
+  },
+  {
+    "slug": "reuben-sandwiches",
+    "name": "Reuben sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "The prepared sandwich record describes the full recipe as served. Use a separate value for a side of fries.",
+    "records": [
+      {
+        "fdcId": 2706952,
+        "name": "Reuben sandwich",
+        "mcgPer100g": 0.1,
+        "foodCode": "27510950",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 215
+      }
+    ],
+    "ingredients": [
+      "Bread, rye",
+      "Beef, cured, corned beef, brisket, cooked",
+      "Sauerkraut, canned, solids and liquids",
+      "Salad dressing, thousand island, commercial, regular"
+    ]
+  },
+  {
+    "slug": "french-dip-sandwiches",
+    "name": "French dip sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "Match the complete sandwich serving. If broth is served separately, how much you actually drink changes the amount consumed.",
+    "records": [
+      {
+        "fdcId": 2706957,
+        "name": "French dip sandwich",
+        "mcgPer100g": 0.0,
+        "foodCode": "27513070",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 185
+      }
+    ],
+    "ingredients": [
+      "Roast beef sandwich on white",
+      "Soup, beef broth or bouillon canned, ready-to-serve"
+    ]
+  },
+  {
+    "slug": "chicken-salad-sandwiches",
+    "name": "Chicken salad sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "Compare the white-bread version with the wrap and use the complete serving weight as eaten.",
+    "records": [
+      {
+        "fdcId": 2706990,
+        "name": "Chicken salad sandwich on white",
+        "mcgPer100g": 0.0,
+        "foodCode": "27540120",
+        "portion": "1 regular",
+        "portionGrams": 180,
+        "otherPortions": [
+          {
+            "portion": "1 regular or 6\" submarine",
+            "portionGrams": 270
+          },
+          {
+            "portion": "1 miniature/slider",
+            "portionGrams": 90
+          }
+        ]
+      },
+      {
+        "fdcId": 2706992,
+        "name": "Chicken salad sandwich wrap",
+        "mcgPer100g": 0.4,
+        "foodCode": "27540122",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Chicken or turkey salad, made with mayonnaise",
+      "Bread, white, commercially prepared"
+    ]
+  },
+  {
+    "slug": "turkey-sandwiches",
+    "name": "Turkey sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "Choose the prepared sandwich or wrap according to bread and portion. Deli turkey on its own belongs in a different entry.",
+    "records": [
+      {
+        "fdcId": 2706981,
+        "name": "Turkey sandwich on white",
+        "mcgPer100g": 0.1,
+        "foodCode": "27540010",
+        "portion": "1 regular",
+        "portionGrams": 115,
+        "otherPortions": [
+          {
+            "portion": "1 regular or 6\" submarine",
+            "portionGrams": 175
+          },
+          {
+            "portion": "1 miniature/slider",
+            "portionGrams": 60
+          }
+        ]
+      },
+      {
+        "fdcId": 2706983,
+        "name": "Turkey sandwich on wheat",
+        "mcgPer100g": 0.1,
+        "foodCode": "27540030",
+        "portion": "1 regular",
+        "portionGrams": 115
+      },
+      {
+        "fdcId": 2706987,
+        "name": "Turkey sandwich wrap",
+        "mcgPer100g": 0.6,
+        "foodCode": "27540070",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 135
+      }
+    ],
+    "ingredients": [
+      "Bread, white, commercially prepared",
+      "Turkey breast, sliced, prepackaged"
+    ]
+  },
+  {
+    "slug": "sloppy-joes",
+    "name": "Sloppy joes",
+    "group": "Sandwiches and burgers",
+    "note": "The no-bun recipe is available alongside the sandwich. Match the figure to whether your scale includes bread.",
+    "records": [
+      {
+        "fdcId": 2706883,
+        "name": "Sloppy joe sandwich, on white bun",
+        "mcgPer100g": 0.0,
+        "foodCode": "27510100",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 185
+      },
+      {
+        "fdcId": 2706378,
+        "name": "Sloppy joe, no bun",
+        "mcgPer100g": 0.0,
+        "foodCode": "27111500",
+        "portion": "1 cup",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Sloppy joe, no bun",
+      "Rolls, hamburger or hotdog, plain"
+    ]
+  },
+  {
+    "slug": "falafel-sandwiches",
+    "name": "Falafel sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "The sandwich includes more than falafel patties. Use this when you log the whole item.",
+    "records": [
+      {
+        "fdcId": 2707483,
+        "name": "Falafel sandwich",
+        "mcgPer100g": 0.0,
+        "foodCode": "41901030",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 215
+      }
+    ],
+    "ingredients": [
+      "Falafel",
+      "Bread, pita, white, enriched",
+      "Tzatziki dip",
+      "Tomatoes, for use on a sandwich"
+    ]
+  },
+  {
+    "slug": "gyros",
+    "name": "Gyros",
+    "group": "Sandwiches and burgers",
+    "note": "The gyro entry is for the sandwich. A platter where bread, meat and sauce are served separately may be easier to log by component.",
+    "records": [
+      {
+        "fdcId": 2706962,
+        "name": "Gyro sandwich",
+        "mcgPer100g": 0.0,
+        "foodCode": "27516010",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Bread, pita, white, enriched",
+      "Lamb, ground",
+      "Beef, ground",
+      "Tzatziki dip"
+    ]
+  },
+  {
+    "slug": "hot-dogs",
+    "name": "Hot dogs",
+    "group": "Sandwiches and burgers",
+    "note": "These entries describe the frankfurter itself. Add the bun and condiments if you want the complete sandwich estimate.",
+    "records": [
+      {
+        "fdcId": 2706167,
+        "name": "Hot dog, beef",
+        "mcgPer100g": 0.9,
+        "foodCode": "25210210",
+        "portion": "1 regular",
+        "portionGrams": 57,
+        "otherPortions": [
+          {
+            "portion": "1 footlong",
+            "portionGrams": 88
+          },
+          {
+            "portion": "1 cup, sliced",
+            "portionGrams": 150
+          }
+        ]
+      },
+      {
+        "fdcId": 2706170,
+        "name": "Hot dog, turkey",
+        "mcgPer100g": 0.6,
+        "foodCode": "25210410",
+        "portion": "1 regular",
+        "portionGrams": 57
+      },
+      {
+        "fdcId": 2707470,
+        "name": "Hot dog, vegetarian",
+        "mcgPer100g": 0.0,
+        "foodCode": "41811400",
+        "portion": "1 item, any size",
+        "portionGrams": 70
+      }
+    ],
+    "ingredients": [
+      "Frankfurter, beef, unheated"
+    ]
+  },
+  {
+    "slug": "corn-dogs",
+    "name": "Corn dogs",
+    "group": "Sandwiches and burgers",
+    "note": "The corn dog record already includes its coating. Compare corn dogs by edible weight, excluding the stick.",
+    "records": [
+      {
+        "fdcId": 2707044,
+        "name": "Corn dog",
+        "mcgPer100g": 0.4,
+        "foodCode": "27560300",
+        "portion": "1 regular",
+        "portionGrams": 88,
+        "otherPortions": [
+          {
+            "portion": "1 bun length/jumbo",
+            "portionGrams": 113
+          },
+          {
+            "portion": "1 cocktail/miniature",
+            "portionGrams": 19
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Corn dogs, frozen, prepared"
+    ]
+  },
+  {
+    "slug": "peanut-butter-and-jelly-sandwiches",
+    "name": "Peanut butter and jelly sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "A crustless frozen product and a general sandwich are listed separately. Use the weight of the serving that matches.",
+    "records": [
+      {
+        "fdcId": 2707554,
+        "name": "Peanut butter and jelly sandwich, NFS",
+        "mcgPer100g": 0.0,
+        "foodCode": "42302010",
+        "portion": "1 sandwich",
+        "portionGrams": 112,
+        "otherPortions": [
+          {
+            "portion": "1 sandwich (1 slice bread)",
+            "portionGrams": 56
+          }
+        ]
+      },
+      {
+        "fdcId": 2707561,
+        "name": "Peanut butter and jelly sandwich, frozen commercial product without crusts",
+        "mcgPer100g": 0.0,
+        "foodCode": "42303100",
+        "portion": "1 sandwich",
+        "portionGrams": 60
+      }
+    ],
+    "ingredients": [
+      "Bread, white, commercially prepared",
+      "Peanut butter, smooth style, with salt",
+      "Jellies"
+    ]
+  },
+  {
+    "slug": "meatloaf-sandwiches",
+    "name": "Meatloaf sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "The sandwich record includes bread. For leftover meatloaf on its own, use the beef or mixed-meat reference.",
+    "records": [
+      {
+        "fdcId": 2706946,
+        "name": "Meatloaf sandwich",
+        "mcgPer100g": 0.1,
+        "foodCode": "27510702",
+        "portion": "1 sandwich, any size",
+        "portionGrams": 135
+      }
+    ],
+    "ingredients": [
+      "Bread, white, commercially prepared",
+      "Meat loaf made with beef",
+      "Catsup"
+    ]
+  },
+  {
+    "slug": "egg-salad-sandwiches",
+    "name": "Egg salad sandwiches",
+    "group": "Sandwiches and burgers",
+    "note": "The egg filling is already included. The different breads are best compared by total sandwich weight.",
+    "records": [
+      {
+        "fdcId": 2707280,
+        "name": "Egg salad sandwich on white",
+        "mcgPer100g": 1.2,
+        "foodCode": "32203010",
+        "portion": "1 regular",
+        "portionGrams": 180,
+        "otherPortions": [
+          {
+            "portion": "1 regular or 6\" submarine",
+            "portionGrams": 270
+          },
+          {
+            "portion": "1 miniature/slider",
+            "portionGrams": 90
+          }
+        ]
+      },
+      {
+        "fdcId": 2707281,
+        "name": "Egg salad sandwich on wheat",
+        "mcgPer100g": 1.2,
+        "foodCode": "32203020",
+        "portion": "1 regular",
+        "portionGrams": 180
+      }
+    ],
+    "ingredients": [
+      "Egg salad, made with mayonnaise",
+      "Bread, white, commercially prepared"
+    ]
+  },
+  {
+    "slug": "cheese-pizza",
+    "name": "Cheese pizza",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Thin and thick slices can carry similar reference concentrations but different amounts per slice because of weight.",
+    "records": [
+      {
+        "fdcId": 2708615,
+        "name": "Pizza, cheese, from restaurant or fast food, thin crust",
+        "mcgPer100g": 0.0,
+        "foodCode": "58106220",
+        "portion": "1 piece, NFS",
+        "portionGrams": 86,
+        "otherPortions": [
+          {
+            "portion": "1 piece, medium pizza",
+            "portionGrams": 63
+          },
+          {
+            "portion": "1 personal size pizza (5-7\" diameter)",
+            "portionGrams": 127
+          }
+        ]
+      },
+      {
+        "fdcId": 2708617,
+        "name": "Pizza, cheese, from restaurant or fast food, thick crust",
+        "mcgPer100g": 0.0,
+        "foodCode": "58106230",
+        "portion": "1 piece, NFS",
+        "portionGrams": 132
+      },
+      {
+        "fdcId": 2708612,
+        "name": "Pizza, cheese, from frozen, thin crust",
+        "mcgPer100g": 0.0,
+        "foodCode": "58106200",
+        "portion": "1 piece, NFS",
+        "portionGrams": 97
+      }
+    ],
+    "ingredients": [
+      "Fast Food, Pizza Chain, 14\" pizza, cheese topping, regular crust"
+    ]
+  },
+  {
+    "slug": "white-pizza",
+    "name": "White pizza",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Choose the plain cheese or meat-topped version. The white-pizza records have different formulations from tomato-based cheese pizza.",
+    "records": [
+      {
+        "fdcId": 2708676,
+        "name": "White pizza, cheese, thin crust",
+        "mcgPer100g": 0.1,
+        "foodCode": "58107205",
+        "portion": "1 piece, NFS",
+        "portionGrams": 92,
+        "otherPortions": [
+          {
+            "portion": "1 piece, medium pizza",
+            "portionGrams": 66
+          },
+          {
+            "portion": "1 personal size pizza (5-7\" diameter)",
+            "portionGrams": 136
+          }
+        ]
+      },
+      {
+        "fdcId": 2708680,
+        "name": "White pizza, cheese, with meat, thin crust",
+        "mcgPer100g": 0.3,
+        "foodCode": "58107222",
+        "portion": "1 piece, NFS",
+        "portionGrams": 100
+      }
+    ],
+    "ingredients": [
+      "Bread, Italian",
+      "Cheese, mozzarella, low moisture, part-skim",
+      "Cheese, ricotta, whole milk",
+      "Olive oil"
+    ]
+  },
+  {
+    "slug": "calzones",
+    "name": "Calzones",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The cheese-only and meat-and-cheese records refer to folded pizza dishes. Compare a half or whole calzone by weight.",
+    "records": [
+      {
+        "fdcId": 2708685,
+        "name": "Calzone, with meat and cheese",
+        "mcgPer100g": 0.3,
+        "foodCode": "58108010",
+        "portion": "1 calzone or stromboli",
+        "portionGrams": 424,
+        "otherPortions": [
+          {
+            "portion": "1 Calizza",
+            "portionGrams": 217
+          }
+        ]
+      },
+      {
+        "fdcId": 2708684,
+        "name": "Calzone, with cheese, meatless",
+        "mcgPer100g": 0.3,
+        "foodCode": "58108000",
+        "portion": "1 calzone or stromboli",
+        "portionGrams": 424
+      }
+    ],
+    "ingredients": [
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Beverages, water, tap, municipal",
+      "Cheese, ricotta, part skim milk",
+      "Cheese, mozzarella, low moisture, part-skim"
+    ]
+  },
+  {
+    "slug": "lasagna",
+    "name": "Lasagna",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Use the meat, meatless or frozen record that matches your serving. A slice's weight changes with its dimensions and moisture.",
+    "records": [
+      {
+        "fdcId": 2708750,
+        "name": "Lasagna with meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "58130011",
+        "portion": "1 piece (1/6 of 8\" square, approx 2-1/2\" x 4\")",
+        "portionGrams": 206,
+        "otherPortions": [
+          {
+            "portion": "1 piece (1/8 of 7\" x 12\", approx 3-1/2\" x 3\")",
+            "portionGrams": 232
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          }
+        ]
+      },
+      {
+        "fdcId": 2708758,
+        "name": "Lasagna, meatless",
+        "mcgPer100g": 0.0,
+        "foodCode": "58130310",
+        "portion": "1 piece (1/6 of 8\" square, approx 2-1/2\" x 4\")",
+        "portionGrams": 227
+      },
+      {
+        "fdcId": 2708754,
+        "name": "Lasagna with meat, frozen",
+        "mcgPer100g": 0.0,
+        "foodCode": "58130016",
+        "portion": "1 piece (1/6 of 8\" square, approx 2-1/2\" x 4\")",
+        "portionGrams": 206
+      }
+    ],
+    "ingredients": [
+      "Lasagna with meat & sauce, frozen entree"
+    ]
+  },
+  {
+    "slug": "macaroni-and-cheese",
+    "name": "Macaroni and cheese",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Compare the general, packaged-mix and restaurant estimates. The milk you add to a boxed mix can matter.",
+    "records": [
+      {
+        "fdcId": 2708811,
+        "name": "Macaroni or noodles with cheese",
+        "mcgPer100g": 0.5,
+        "foodCode": "58145110",
+        "portion": "1 cup",
+        "portionGrams": 230
+      },
+      {
+        "fdcId": 2708813,
+        "name": "Macaroni or noodles with cheese, made from packaged mix",
+        "mcgPer100g": 0.2,
+        "foodCode": "58145112",
+        "portion": "1 cup",
+        "portionGrams": 230
+      },
+      {
+        "fdcId": 2708812,
+        "name": "Macaroni or noodles with cheese, from restaurant",
+        "mcgPer100g": 0.1,
+        "foodCode": "58145111",
+        "portion": "1 cup",
+        "portionGrams": 230
+      }
+    ],
+    "ingredients": [
+      "Pasta, cooked, enriched, without added salt",
+      "Milk, NFS",
+      "Cheese, cheddar",
+      "Bread, crumbs, dry, grated, plain"
+    ]
+  },
+  {
+    "slug": "spaghetti-and-meatballs",
+    "name": "Spaghetti and meatballs",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The survey item is a frozen dinner. A homemade plate with a different ratio of meatballs to pasta needs a recipe total.",
+    "records": [
+      {
+        "fdcId": 2709141,
+        "name": "Spaghetti and meatballs dinner, NFS, frozen meal",
+        "mcgPer100g": 0.0,
+        "foodCode": "58304010",
+        "portion": "1 meal (12.5 oz)",
+        "portionGrams": 354
+      }
+    ],
+    "ingredients": [
+      "Tomatoes, cooked, as ingredient",
+      "Pasta, cooked, enriched, without added salt",
+      "Beef, ground, 75% lean meat / 25% fat, crumbles, cooked, pan-browned",
+      "Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)"
+    ]
+  },
+  {
+    "slug": "ravioli",
+    "name": "Ravioli",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Choose by filling and sauce. Compare filled pasta with sauced ravioli only after checking what the recorded portion includes.",
+    "records": [
+      {
+        "fdcId": 2708767,
+        "name": "Ravioli, cheese-filled, no sauce",
+        "mcgPer100g": 0.5,
+        "foodCode": "58131510",
+        "portion": "1 piece",
+        "portionGrams": 15,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 160
+          }
+        ]
+      },
+      {
+        "fdcId": 2708763,
+        "name": "Ravioli, meat-filled, no sauce",
+        "mcgPer100g": 0.4,
+        "foodCode": "58131310",
+        "portion": "1 piece",
+        "portionGrams": 15
+      },
+      {
+        "fdcId": 2708766,
+        "name": "Ravioli, meat-filled, with cream sauce",
+        "mcgPer100g": 0.6,
+        "foodCode": "58131330",
+        "portion": "1 piece",
+        "portionGrams": 35
+      }
+    ],
+    "ingredients": [
+      "Cheese, ricotta, whole milk",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Eggs, Grade A, Large, egg whole",
+      "Eggs, Grade A, Large, egg yolk"
+    ]
+  },
+  {
+    "slug": "tortellini",
+    "name": "Tortellini",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Cheese, meat and spinach fillings have distinct records. Add sauce separately for these unsauced examples.",
+    "records": [
+      {
+        "fdcId": 2708792,
+        "name": "Tortellini, cheese-filled, no sauce",
+        "mcgPer100g": 0.0,
+        "foodCode": "58134680",
+        "portion": "1 cup",
+        "portionGrams": 150
+      },
+      {
+        "fdcId": 2708790,
+        "name": "Tortellini, meat-filled, no sauce",
+        "mcgPer100g": 0.8,
+        "foodCode": "58134650",
+        "portion": "1 cup",
+        "portionGrams": 190
+      },
+      {
+        "fdcId": 2708794,
+        "name": "Tortellini, spinach-filled, no sauce",
+        "mcgPer100g": 0.8,
+        "foodCode": "58134720",
+        "portion": "1 cup",
+        "portionGrams": 122
+      }
+    ],
+    "ingredients": [
+      "Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+    ]
+  },
+  {
+    "slug": "gnocchi",
+    "name": "Gnocchi",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Potato and cheese gnocchi are different survey foods. Match the base before adding a separate sauce estimate.",
+    "records": [
+      {
+        "fdcId": 2708722,
+        "name": "Gnocchi, potato",
+        "mcgPer100g": 0.2,
+        "foodCode": "58122220",
+        "portion": "1 cup",
+        "portionGrams": 188,
+        "otherPortions": [
+          {
+            "portion": "1 piece",
+            "portionGrams": 26
+          }
+        ]
+      },
+      {
+        "fdcId": 2708721,
+        "name": "Gnocchi, cheese",
+        "mcgPer100g": 0.7,
+        "foodCode": "58122210",
+        "portion": "1 cup",
+        "portionGrams": 70
+      }
+    ],
+    "ingredients": [
+      "Potatoes, boiled, cooked without skin, flesh, without salt",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Milk, NFS",
+      "Butter, stick, salted"
+    ]
+  },
+  {
+    "slug": "stuffed-shells",
+    "name": "Stuffed shells",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The cheese-only unsauced record is the baseline. A meat-sauce preparation adds a different ingredient mix.",
+    "records": [
+      {
+        "fdcId": 2708779,
+        "name": "Stuffed shells, cheese-filled, no sauce",
+        "mcgPer100g": 0.5,
+        "foodCode": "58134110",
+        "portion": "1 shell (jumbo)",
+        "portionGrams": 60,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 152
+          }
+        ]
+      },
+      {
+        "fdcId": 2708781,
+        "name": "Stuffed shells, cheese-filled, with meat sauce",
+        "mcgPer100g": 0.3,
+        "foodCode": "58134130",
+        "portion": "1 shell (jumbo)",
+        "portionGrams": 85
+      }
+    ],
+    "ingredients": [
+      "Cheese, ricotta, whole milk",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Eggs, Grade A, Large, egg whole",
+      "Cheese, parmesan, grated"
+    ]
+  },
+  {
+    "slug": "manicotti",
+    "name": "Manicotti",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The filling is included in all listed portions. Choosing the sauce variant makes a more relevant comparison.",
+    "records": [
+      {
+        "fdcId": 2708775,
+        "name": "Manicotti, cheese-filled, no sauce",
+        "mcgPer100g": 0.5,
+        "foodCode": "58133110",
+        "portion": "1 manicotti",
+        "portionGrams": 127
+      },
+      {
+        "fdcId": 2708776,
+        "name": "Manicotti, cheese-filled, with tomato sauce, meatless",
+        "mcgPer100g": 0.4,
+        "foodCode": "58133120",
+        "portion": "1 manicotti",
+        "portionGrams": 143
+      },
+      {
+        "fdcId": 2708777,
+        "name": "Manicotti, cheese-filled, with meat sauce",
+        "mcgPer100g": 0.3,
+        "foodCode": "58133130",
+        "portion": "1 manicotti",
+        "portionGrams": 143
+      }
+    ],
+    "ingredients": [
+      "Cheese, ricotta, whole milk",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Eggs, Grade A, Large, egg whole",
+      "Cheese, parmesan, grated"
+    ]
+  },
+  {
+    "slug": "pasta-salad",
+    "name": "Pasta salad",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The egg, tuna and cheese versions use different add-ins. Match the one that most closely resembles your finished bowl.",
+    "records": [
+      {
+        "fdcId": 2708941,
+        "name": "Macaroni or pasta salad with egg",
+        "mcgPer100g": 0.2,
+        "foodCode": "58148120",
+        "portion": "1 cup",
+        "portionGrams": 204
+      },
+      {
+        "fdcId": 2708942,
+        "name": "Macaroni or pasta salad with tuna",
+        "mcgPer100g": 0.2,
+        "foodCode": "58148130",
+        "portion": "1 cup",
+        "portionGrams": 204
+      },
+      {
+        "fdcId": 2708947,
+        "name": "Macaroni or pasta salad with cheese",
+        "mcgPer100g": 0.1,
+        "foodCode": "58148180",
+        "portion": "1 cup",
+        "portionGrams": 204
+      }
+    ],
+    "ingredients": [
+      "Pasta, cooked, enriched, without added salt",
+      "Salad dressing, mayonnaise, regular",
+      "Egg, whole, cooked, hard-boiled",
+      "Lemon juice, raw"
+    ]
+  },
+  {
+    "slug": "pad-thai",
+    "name": "Pad Thai",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Choose based on the preparation's protein ingredients. Weigh the cooked dish all together if using one of these mixed-food records.",
+    "records": [
+      {
+        "fdcId": 2708806,
+        "name": "Pad Thai with chicken",
+        "mcgPer100g": 0.2,
+        "foodCode": "58137230",
+        "portion": "1 cup",
+        "portionGrams": 200
+      },
+      {
+        "fdcId": 2708805,
+        "name": "Pad Thai, meatless",
+        "mcgPer100g": 0.2,
+        "foodCode": "58137220",
+        "portion": "1 cup",
+        "portionGrams": 200
+      },
+      {
+        "fdcId": 2708808,
+        "name": "Pad Thai with meat",
+        "mcgPer100g": 0.2,
+        "foodCode": "58137250",
+        "portion": "1 cup",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Rice noodles, cooked",
+      "Mung beans, mature seeds, sprouted, raw",
+      "Chicken, NS as to part, rotisserie, skin not eaten",
+      "Eggs, Grade A, Large, egg whole"
+    ]
+  },
+  {
+    "slug": "lo-mein",
+    "name": "Lo mein",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "Meatless, beef and pork preparations have separate values. Portion weights refer to the noodles and mix-ins together.",
+    "records": [
+      {
+        "fdcId": 2708799,
+        "name": "Lo mein, meatless",
+        "mcgPer100g": 0.1,
+        "foodCode": "58136120",
+        "portion": "1 cup",
+        "portionGrams": 200
+      },
+      {
+        "fdcId": 2708802,
+        "name": "Lo mein, with beef",
+        "mcgPer100g": 0.1,
+        "foodCode": "58136150",
+        "portion": "1 cup",
+        "portionGrams": 200
+      },
+      {
+        "fdcId": 2708801,
+        "name": "Lo mein, with pork",
+        "mcgPer100g": 0.2,
+        "foodCode": "58136140",
+        "portion": "1 cup",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, vegetable lo mein, without meat"
+    ]
+  },
+  {
+    "slug": "chow-mein",
+    "name": "Chow mein",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The beef entries distinguish dishes with noodles from those without. Include the noodles in the weighed portion for the first record.",
+    "records": [
+      {
+        "fdcId": 2706607,
+        "name": "Beef chow mein or chop suey with noodles",
+        "mcgPer100g": 0.0,
+        "foodCode": "27313110",
+        "portion": "1 cup",
+        "portionGrams": 220
+      },
+      {
+        "fdcId": 2706742,
+        "name": "Beef chow mein or chop suey, no noodles",
+        "mcgPer100g": 0.0,
+        "foodCode": "27415150",
+        "portion": "1 cup",
+        "portionGrams": 220
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, vegetable chow mein, without meat or noodles",
+      "Beef, round, top round roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, roasted",
+      "Noodles, chinese, chow mein"
+    ]
+  },
+  {
+    "slug": "bibimbap",
+    "name": "Bibimbap",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "This is a complete mixed rice bowl. Adjust by the amount of egg, meat or vegetables only when calculating from those ingredients directly.",
+    "records": [
+      {
+        "fdcId": 2708950,
+        "name": "Bibimbap, Korean",
+        "mcgPer100g": 0.0,
+        "foodCode": "58150100",
+        "portion": "1 cup",
+        "portionGrams": 162
+      }
+    ],
+    "ingredients": [
+      "Rice, white, long-grain, regular, enriched, cooked",
+      "Cucumber, with peel, raw",
+      "Spinach, cooked, as ingredient",
+      "Beef, round, top round roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, roasted"
+    ]
+  },
+  {
+    "slug": "chicken-fried-rice",
+    "name": "Chicken fried rice",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The chicken and meatless dishes are separate. Both are reported by finished, cooked rice weight.",
+    "records": [
+      {
+        "fdcId": 2708953,
+        "name": "Rice, fried, with chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58150320",
+        "portion": "1 cup",
+        "portionGrams": 198
+      },
+      {
+        "fdcId": 2708951,
+        "name": "Rice, fried, meatless",
+        "mcgPer100g": 0.0,
+        "foodCode": "58150110",
+        "portion": "1 cup",
+        "portionGrams": 166
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, fried rice, without meat",
+      "Chicken, NS as to part, rotisserie, skin not eaten"
+    ]
+  },
+  {
+    "slug": "jambalaya",
+    "name": "Jambalaya",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "This survey example includes meat and rice. Log shrimp separately if your recipe differs substantially from the reference.",
+    "records": [
+      {
+        "fdcId": 2706727,
+        "name": "Jambalaya with meat and rice",
+        "mcgPer100g": 0.2,
+        "foodCode": "27363100",
+        "portion": "1 cup",
+        "portionGrams": 244
+      }
+    ],
+    "ingredients": [
+      "Chicken, NS as to part, rotisserie, skin not eaten",
+      "Beverages, water, tap, drinking",
+      "Tomatoes, red, ripe, canned, packed in tomato juice",
+      "Chorizo"
+    ]
+  },
+  {
+    "slug": "rice-pilaf",
+    "name": "Rice pilaf",
+    "group": "Pasta, pizza and rice dishes",
+    "note": "The prepared rice mixture is measured as eaten. Use raw grain data only if working from a recipe's ingredients.",
+    "records": [
+      {
+        "fdcId": 2709077,
+        "name": "Rice pilaf",
+        "mcgPer100g": 0.0,
+        "foodCode": "58162310",
+        "portion": "1 cup",
+        "portionGrams": 206
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Rice and vermicelli mix, rice pilaf flavor, unprepared",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "tacos",
+    "name": "Tacos",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "This is a generic taco record. Use this as a broad comparison and match a specific filling when you can identify it.",
+    "records": [
+      {
+        "fdcId": 2708514,
+        "name": "Taco, NFS",
+        "mcgPer100g": 0.0,
+        "foodCode": "58102000",
+        "portion": "1 cup",
+        "portionGrams": 120,
+        "otherPortions": [
+          {
+            "portion": "1 miniature",
+            "portionGrams": 50
+          },
+          {
+            "portion": "1 small/regular",
+            "portionGrams": 105
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Taco, meat, no cheese",
+      "Taco, corn tortilla, beef, cheese"
+    ]
+  },
+  {
+    "slug": "enchiladas",
+    "name": "Enchiladas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "The beef, chicken and pork estimates are for the assembled dish. Different amounts of cheese or sauce can change a serving.",
+    "records": [
+      {
+        "fdcId": 2708566,
+        "name": "Enchilada, beef",
+        "mcgPer100g": 0.0,
+        "foodCode": "58102810",
+        "portion": "1 enchilada, any size",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 170
+          }
+        ]
+      },
+      {
+        "fdcId": 2708568,
+        "name": "Enchilada, chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58102830",
+        "portion": "1 enchilada, any size",
+        "portionGrams": 150
+      },
+      {
+        "fdcId": 2708567,
+        "name": "Enchilada, pork",
+        "mcgPer100g": 0.2,
+        "foodCode": "58102820",
+        "portion": "1 enchilada, any size",
+        "portionGrams": 150
+      }
+    ],
+    "ingredients": [
+      "Tortillas, ready-to-bake or -fry, corn",
+      "Refried beans, canned, traditional, reduced sodium",
+      "Sauce, enchilada, red, mild, ready to serve",
+      "Beef as ingredient in recipes"
+    ]
+  },
+  {
+    "slug": "burritos",
+    "name": "Burritos",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "These records are for complete wrapped portions. A burrito bowl has a separate survey entry.",
+    "records": [
+      {
+        "fdcId": 2708534,
+        "name": "Burrito, NFS",
+        "mcgPer100g": 0.0,
+        "foodCode": "58102300",
+        "portion": "1 cup",
+        "portionGrams": 120,
+        "otherPortions": [
+          {
+            "portion": "1 miniature",
+            "portionGrams": 110
+          },
+          {
+            "portion": "1 small/regular",
+            "portionGrams": 220
+          }
+        ]
+      },
+      {
+        "fdcId": 2708554,
+        "name": "Burrito, cheese only",
+        "mcgPer100g": 0.1,
+        "foodCode": "58102680",
+        "portion": "1 cup",
+        "portionGrams": 120
+      }
+    ],
+    "ingredients": [
+      "Burrito, beef, with beans, cheese"
+    ]
+  },
+  {
+    "slug": "burrito-bowls",
+    "name": "Burrito bowls",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Use the assembled bowl weight when you cannot separate the components. A side tortilla can be counted independently.",
+    "records": [
+      {
+        "fdcId": 2708555,
+        "name": "Burrito bowl, NFS",
+        "mcgPer100g": 0.1,
+        "foodCode": "58102700",
+        "portion": "1 item, any size",
+        "portionGrams": 270,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 120
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Burrito bowl, chicken, with beans and rice"
+    ]
+  },
+  {
+    "slug": "quesadillas",
+    "name": "Quesadillas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Cheese, chicken and egg variants are available. Compare whole quesadillas by weight when the number of wedges differs.",
+    "records": [
+      {
+        "fdcId": 2708591,
+        "name": "Quesadilla, cheese only",
+        "mcgPer100g": 0.1,
+        "foodCode": "58104710",
+        "portion": "1 full circle",
+        "portionGrams": 120,
+        "otherPortions": [
+          {
+            "portion": "1 half circle",
+            "portionGrams": 60
+          },
+          {
+            "portion": "1 triangular piece",
+            "portionGrams": 30
+          }
+        ]
+      },
+      {
+        "fdcId": 2708593,
+        "name": "Quesadilla, chicken",
+        "mcgPer100g": 0.1,
+        "foodCode": "58104740",
+        "portion": "1 full circle",
+        "portionGrams": 140
+      },
+      {
+        "fdcId": 2708597,
+        "name": "Quesadilla, egg",
+        "mcgPer100g": 1.5,
+        "foodCode": "58104780",
+        "portion": "1 full circle",
+        "portionGrams": 140
+      }
+    ],
+    "ingredients": [
+      "Tortillas, ready-to-bake or -fry, flour, refrigerated",
+      "Cheese and Queso as ingredient",
+      "Beverages, water, tap, drinking"
+    ]
+  },
+  {
+    "slug": "taco-salad",
+    "name": "Taco salad",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Match the meat, chicken or meatless version. Count how much of any shell you ate alongside the filling.",
+    "records": [
+      {
+        "fdcId": 2708508,
+        "name": "Taco or tostada salad with meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "58101930",
+        "portion": "1 medium taco salad",
+        "portionGrams": 315,
+        "otherPortions": [
+          {
+            "portion": "1 Taco Bell taco salad",
+            "portionGrams": 420
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 122
+          }
+        ]
+      },
+      {
+        "fdcId": 2708510,
+        "name": "Taco or tostada salad, meatless",
+        "mcgPer100g": 0.0,
+        "foodCode": "58101940",
+        "portion": "1 medium taco salad",
+        "portionGrams": 311
+      },
+      {
+        "fdcId": 2708509,
+        "name": "Taco or tostada salad with chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58101935",
+        "portion": "1 medium taco salad",
+        "portionGrams": 320
+      }
+    ],
+    "ingredients": [
+      "Tortillas, ready-to-bake or -fry, flour, refrigerated",
+      "Lettuce, iceberg, raw",
+      "Beef, ground",
+      "Beans, black turtle, mature seeds, cooked, boiled, without salt"
+    ]
+  },
+  {
+    "slug": "tamales",
+    "name": "Tamales",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "The records distinguish savory meat fillings from a sweet tamale. Leave the wrapper husk out of the weight.",
+    "records": [
+      {
+        "fdcId": 2708571,
+        "name": "Tamale, beef",
+        "mcgPer100g": 0.3,
+        "foodCode": "58103120",
+        "portion": "1 item, any size",
+        "portionGrams": 140,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 170
+          }
+        ]
+      },
+      {
+        "fdcId": 2708572,
+        "name": "Tamale, pork",
+        "mcgPer100g": 0.3,
+        "foodCode": "58103125",
+        "portion": "1 item, any size",
+        "portionGrams": 140
+      },
+      {
+        "fdcId": 2708038,
+        "name": "Tamale, sweet",
+        "mcgPer100g": 0.0,
+        "foodCode": "53430700",
+        "portion": "1 tamale",
+        "portionGrams": 35
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Latino, tamale, pork"
+    ]
+  },
+  {
+    "slug": "fajitas",
+    "name": "Fajitas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "The protein or vegetable filling determines which row fits best. If served in components, compare the amount you actually assemble.",
+    "records": [
+      {
+        "fdcId": 2708604,
+        "name": "Fajita, chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58105000",
+        "portion": "1 fajita",
+        "portionGrams": 95,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 120
+          }
+        ]
+      },
+      {
+        "fdcId": 2708606,
+        "name": "Fajita, shrimp",
+        "mcgPer100g": 0.0,
+        "foodCode": "58105060",
+        "portion": "1 fajita",
+        "portionGrams": 95
+      },
+      {
+        "fdcId": 2708607,
+        "name": "Fajita, vegetable",
+        "mcgPer100g": 0.0,
+        "foodCode": "58105075",
+        "portion": "1 fajita",
+        "portionGrams": 95
+      }
+    ],
+    "ingredients": [
+      "Chicken, NS as to part, rotisserie, skin not eaten",
+      "Tortillas, ready-to-bake or -fry, flour, refrigerated",
+      "Red pepper, cooked, as ingredient",
+      "Green pepper, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "chimichangas",
+    "name": "Chimichangas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Meat, bean and chicken versions all include the wrapper. Added sauce or toppings can change the plate estimate.",
+    "records": [
+      {
+        "fdcId": 2708587,
+        "name": "Chimichanga, meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104500",
+        "portion": "1 item, any size",
+        "portionGrams": 190,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 120
+          }
+        ]
+      },
+      {
+        "fdcId": 2708588,
+        "name": "Chimichanga, with beans",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104520",
+        "portion": "1 item, any size",
+        "portionGrams": 190
+      },
+      {
+        "fdcId": 2708589,
+        "name": "Chimichanga, chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104530",
+        "portion": "1 item, any size",
+        "portionGrams": 190
+      }
+    ],
+    "ingredients": [
+      "Burrito, beef, cheese",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "guacamole",
+    "name": "Guacamole",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Plain guacamole and guacamole with tomatoes have separate descriptions. Use the dip's own weight rather than the weight of the chips.",
+    "records": [
+      {
+        "fdcId": 2709307,
+        "name": "Guacamole, NFS",
+        "mcgPer100g": 0.0,
+        "foodCode": "63409010",
+        "portion": "1 tablespoon",
+        "portionGrams": 15,
+        "otherPortions": [
+          {
+            "portion": "1 individual container",
+            "portionGrams": 70
+          }
+        ]
+      },
+      {
+        "fdcId": 2709308,
+        "name": "Guacamole with tomatoes",
+        "mcgPer100g": 0.0,
+        "foodCode": "63409015",
+        "portion": "1 tablespoon",
+        "portionGrams": 15
+      }
+    ],
+    "ingredients": [
+      "Avocados, raw, all commercial varieties",
+      "Lemon juice, raw",
+      "Onions, raw",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "pupusas",
+    "name": "Pupusas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "The filling is part of the serving. Choose between cheese, bean and meat preparations.",
+    "records": [
+      {
+        "fdcId": 2708608,
+        "name": "Pupusa, cheese only",
+        "mcgPer100g": 1.2,
+        "foodCode": "58105100",
+        "portion": "1 item, any size",
+        "portionGrams": 100,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 170
+          }
+        ]
+      },
+      {
+        "fdcId": 2708609,
+        "name": "Pupusa, with beans",
+        "mcgPer100g": 0.7,
+        "foodCode": "58105105",
+        "portion": "1 item, any size",
+        "portionGrams": 130
+      },
+      {
+        "fdcId": 2708610,
+        "name": "Pupusa, meat",
+        "mcgPer100g": 0.7,
+        "foodCode": "58105110",
+        "portion": "1 item, any size",
+        "portionGrams": 130
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Latino, pupusas con queso (pupusas, cheese)"
+    ]
+  },
+  {
+    "slug": "empanadas",
+    "name": "Empanadas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Beef and chicken versions have distinct recipe entries. For a pastry of another size, scale by its cooked weight.",
+    "records": [
+      {
+        "fdcId": 2708711,
+        "name": "Empanada, beef",
+        "mcgPer100g": 0.0,
+        "foodCode": "58116117",
+        "portion": "1 small/individual",
+        "portionGrams": 35,
+        "otherPortions": [
+          {
+            "portion": "1 regular/large",
+            "portionGrams": 130
+          }
+        ]
+      },
+      {
+        "fdcId": 2708713,
+        "name": "Empanada, chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58116125",
+        "portion": "1 small/individual",
+        "portionGrams": 35
+      },
+      {
+        "fdcId": 2708709,
+        "name": "Empanada, NFS",
+        "mcgPer100g": 0.0,
+        "foodCode": "58116100",
+        "portion": "1 small/individual",
+        "portionGrams": 35
+      }
+    ],
+    "ingredients": [
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Beef as ingredient in recipes",
+      "Potatoes, baked, flesh, without salt",
+      "Beverages, water, tap, drinking"
+    ]
+  },
+  {
+    "slug": "dominican-arepas",
+    "name": "Dominican arepas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "This record describes Arepa Dominicana. Arepas from other culinary traditions can have different recipes.",
+    "records": [
+      {
+        "fdcId": 2707828,
+        "name": "Arepa Dominicana",
+        "mcgPer100g": 0.8,
+        "foodCode": "52220110",
+        "portion": "1 piece (4\" x 2\" x 1-3/4\")",
+        "portionGrams": 115
+      }
+    ],
+    "ingredients": [
+      "Cornmeal, degermed, enriched, yellow",
+      "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
+      "Eggs, Grade A, Large, egg whole"
+    ]
+  },
+  {
+    "slug": "nachos",
+    "name": "Nachos",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Compare cheese, bean and chicken versions. A serving from a shared plate can be estimated by grams.",
+    "records": [
+      {
+        "fdcId": 2708577,
+        "name": "Nachos, cheese only",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104120",
+        "portion": "1 item, any size",
+        "portionGrams": 250,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 135
+          }
+        ]
+      },
+      {
+        "fdcId": 2708582,
+        "name": "Nachos, with beans",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104170",
+        "portion": "1 item, any size",
+        "portionGrams": 250
+      },
+      {
+        "fdcId": 2708580,
+        "name": "Nachos, chicken",
+        "mcgPer100g": 0.1,
+        "foodCode": "58104150",
+        "portion": "1 item, any size",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Cheese sauce",
+      "Snacks, tortilla chips, plain, white corn, salted"
+    ]
+  },
+  {
+    "slug": "refried-beans",
+    "name": "Refried beans",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "A plain preparation and a preparation with meat have separate entries. Use the ingredient label when a canned product is available.",
+    "records": [
+      {
+        "fdcId": 2707396,
+        "name": "Refried beans",
+        "mcgPer100g": 0.0,
+        "foodCode": "41205010",
+        "portion": "1 cup",
+        "portionGrams": 260
+      },
+      {
+        "fdcId": 2707398,
+        "name": "Refried beans with meat",
+        "mcgPer100g": 0.1,
+        "foodCode": "41205030",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Refried beans, canned, traditional style"
+    ]
+  },
+  {
+    "slug": "taquitos",
+    "name": "Taquitos",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Chicken, cheese and beef or pork fillings appear separately. Compare by total cooked weight when lengths differ.",
+    "records": [
+      {
+        "fdcId": 2708601,
+        "name": "Taquito, chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104835",
+        "portion": "1 flauta, any size",
+        "portionGrams": 105,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 120
+          },
+          {
+            "portion": "1 miniature taquito",
+            "portionGrams": 35
+          }
+        ]
+      },
+      {
+        "fdcId": 2708599,
+        "name": "Taquito, cheese only",
+        "mcgPer100g": 0.1,
+        "foodCode": "58104800",
+        "portion": "1 flauta, any size",
+        "portionGrams": 105
+      },
+      {
+        "fdcId": 2708600,
+        "name": "Taquito, beef or pork",
+        "mcgPer100g": 0.0,
+        "foodCode": "58104825",
+        "portion": "1 flauta, any size",
+        "portionGrams": 105
+      }
+    ],
+    "ingredients": [
+      "Tortilla, NFS",
+      "Chicken as ingredient in recipes",
+      "Cheese and Queso as ingredient",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "carnitas",
+    "name": "Carnitas",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "The record covers the pork filling on its own. For a full taco, account for tortillas and toppings separately.",
+    "records": [
+      {
+        "fdcId": 2705864,
+        "name": "Pork, carnitas",
+        "mcgPer100g": 1.2,
+        "foodCode": "22002050",
+        "portion": "1 oz yields",
+        "portionGrams": 20,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 135
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, cooked, braised",
+      "Vegetable oil, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "chicken-pot-pie",
+    "name": "Chicken pot pie",
+    "group": "Main dishes and savory pastries",
+    "note": "Crust and filling count together. The meatless pot pie is available for a comparison of a different filling.",
+    "records": [
+      {
+        "fdcId": 2706703,
+        "name": "Pot pie, chicken",
+        "mcgPer100g": 0.3,
+        "foodCode": "27347100",
+        "portion": "1 slice, any size",
+        "portionGrams": 210,
+        "otherPortions": [
+          {
+            "portion": "1 individual pie",
+            "portionGrams": 250
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 200
+          }
+        ]
+      },
+      {
+        "fdcId": 2707475,
+        "name": "Pot pie, no meat",
+        "mcgPer100g": 0.2,
+        "foodCode": "41812400",
+        "portion": "1 slice, any size",
+        "portionGrams": 210
+      }
+    ],
+    "ingredients": [
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Chicken as ingredient in recipes",
+      "White sauce or gravy",
+      "Carrots, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "beef-pot-pie",
+    "name": "Beef pot pie",
+    "group": "Main dishes and savory pastries",
+    "note": "Weigh the amount eaten after preparation. The crust-to-filling ratio can vary across individual and family-size pies.",
+    "records": [
+      {
+        "fdcId": 2706630,
+        "name": "Pot pie, beef",
+        "mcgPer100g": 0.3,
+        "foodCode": "27317010",
+        "portion": "1 slice, any size",
+        "portionGrams": 210,
+        "otherPortions": [
+          {
+            "portion": "1 individual pie",
+            "portionGrams": 250
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 200
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Beef as ingredient in recipes",
+      "White sauce or gravy",
+      "Peas, green, frozen, cooked, boiled, drained, without salt"
+    ]
+  },
+  {
+    "slug": "chicken-kyiv",
+    "name": "Chicken Kyiv",
+    "group": "Main dishes and savory pastries",
+    "note": "The reference includes the stuffed chicken dish as prepared. Track the side dish separately if it is weighed with the chicken.",
+    "records": [
+      {
+        "fdcId": 2706445,
+        "name": "Chicken kiev",
+        "mcgPer100g": 0.1,
+        "foodCode": "27146400",
+        "portion": "1 serving (1 whole breast)",
+        "portionGrams": 258
+      }
+    ],
+    "ingredients": [
+      "Fast Foods, Fried Chicken, Breast, meat and skin and breading",
+      "Butter, stick, salted"
+    ]
+  },
+  {
+    "slug": "chicken-nuggets",
+    "name": "Chicken nuggets",
+    "group": "Main dishes and savory pastries",
+    "note": "General, fast-food and frozen nuggets use different survey records. Count the total edible nugget weight before sauces.",
+    "records": [
+      {
+        "fdcId": 2706092,
+        "name": "Chicken nuggets, NFS",
+        "mcgPer100g": 0.2,
+        "foodCode": "24198729",
+        "portion": "1 nugget",
+        "portionGrams": 16,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 140
+          }
+        ]
+      },
+      {
+        "fdcId": 2706093,
+        "name": "Chicken nuggets, from fast food",
+        "mcgPer100g": 0.2,
+        "foodCode": "24198731",
+        "portion": "1 nugget",
+        "portionGrams": 16
+      },
+      {
+        "fdcId": 2706096,
+        "name": "Chicken nuggets, from frozen",
+        "mcgPer100g": 0.3,
+        "foodCode": "24198736",
+        "portion": "1 nugget",
+        "portionGrams": 16
+      }
+    ],
+    "ingredients": [
+      "Chicken nuggets, from fast food"
+    ]
+  },
+  {
+    "slug": "chicken-curry",
+    "name": "Chicken curry",
+    "group": "Main dishes and savory pastries",
+    "note": "The curry with rice already includes the grain. Use the curry-alone entry when logging rice as a separate item.",
+    "records": [
+      {
+        "fdcId": 2706437,
+        "name": "Chicken curry",
+        "mcgPer100g": 0.0,
+        "foodCode": "27146150",
+        "portion": "1 cup",
+        "portionGrams": 240
+      },
+      {
+        "fdcId": 2706438,
+        "name": "Chicken curry with rice",
+        "mcgPer100g": 0.0,
+        "foodCode": "27146155",
+        "portion": "1 cup",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Vegetables as ingredient in curry",
+      "Curry sauce",
+      "Chicken, NS as to part and cooking method, NS as to skin eaten",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "general-tso-chicken",
+    "name": "General Tso chicken",
+    "group": "Main dishes and savory pastries",
+    "note": "This prepared chicken includes sauce and coating. A plain chicken breast value is useful only for the meat component.",
+    "records": [
+      {
+        "fdcId": 2706794,
+        "name": "General Tso chicken",
+        "mcgPer100g": 0.2,
+        "foodCode": "27445150",
+        "portion": "1 cup",
+        "portionGrams": 146
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, general tso's chicken"
+    ]
+  },
+  {
+    "slug": "kung-pao-chicken",
+    "name": "Kung pao chicken",
+    "group": "Main dishes and savory pastries",
+    "note": "Use the weight of the sauced stir-fry itself. Add rice separately when it is an accompaniment.",
+    "records": [
+      {
+        "fdcId": 2706796,
+        "name": "Kung pao chicken",
+        "mcgPer100g": 0.0,
+        "foodCode": "27445220",
+        "portion": "1 cup",
+        "portionGrams": 162
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, kung pao chicken"
+    ]
+  },
+  {
+    "slug": "orange-chicken",
+    "name": "Orange chicken",
+    "group": "Main dishes and savory pastries",
+    "note": "The prepared weight includes the orange sauce. A frozen meal with rice or vegetables may have a broader label entry.",
+    "records": [
+      {
+        "fdcId": 2706443,
+        "name": "Orange chicken",
+        "mcgPer100g": 0.1,
+        "foodCode": "27146350",
+        "portion": "1 cup",
+        "portionGrams": 252,
+        "otherPortions": [
+          {
+            "portion": "1/2 chicken breast with sauce",
+            "portionGrams": 134
+          },
+          {
+            "portion": "1 chicken thigh with sauce",
+            "portionGrams": 85
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, orange chicken"
+    ]
+  },
+  {
+    "slug": "sweet-and-sour-chicken",
+    "name": "Sweet and sour chicken",
+    "group": "Main dishes and savory pastries",
+    "note": "The USDA lists one preparation without vegetables. Compare it with the mixed version according to what is on the plate.",
+    "records": [
+      {
+        "fdcId": 2706435,
+        "name": "Sweet and sour chicken or turkey",
+        "mcgPer100g": 0.2,
+        "foodCode": "27146100",
+        "portion": "1 cup",
+        "portionGrams": 252,
+        "otherPortions": [
+          {
+            "portion": "1 nugget",
+            "portionGrams": 18
+          }
+        ]
+      },
+      {
+        "fdcId": 2706436,
+        "name": "Sweet and sour chicken or turkey, without vegetables",
+        "mcgPer100g": 0.2,
+        "foodCode": "27146110",
+        "portion": "1 cup",
+        "portionGrams": 252
+      }
+    ],
+    "ingredients": [
+      "Restaurant, Chinese, sweet and sour chicken"
+    ]
+  },
+  {
+    "slug": "moo-shu-pork",
+    "name": "Moo shu pork",
+    "group": "Main dishes and savory pastries",
+    "note": "This entry excludes the Chinese pancake. Count the wrap itself separately when weighing a filled portion.",
+    "records": [
+      {
+        "fdcId": 2706764,
+        "name": "Moo Shu pork, without Chinese pancake",
+        "mcgPer100g": 0.5,
+        "foodCode": "27420160",
+        "portion": "1 cup",
+        "portionGrams": 151
+      }
+    ],
+    "ingredients": [
+      "Pork, fresh, loin, tenderloin, separable lean only, raw",
+      "Eggs, Grade A, Large, egg whole",
+      "Cabbage, chinese (pak-choi), raw",
+      "Mung beans, mature seeds, sprouted, raw"
+    ]
+  },
+  {
+    "slug": "beef-stroganoff",
+    "name": "Beef stroganoff",
+    "group": "Main dishes and savory pastries",
+    "note": "Choose the noodles-included entry if you weigh the complete plate. The stroganoff alone is available for a separate estimate.",
+    "records": [
+      {
+        "fdcId": 2706382,
+        "name": "Beef stroganoff",
+        "mcgPer100g": 0.1,
+        "foodCode": "27113100",
+        "portion": "1 cup",
+        "portionGrams": 256
+      },
+      {
+        "fdcId": 2706486,
+        "name": "Beef stroganoff with noodles",
+        "mcgPer100g": 0.1,
+        "foodCode": "27212350",
+        "portion": "1 cup",
+        "portionGrams": 256
+      }
+    ],
+    "ingredients": [
+      "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, choice, raw",
+      "Soup, cream of mushroom, canned, condensed",
+      "Cream, sour, full fat",
+      "Mushrooms, canned, drained solids"
+    ]
+  },
+  {
+    "slug": "meatloaf",
+    "name": "Meatloaf",
+    "group": "Main dishes and savory pastries",
+    "note": "Check whether the recipe uses beef, beef and pork, or chicken and turkey. The survey tracks those mixes separately.",
+    "records": [
+      {
+        "fdcId": 2706499,
+        "name": "Meat loaf made with beef",
+        "mcgPer100g": 0.2,
+        "foodCode": "27214100",
+        "portion": "1 medium slice",
+        "portionGrams": 108,
+        "otherPortions": [
+          {
+            "portion": "1 medium meatball",
+            "portionGrams": 28
+          },
+          {
+            "portion": "1 medium patty",
+            "portionGrams": 101
+          }
+        ]
+      },
+      {
+        "fdcId": 2706581,
+        "name": "Meat loaf made with beef and pork",
+        "mcgPer100g": 0.5,
+        "foodCode": "27260080",
+        "portion": "1 medium slice",
+        "portionGrams": 108
+      },
+      {
+        "fdcId": 2706547,
+        "name": "Meat loaf made with chicken or turkey",
+        "mcgPer100g": 0.3,
+        "foodCode": "27246500",
+        "portion": "1 medium slice",
+        "portionGrams": 108
+      }
+    ],
+    "ingredients": [
+      "Beef, ground, 80% lean meat / 20% fat, crumbles, cooked, pan-browned",
+      "Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",
+      "Bread, white, commercially prepared",
+      "Onions, raw"
+    ]
+  },
+  {
+    "slug": "salisbury-steak",
+    "name": "Salisbury steak",
+    "group": "Main dishes and savory pastries",
+    "note": "The steak-and-gravy entry is narrower than the frozen dinner that includes macaroni and cheese.",
+    "records": [
+      {
+        "fdcId": 2706380,
+        "name": "Salisbury steak with gravy",
+        "mcgPer100g": 0.0,
+        "foodCode": "27112010",
+        "portion": "1 steak with gravy",
+        "portionGrams": 129,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 244
+          }
+        ]
+      },
+      {
+        "fdcId": 2707101,
+        "name": "Salisbury steak with gravy, macaroni and cheese, frozen meal",
+        "mcgPer100g": 0.0,
+        "foodCode": "28110380",
+        "portion": "1 meal (10 oz)",
+        "portionGrams": 284
+      }
+    ],
+    "ingredients": [
+      "Salisbury steak with gravy, frozen"
+    ]
+  },
+  {
+    "slug": "shepherds-pie",
+    "name": "Shepherd’s pie",
+    "group": "Main dishes and savory pastries",
+    "note": "The amount applies to the whole baked dish, including the topping. A spoonful from a large casserole can be scaled by weight.",
+    "records": [
+      {
+        "fdcId": 2706594,
+        "name": "Shepherd's pie",
+        "mcgPer100g": 0.1,
+        "foodCode": "27311510",
+        "portion": "1 slice, any size",
+        "portionGrams": 210,
+        "otherPortions": [
+          {
+            "portion": "1 individual pie",
+            "portionGrams": 250
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 200
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Potatoes, mashed, ready-to-eat",
+      "Beef as ingredient in recipes",
+      "Gravy, chicken, canned or bottled, ready-to-serve",
+      "Peas, green, frozen, cooked, boiled, drained, without salt"
+    ]
+  },
+  {
+    "slug": "swedish-meatballs",
+    "name": "Swedish meatballs",
+    "group": "Main dishes and savory pastries",
+    "note": "The listed meatballs include cream or white sauce. For a serving with noodles, account for the noodles as well.",
+    "records": [
+      {
+        "fdcId": 2706384,
+        "name": "Swedish meatballs with cream or white sauce",
+        "mcgPer100g": 0.2,
+        "foodCode": "27113300",
+        "portion": "1 cup",
+        "portionGrams": 246,
+        "otherPortions": [
+          {
+            "portion": "1 meatball with sauce",
+            "portionGrams": 45
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Beef, ground, 80% lean meat / 20% fat, crumbles, cooked, pan-browned",
+      "Cream, fluid, half and half",
+      "Beverages, water, tap, drinking",
+      "Milk, NFS"
+    ]
+  },
+  {
+    "slug": "beef-pot-roast",
+    "name": "Beef pot roast",
+    "group": "Main dishes and savory pastries",
+    "note": "Use the beef weight when the gravy and vegetables are served separately. A stew reference includes more of the side ingredients.",
+    "records": [
+      {
+        "fdcId": 2705848,
+        "name": "Beef, pot roast",
+        "mcgPer100g": 0.1,
+        "foodCode": "21407000",
+        "portion": "1 regular/thin slice",
+        "portionGrams": 60,
+        "otherPortions": [
+          {
+            "portion": "1 thick slice",
+            "portionGrams": 90
+          },
+          {
+            "portion": "1 oz yields",
+            "portionGrams": 20
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+      "Beef, chuck, under blade pot roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "stuffed-peppers",
+    "name": "Stuffed peppers",
+    "group": "Main dishes and savory pastries",
+    "note": "The filling determines which row is closest. The weight for an entire cooked pepper includes its stuffing.",
+    "records": [
+      {
+        "fdcId": 2709073,
+        "name": "Stuffed pepper, with rice and meat",
+        "mcgPer100g": 0.2,
+        "foodCode": "58162110",
+        "portion": "1/2 pepper with filling",
+        "portionGrams": 149,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 198
+          }
+        ]
+      },
+      {
+        "fdcId": 2709074,
+        "name": "Stuffed pepper, with rice, meatless",
+        "mcgPer100g": 0.1,
+        "foodCode": "58162120",
+        "portion": "1/2 pepper with filling",
+        "portionGrams": 149
+      },
+      {
+        "fdcId": 2709072,
+        "name": "Stuffed pepper, with meat",
+        "mcgPer100g": 0.1,
+        "foodCode": "58162090",
+        "portion": "1/2 pepper with filling",
+        "portionGrams": 149
+      }
+    ],
+    "ingredients": [
+      "Peppers, bell, green, raw",
+      "Rice, white, long-grain, regular, enriched, cooked",
+      "Beef, ground",
+      "Sauce, tomato chili sauce, bottled, with salt"
+    ]
+  },
+  {
+    "slug": "stuffed-cabbage-rolls",
+    "name": "Stuffed cabbage rolls",
+    "group": "Main dishes and savory pastries",
+    "note": "The survey dish includes beef and rice inside the cabbage. Use the actual combined serving when tracking partial rolls.",
+    "records": [
+      {
+        "fdcId": 2706620,
+        "name": "Stuffed cabbage rolls with beef and rice",
+        "mcgPer100g": 0.1,
+        "foodCode": "27315250",
+        "portion": "1 cabbage roll",
+        "portionGrams": 103,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 162
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Cabbage, green, raw",
+      "Beef, ground",
+      "Tomato products, canned, sauce",
+      "Rice, white, long-grain, regular, enriched, cooked"
+    ]
+  },
+  {
+    "slug": "spanakopita",
+    "name": "Spanakopita",
+    "group": "Main dishes and savory pastries",
+    "note": "The filling and pastry are included together. A small appetizer and full pie wedge can differ substantially in size.",
+    "records": [
+      {
+        "fdcId": 2708729,
+        "name": "Spanakopita",
+        "mcgPer100g": 0.3,
+        "foodCode": "58124250",
+        "portion": "1 cup",
+        "portionGrams": 120,
+        "otherPortions": [
+          {
+            "portion": "1 small/individual",
+            "portionGrams": 30
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Spinach, mature",
+      "Cheese, ricotta, part skim milk",
+      "Cheese, feta, whole milk, crumbled",
+      "Phyllo dough"
+    ]
+  },
+  {
+    "slug": "palak-paneer",
+    "name": "Palak paneer",
+    "group": "Main dishes and savory pastries",
+    "note": "Use the finished spinach-and-paneer dish weight before adding bread or rice on the side.",
+    "records": [
+      {
+        "fdcId": 2709631,
+        "name": "Palak Paneer",
+        "mcgPer100g": 0.0,
+        "foodCode": "72125310",
+        "portion": "1 cup",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Spinach, mature",
+      "Cottage cheese, full fat, large or small curd",
+      "Tomatoes, red, ripe, raw, year round average",
+      "Onions, raw"
+    ]
+  },
+  {
+    "slug": "dal",
+    "name": "Dal",
+    "group": "Main dishes and savory pastries",
+    "note": "This is the prepared dish as eaten. A dry lentil weight would describe a pre-cooking ingredient.",
+    "records": [
+      {
+        "fdcId": 2707427,
+        "name": "Dal",
+        "mcgPer100g": 0.0,
+        "foodCode": "41305050",
+        "portion": "1 cup",
+        "portionGrams": 240
+      }
+    ],
+    "ingredients": [
+      "Lentils, mature seeds, cooked, boiled, without salt",
+      "Butter oil, anhydrous",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "samosas",
+    "name": "Samosas",
+    "group": "Main dishes and savory pastries",
+    "note": "The reference includes wrapper and filling. Chutney is a separate serving if added afterward.",
+    "records": [
+      {
+        "fdcId": 2708730,
+        "name": "Samosa",
+        "mcgPer100g": 0.1,
+        "foodCode": "58124500",
+        "portion": "1 small/individual",
+        "portionGrams": 25,
+        "otherPortions": [
+          {
+            "portion": "1 regular/large",
+            "portionGrams": 100
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Potatoes, mashed, ready-to-eat",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Vegetable oil, NFS",
+      "Yogurt, plain, whole milk"
+    ]
+  },
+  {
+    "slug": "pakoras",
+    "name": "Pakoras",
+    "group": "Main dishes and savory pastries",
+    "note": "Weigh the cooked fritters as served. A dipping sauce adds ingredients outside the pakora entry.",
+    "records": [
+      {
+        "fdcId": 2710066,
+        "name": "Pakora",
+        "mcgPer100g": 0.0,
+        "foodCode": "75440400",
+        "portion": "1 pakora",
+        "portionGrams": 12
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, municipal",
+      "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+      "Onions, raw",
+      "Potatoes, flesh and skin, raw"
+    ]
+  },
+  {
+    "slug": "egg-rolls",
+    "name": "Egg rolls",
+    "group": "Main dishes and savory pastries",
+    "note": "Meatless, shrimp and chicken or turkey fillings have separate estimates. The rolls already include their wrappers.",
+    "records": [
+      {
+        "fdcId": 2708700,
+        "name": "Egg roll, meatless",
+        "mcgPer100g": 0.0,
+        "foodCode": "58110110",
+        "portion": "1 egg roll",
+        "portionGrams": 64,
+        "otherPortions": [
+          {
+            "portion": "1 miniature egg roll",
+            "portionGrams": 13
+          }
+        ]
+      },
+      {
+        "fdcId": 2708701,
+        "name": "Egg roll, with shrimp",
+        "mcgPer100g": 0.0,
+        "foodCode": "58110120",
+        "portion": "1 egg roll",
+        "portionGrams": 64
+      },
+      {
+        "fdcId": 2708703,
+        "name": "Egg roll, with chicken or turkey",
+        "mcgPer100g": 0.0,
+        "foodCode": "58110170",
+        "portion": "1 egg roll",
+        "portionGrams": 64
+      }
+    ],
+    "ingredients": [
+      "Egg rolls, vegetable, frozen, prepared",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "cobb-salad",
+    "name": "Cobb salad",
+    "group": "Salads and side dishes",
+    "note": "The survey Cobb salad omits dressing. Add it separately if you weigh the bowl before dressing.",
+    "records": [
+      {
+        "fdcId": 2709832,
+        "name": "Cobb salad, no dressing",
+        "mcgPer100g": 0.2,
+        "foodCode": "75148010",
+        "portion": "1 cup",
+        "portionGrams": 105
+      }
+    ],
+    "ingredients": [
+      "Chicken breast, rotisserie, skin not eaten",
+      "Tomatoes, red, ripe, raw, year round average",
+      "Avocados, raw, all commercial varieties",
+      "Lettuce, romaine, green, raw"
+    ]
+  },
+  {
+    "slug": "caesar-salad",
+    "name": "Caesar salad",
+    "group": "Salads and side dishes",
+    "note": "This romaine Caesar record omits dressing. Add any dressing, anchovies or chicken outside the listed food separately when applicable.",
+    "records": [
+      {
+        "fdcId": 2709591,
+        "name": "Caesar salad, with romaine, no dressing",
+        "mcgPer100g": 0.0,
+        "foodCode": "72116150",
+        "portion": "1 cup",
+        "portionGrams": 79,
+        "otherPortions": [
+          {
+            "portion": "1 Wendy's side salad",
+            "portionGrams": 113
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Lettuce, romaine, green, raw",
+      "Cheese, parmesan, grated",
+      "Croutons, seasoned"
+    ]
+  },
+  {
+    "slug": "greek-salad",
+    "name": "Greek salad",
+    "group": "Salads and side dishes",
+    "note": "The USDA record is the undressed salad. Compare undressed portions by weight before adding any dressing.",
+    "records": [
+      {
+        "fdcId": 2709830,
+        "name": "Greek Salad, no dressing",
+        "mcgPer100g": 0.1,
+        "foodCode": "75146000",
+        "portion": "1 cup",
+        "portionGrams": 105
+      }
+    ],
+    "ingredients": [
+      "Lettuce, romaine, green, raw",
+      "Tomatoes, red, ripe, raw, year round average",
+      "Olives, ripe, canned (small-extra large)",
+      "Cucumber, with peel, raw"
+    ]
+  },
+  {
+    "slug": "coleslaw",
+    "name": "Coleslaw",
+    "group": "Salads and side dishes",
+    "note": "The fruit and restaurant variants use separate records. A spoonful can be scaled using the weight of the dressed slaw.",
+    "records": [
+      {
+        "fdcId": 2709815,
+        "name": "Coleslaw",
+        "mcgPer100g": 0.0,
+        "foodCode": "75141000",
+        "portion": "1 cup",
+        "portionGrams": 220,
+        "otherPortions": [
+          {
+            "portion": "1 single serving container",
+            "portionGrams": 150
+          },
+          {
+            "portion": "Guideline amount per sandwich",
+            "portionGrams": 55
+          }
+        ]
+      },
+      {
+        "fdcId": 2709817,
+        "name": "Coleslaw, with fruit",
+        "mcgPer100g": 0.0,
+        "foodCode": "75141100",
+        "portion": "1 cup",
+        "portionGrams": 220
+      },
+      {
+        "fdcId": 2709814,
+        "name": "Coleslaw, fast food / restaurant",
+        "mcgPer100g": 0.0,
+        "foodCode": "75140990",
+        "portion": "1 cup",
+        "portionGrams": 220
+      }
+    ],
+    "ingredients": [
+      "Cabbage, green, raw",
+      "Salad dressing, coleslaw",
+      "Carrots, mature, raw",
+      "Onions, raw"
+    ]
+  },
+  {
+    "slug": "potato-salad",
+    "name": "Potato salad",
+    "group": "Salads and side dishes",
+    "note": "Compare mayonnaise-based, German-style and egg-containing options. Choose the preparation matching the side dish.",
+    "records": [
+      {
+        "fdcId": 2709543,
+        "name": "Potato salad, made with mayonnaise",
+        "mcgPer100g": 0.0,
+        "foodCode": "71603010",
+        "portion": "1 cup",
+        "portionGrams": 275
+      },
+      {
+        "fdcId": 2709541,
+        "name": "Potato salad, German style",
+        "mcgPer100g": 0.1,
+        "foodCode": "71602010",
+        "portion": "1 cup",
+        "portionGrams": 175
+      },
+      {
+        "fdcId": 2709531,
+        "name": "Potato salad with egg, from restaurant",
+        "mcgPer100g": 0.3,
+        "foodCode": "71600950",
+        "portion": "1 cup",
+        "portionGrams": 275
+      }
+    ],
+    "ingredients": [
+      "Potatoes, boiled, cooked without skin, flesh, without salt",
+      "Salad dressing, mayonnaise, regular",
+      "Celery, raw",
+      "Vinegar, distilled"
+    ]
+  },
+  {
+    "slug": "tabbouleh",
+    "name": "Tabbouleh",
+    "group": "Salads and side dishes",
+    "note": "This entry covers the finished salad, including herbs and grain. Weigh the mixed serving rather than the dry bulgur.",
+    "records": [
+      {
+        "fdcId": 2709131,
+        "name": "Tabbouleh",
+        "mcgPer100g": 0.0,
+        "foodCode": "58175110",
+        "portion": "1 cup",
+        "portionGrams": 160
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, municipal",
+      "Tomatoes, red, ripe, raw, year round average",
+      "Lemon juice, raw",
+      "Olive oil"
+    ]
+  },
+  {
+    "slug": "broccoli-salad",
+    "name": "Broccoli salad",
+    "group": "Salads and side dishes",
+    "note": "Cheese, bacon bits and dressing are already part of this record. Use a plain broccoli value for florets alone.",
+    "records": [
+      {
+        "fdcId": 2709812,
+        "name": "Broccoli salad with cauliflower, cheese, bacon bits, and dressing",
+        "mcgPer100g": 0.1,
+        "foodCode": "75140500",
+        "portion": "1 cup",
+        "portionGrams": 154
+      }
+    ],
+    "ingredients": [
+      "Salad dressing, mayonnaise, regular",
+      "Cauliflower, raw",
+      "Broccoli, raw",
+      "Cheese, cheddar"
+    ]
+  },
+  {
+    "slug": "black-bean-salad",
+    "name": "Black bean salad",
+    "group": "Salads and side dishes",
+    "note": "This is a prepared salad. A plain black-bean profile is a better basis when counting an undressed ingredient.",
+    "records": [
+      {
+        "fdcId": 2707395,
+        "name": "Black bean salad",
+        "mcgPer100g": 0.0,
+        "foodCode": "41203030",
+        "portion": "1 cup",
+        "portionGrams": 231
+      }
+    ],
+    "ingredients": [
+      "Beans, black turtle, mature seeds, canned",
+      "Corn, sweet, yellow, canned, whole kernel, drained solids",
+      "Salad dressing, italian dressing, commercial, regular",
+      "Tomatoes, red, ripe, raw, year round average"
+    ]
+  },
+  {
+    "slug": "ambrosia",
+    "name": "Ambrosia",
+    "group": "Salads and side dishes",
+    "note": "Use the weight of the whole fruit mixture with its dressing. A plain fruit salad has different ingredients.",
+    "records": [
+      {
+        "fdcId": 2709286,
+        "name": "Ambrosia",
+        "mcgPer100g": 0.0,
+        "foodCode": "63301010",
+        "portion": "1 cup",
+        "portionGrams": 193
+      }
+    ],
+    "ingredients": [
+      "Oranges, raw, all commercial varieties",
+      "Pineapple, raw",
+      "Bananas, ripe and slightly ripe, raw",
+      "Nuts, coconut meat, raw"
+    ]
+  },
+  {
+    "slug": "mashed-potatoes",
+    "name": "Mashed potatoes",
+    "group": "Salads and side dishes",
+    "note": "Use the fresh or instant preparation that matches. Milk and cheese are already included where the record says so.",
+    "records": [
+      {
+        "fdcId": 2709496,
+        "name": "Potato, mashed, from fresh, made with milk",
+        "mcgPer100g": 0.0,
+        "foodCode": "71501010",
+        "portion": "1 cup",
+        "portionGrams": 250
+      },
+      {
+        "fdcId": 2709497,
+        "name": "Potato, mashed, from fresh, made with milk, with cheese",
+        "mcgPer100g": 0.1,
+        "foodCode": "71501011",
+        "portion": "1 cup",
+        "portionGrams": 250
+      },
+      {
+        "fdcId": 2709504,
+        "name": "Potato, mashed, from dry mix, made with milk",
+        "mcgPer100g": 0.1,
+        "foodCode": "71501040",
+        "portion": "1 cup",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Potatoes, baked, flesh, without salt",
+      "Cream, fluid, half and half",
+      "Table fat, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "scalloped-potatoes",
+    "name": "Scalloped potatoes",
+    "group": "Salads and side dishes",
+    "note": "The records distinguish fresh, dry-mix and meat-containing preparations. Log the finished serving after baking.",
+    "records": [
+      {
+        "fdcId": 2709450,
+        "name": "Potato, scalloped, from fresh",
+        "mcgPer100g": 0.4,
+        "foodCode": "71305030",
+        "portion": "1 cup",
+        "portionGrams": 250
+      },
+      {
+        "fdcId": 2709452,
+        "name": "Potato, scalloped, from dry mix",
+        "mcgPer100g": 0.5,
+        "foodCode": "71305050",
+        "portion": "1 cup",
+        "portionGrams": 250
+      },
+      {
+        "fdcId": 2709451,
+        "name": "Potato, scalloped, from fresh, with meat",
+        "mcgPer100g": 0.5,
+        "foodCode": "71305040",
+        "portion": "1 cup",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Potatoes, baked, flesh, without salt",
+      "Milk, NFS",
+      "Cheese, cheddar",
+      "Table fat, NFS"
+    ]
+  },
+  {
+    "slug": "onion-rings",
+    "name": "Onion rings",
+    "group": "Salads and side dishes",
+    "note": "The frying batter or coating is part of the weighed serving. Weigh onions by themselves only for a separate recipe calculation.",
+    "records": [
+      {
+        "fdcId": 2710055,
+        "name": "Fried onion rings",
+        "mcgPer100g": 0.0,
+        "foodCode": "75415022",
+        "portion": "1 ring",
+        "portionGrams": 10,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 50
+          },
+          {
+            "portion": "1 fast food order",
+            "portionGrams": 120
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Onion rings, breaded, par fried, frozen, prepared, heated in oven",
+      "Fast foods, onion rings, breaded and fried"
+    ]
+  },
+  {
+    "slug": "sweet-potato-fries",
+    "name": "Sweet potato fries",
+    "group": "Salads and side dishes",
+    "note": "Use the fresh or frozen preparation that matches. Condiments served on the side can be counted separately.",
+    "records": [
+      {
+        "fdcId": 2709712,
+        "name": "Sweet potato fries, from fresh",
+        "mcgPer100g": 0.0,
+        "foodCode": "73410340",
+        "portion": "1 cup",
+        "portionGrams": 60
+      },
+      {
+        "fdcId": 2709711,
+        "name": "Sweet potato fries, frozen",
+        "mcgPer100g": 0.0,
+        "foodCode": "73410320",
+        "portion": "1 cup",
+        "portionGrams": 60
+      }
+    ],
+    "ingredients": [
+      "Sweet potato, cooked, as ingredient",
+      "Vegetable oil, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "green-bean-casserole",
+    "name": "Green bean casserole",
+    "group": "Salads and side dishes",
+    "note": "The casserole record includes its mixed ingredients. Do not apply plain green bean values to the total weight of the dish.",
+    "records": [
+      {
+        "fdcId": 2710040,
+        "name": "Green bean casserole",
+        "mcgPer100g": 0.2,
+        "foodCode": "75403020",
+        "portion": "1 cup",
+        "portionGrams": 230
+      }
+    ],
+    "ingredients": [
+      "Green beans, cooked, as ingredient",
+      "Soup, cream of mushroom, canned, condensed",
+      "Milk, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "creamed-spinach",
+    "name": "Creamed spinach",
+    "group": "Salads and side dishes",
+    "note": "The selected entry includes the sauce. Plain cooked spinach is a separate ingredient reference.",
+    "records": [
+      {
+        "fdcId": 2709628,
+        "name": "Spinach, creamed",
+        "mcgPer100g": 0.3,
+        "foodCode": "72125230",
+        "portion": "1 cup",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Spinach, cooked, as ingredient",
+      "Cream sauce, for use with vegetables"
+    ]
+  },
+  {
+    "slug": "creamed-corn",
+    "name": "Creamed corn",
+    "group": "Salads and side dishes",
+    "note": "The reference is for the prepared side dish. Count any extra dairy added during cooking according to its own label.",
+    "records": [
+      {
+        "fdcId": 2709923,
+        "name": "Corn, creamed",
+        "mcgPer100g": 0.0,
+        "foodCode": "75216153",
+        "portion": "1 cup",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Corn, sweet, yellow, canned, cream style, regular pack"
+    ]
+  },
+  {
+    "slug": "baked-beans",
+    "name": "Baked beans",
+    "group": "Salads and side dishes",
+    "note": "The survey distinguishes regular, vegetarian and reduced-sodium versions. Compare their complete cooked servings including sauce.",
+    "records": [
+      {
+        "fdcId": 2707390,
+        "name": "Baked beans",
+        "mcgPer100g": 0.0,
+        "foodCode": "41201010",
+        "portion": "1 cup",
+        "portionGrams": 260
+      },
+      {
+        "fdcId": 2707391,
+        "name": "Baked beans, vegetarian",
+        "mcgPer100g": 0.0,
+        "foodCode": "41201020",
+        "portion": "1 cup",
+        "portionGrams": 260
+      },
+      {
+        "fdcId": 2707410,
+        "name": "Baked beans, reduced sodium",
+        "mcgPer100g": 0.0,
+        "foodCode": "41221000",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Beans, baked, canned, with pork and sweet sauce"
+    ]
+  },
+  {
+    "slug": "bread-stuffing",
+    "name": "Bread stuffing",
+    "group": "Salads and side dishes",
+    "note": "Bread and cornbread preparations use distinct records. Match the portion to the cooked stuffing rather than the dry crumbs.",
+    "records": [
+      {
+        "fdcId": 2707687,
+        "name": "Bread stuffing",
+        "mcgPer100g": 0.4,
+        "foodCode": "51182010",
+        "portion": "1 cup, dry mix, prepared",
+        "portionGrams": 228,
+        "otherPortions": [
+          {
+            "portion": "1 cup, NFS",
+            "portionGrams": 200
+          }
+        ]
+      },
+      {
+        "fdcId": 2707812,
+        "name": "Cornbread stuffing",
+        "mcgPer100g": 0.0,
+        "foodCode": "52204000",
+        "portion": "1 cup, NFS",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, municipal",
+      "Bread, stuffing, dry mix",
+      "Margarine, stick"
+    ]
+  },
+  {
+    "slug": "popcorn",
+    "name": "Popcorn",
+    "group": "Salads and side dishes",
+    "note": "Plain and caramel-coated popcorn can weigh different amounts per cup. A weighed serving gives a better comparison.",
+    "records": [
+      {
+        "fdcId": 2708216,
+        "name": "Popcorn, NFS",
+        "mcgPer100g": 0.0,
+        "foodCode": "54403001",
+        "portion": "1 regular microwave bag",
+        "portionGrams": 85,
+        "otherPortions": [
+          {
+            "portion": "1 medium single serving bag",
+            "portionGrams": 57
+          },
+          {
+            "portion": "1 100 calorie package",
+            "portionGrams": 30
+          }
+        ]
+      },
+      {
+        "fdcId": 2708239,
+        "name": "Popcorn, caramel coated",
+        "mcgPer100g": 0.0,
+        "foodCode": "54403110",
+        "portion": "1 cup",
+        "portionGrams": 35
+      }
+    ],
+    "ingredients": [
+      "Popcorn, microwave, butter flavored"
+    ]
+  },
+  {
+    "slug": "cheesecake",
+    "name": "Cheesecake",
+    "group": "Desserts and drinks",
+    "note": "Use the type of cheesecake that matches your slice. If fruit is served separately, count it independently of the plain base.",
+    "records": [
+      {
+        "fdcId": 2707861,
+        "name": "Cheesecake, plain",
+        "mcgPer100g": 0.3,
+        "foodCode": "53104500",
+        "portion": "1 piece/slice, any size",
+        "portionGrams": 175,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 180
+          }
+        ]
+      },
+      {
+        "fdcId": 2707862,
+        "name": "Cheesecake, fruit",
+        "mcgPer100g": 0.3,
+        "foodCode": "53104550",
+        "portion": "1 piece/slice, any size",
+        "portionGrams": 200
+      },
+      {
+        "fdcId": 2707863,
+        "name": "Cheesecake, chocolate",
+        "mcgPer100g": 0.3,
+        "foodCode": "53104600",
+        "portion": "1 piece/slice, any size",
+        "portionGrams": 175
+      }
+    ],
+    "ingredients": [
+      "Cream cheese, full fat, block",
+      "Sugars, granulated",
+      "Cookies, graham crackers, plain or honey (includes cinnamon)",
+      "Eggs, Grade A, Large, egg whole"
+    ]
+  },
+  {
+    "slug": "tiramisu",
+    "name": "Tiramisu",
+    "group": "Desserts and drinks",
+    "note": "The reference is for the assembled dessert. Use the weight of the serving rather than measuring the coffee or cream ingredients separately.",
+    "records": [
+      {
+        "fdcId": 2705702,
+        "name": "Tiramisu",
+        "mcgPer100g": 0.6,
+        "foodCode": "13252600",
+        "portion": "1 piece",
+        "portionGrams": 175,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 145
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Cream cheese, full fat, block",
+      "Cream, heavy",
+      "Cookies, ladyfingers, with lemon juice and rind",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "bread-pudding",
+    "name": "Bread pudding",
+    "group": "Desserts and drinks",
+    "note": "The amount includes the baked bread-and-custard mixture. A separately served sauce or scoop of ice cream changes the total.",
+    "records": [
+      {
+        "fdcId": 2705680,
+        "name": "Pudding, bread",
+        "mcgPer100g": 1.1,
+        "foodCode": "13210110",
+        "portion": "1 cup",
+        "portionGrams": 200
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Bread, white, commercially prepared",
+      "Eggs, Grade A, Large, egg whole",
+      "Raisins, dark, seedless"
+    ]
+  },
+  {
+    "slug": "rice-pudding",
+    "name": "Rice pudding",
+    "group": "Desserts and drinks",
+    "note": "The prepared dish is the reference. Check a homemade recipe for any vitamin D listed on the milk carton.",
+    "records": [
+      {
+        "fdcId": 2705685,
+        "name": "Pudding, rice",
+        "mcgPer100g": 0.0,
+        "foodCode": "13210410",
+        "portion": "1 cup",
+        "portionGrams": 260,
+        "otherPortions": [
+          {
+            "portion": "1 snack size container",
+            "portionGrams": 110
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Puddings, rice, ready-to-eat"
+    ]
+  },
+  {
+    "slug": "tapioca-pudding",
+    "name": "Tapioca pudding",
+    "group": "Desserts and drinks",
+    "note": "A pudding prepared from a dry mix and a ready-to-eat product are separate records. Use the weight after preparation.",
+    "records": [
+      {
+        "fdcId": 2705687,
+        "name": "Pudding, tapioca, made from dry mix",
+        "mcgPer100g": 0.0,
+        "foodCode": "13210520",
+        "portion": "1 cup",
+        "portionGrams": 260
+      },
+      {
+        "fdcId": 2705696,
+        "name": "Pudding, tapioca, ready-to-eat",
+        "mcgPer100g": 0.0,
+        "foodCode": "13230500",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Puddings, tapioca, ready-to-eat"
+    ]
+  },
+  {
+    "slug": "chocolate-pudding",
+    "name": "Chocolate pudding",
+    "group": "Desserts and drinks",
+    "note": "A mix prepared with liquid and a ready-to-eat serving can differ. Use the current package label when available.",
+    "records": [
+      {
+        "fdcId": 2705689,
+        "name": "Pudding, chocolate, made from dry mix",
+        "mcgPer100g": 0.9,
+        "foodCode": "13220120",
+        "portion": "1 cup",
+        "portionGrams": 260
+      },
+      {
+        "fdcId": 2705694,
+        "name": "Pudding, chocolate, ready-to-eat",
+        "mcgPer100g": 0.0,
+        "foodCode": "13230130",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Puddings, chocolate, dry mix, instant"
+    ]
+  },
+  {
+    "slug": "banana-pudding",
+    "name": "Banana pudding",
+    "group": "Desserts and drinks",
+    "note": "The entry covers pudding as served, including ingredients beyond the fruit. A plain banana record applies to the fruit alone.",
+    "records": [
+      {
+        "fdcId": 2705697,
+        "name": "Banana pudding",
+        "mcgPer100g": 0.3,
+        "foodCode": "13241000",
+        "portion": "1 cup",
+        "portionGrams": 190
+      }
+    ],
+    "ingredients": [
+      "Puddings, vanilla, ready-to-eat",
+      "Bananas, ripe and slightly ripe, raw",
+      "Cookies, vanilla wafers, lower fat",
+      "Milk, NFS"
+    ]
+  },
+  {
+    "slug": "custard",
+    "name": "Custard",
+    "group": "Desserts and drinks",
+    "note": "The weighed serving is prepared custard. Baking it into a crust creates a different food profile.",
+    "records": [
+      {
+        "fdcId": 2705682,
+        "name": "Custard",
+        "mcgPer100g": 1.4,
+        "foodCode": "13210300",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Eggs, Grade A, Large, egg whole",
+      "Sugars, granulated",
+      "Beverages, water, tap, municipal"
+    ]
+  },
+  {
+    "slug": "flan",
+    "name": "Flan",
+    "group": "Desserts and drinks",
+    "note": "A serving normally includes the poured caramel if eaten together. Weigh the slice you actually served.",
+    "records": [
+      {
+        "fdcId": 2705683,
+        "name": "Flan",
+        "mcgPer100g": 1.3,
+        "foodCode": "13210350",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+      "Beverages, water, tap, drinking",
+      "Eggs, Grade A, Large, egg whole",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "creme-brulee",
+    "name": "Crème brûlée",
+    "group": "Desserts and drinks",
+    "note": "Ramekins can hold different portion weights. Measure the finished dessert rather than counting containers.",
+    "records": [
+      {
+        "fdcId": 2705684,
+        "name": "Creme brulee",
+        "mcgPer100g": 1.2,
+        "foodCode": "13210370",
+        "portion": "1 cup",
+        "portionGrams": 260
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Sugars, granulated",
+      "Eggs, Grade A, Large, egg whole",
+      "Beverages, water, tap, municipal"
+    ]
+  },
+  {
+    "slug": "pumpkin-pie",
+    "name": "Pumpkin pie",
+    "group": "Desserts and drinks",
+    "note": "The survey value covers the filling and crust. Add whipped cream separately when it is served on top.",
+    "records": [
+      {
+        "fdcId": 2708011,
+        "name": "Pie, pumpkin",
+        "mcgPer100g": 0.3,
+        "foodCode": "53347000",
+        "portion": "1 regular slice",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          },
+          {
+            "portion": "1 mini/small slice",
+            "portionGrams": 75
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Pumpkin, canned, without salt",
+      "Milk, canned, condensed, sweetened",
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "apple-pie",
+    "name": "Apple pie",
+    "group": "Desserts and drinks",
+    "note": "A baked pie slice and a fast-food turnover represent different preparations. Match the item before scaling by grams.",
+    "records": [
+      {
+        "fdcId": 2707995,
+        "name": "Pie, apple",
+        "mcgPer100g": 0.1,
+        "foodCode": "53301000",
+        "portion": "1 regular slice",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          },
+          {
+            "portion": "1 mini/small slice",
+            "portionGrams": 75
+          }
+        ]
+      },
+      {
+        "fdcId": 2707996,
+        "name": "Pie, apple, fast food",
+        "mcgPer100g": 0.0,
+        "foodCode": "53301070",
+        "portion": "1 tart",
+        "portionGrams": 125
+      }
+    ],
+    "ingredients": [
+      "Applesauce, canned, unsweetened, without added ascorbic acid",
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated",
+      "Table fat, NFS"
+    ]
+  },
+  {
+    "slug": "pecan-pie",
+    "name": "Pecan pie",
+    "group": "Desserts and drinks",
+    "note": "The slice weight includes filling, crust and pecans. A scoop of ice cream should use a separate value.",
+    "records": [
+      {
+        "fdcId": 2708015,
+        "name": "Pie, pecan",
+        "mcgPer100g": 0.5,
+        "foodCode": "53385000",
+        "portion": "1 regular slice",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          },
+          {
+            "portion": "1 mini/small slice",
+            "portionGrams": 75
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated",
+      "Eggs, Grade A, Large, egg whole",
+      "Nuts, pecans, halves, raw"
+    ]
+  },
+  {
+    "slug": "key-lime-pie",
+    "name": "Key lime pie",
+    "group": "Desserts and drinks",
+    "note": "Use the weight of a full slice including crust. If served with extra whipped topping, account for that separately.",
+    "records": [
+      {
+        "fdcId": 2708001,
+        "name": "Pie, key lime",
+        "mcgPer100g": 0.1,
+        "foodCode": "53305800",
+        "portion": "1 slice, any size",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Milk, canned, condensed, sweetened",
+      "Pie Crust, Cookie-type, Graham Cracker, Ready Crust",
+      "Beverages, water, tap, drinking",
+      "Cream, sour, full fat"
+    ]
+  },
+  {
+    "slug": "lemon-meringue-pie",
+    "name": "Lemon meringue pie",
+    "group": "Desserts and drinks",
+    "note": "The meringue, filling and crust are all part of the reference. The weight of a tall slice can vary with the amount of topping.",
+    "records": [
+      {
+        "fdcId": 2708014,
+        "name": "Pie, lemon meringue",
+        "mcgPer100g": 0.5,
+        "foodCode": "53381000",
+        "portion": "1 slice, any size",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated",
+      "Eggs, Grade A, Large, egg whole",
+      "Beverages, water, tap, drinking"
+    ]
+  },
+  {
+    "slug": "coconut-cream-pie",
+    "name": "Coconut cream pie",
+    "group": "Desserts and drinks",
+    "note": "The reference includes the complete pie slice. Extra whipped cream can make a serving different from the survey recipe.",
+    "records": [
+      {
+        "fdcId": 2708006,
+        "name": "Pie, coconut cream",
+        "mcgPer100g": 0.4,
+        "foodCode": "53343000",
+        "portion": "1 slice, any size",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Puddings, vanilla, ready-to-eat",
+      "Cream, heavy",
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "banana-cream-pie",
+    "name": "Banana cream pie",
+    "group": "Desserts and drinks",
+    "note": "This is a whole-slice estimate. Banana pieces alone have a separate food profile.",
+    "records": [
+      {
+        "fdcId": 2708004,
+        "name": "Pie, banana cream",
+        "mcgPer100g": 0.4,
+        "foodCode": "53341000",
+        "portion": "1 slice, any size",
+        "portionGrams": 150,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 250
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Puddings, vanilla, ready-to-eat",
+      "Cream, heavy",
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "peach-cobbler",
+    "name": "Peach cobbler",
+    "group": "Desserts and drinks",
+    "note": "The fruit and topping are combined in this record. Use the cobbler weight before adding a separate ice cream portion.",
+    "records": [
+      {
+        "fdcId": 2708022,
+        "name": "Cobbler, peach",
+        "mcgPer100g": 0.0,
+        "foodCode": "53410800",
+        "portion": "1 cup",
+        "portionGrams": 250
+      }
+    ],
+    "ingredients": [
+      "Peach, canned, juice pack",
+      "Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",
+      "Sugars, granulated",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "brownies",
+    "name": "Brownies",
+    "group": "Desserts and drinks",
+    "note": "The iced and plain examples differ in formulation and portion. Weigh brownies after baking for a comparable estimate.",
+    "records": [
+      {
+        "fdcId": 2707904,
+        "name": "Cookie, brownie, without icing",
+        "mcgPer100g": 0.0,
+        "foodCode": "53204010",
+        "portion": "1 medium",
+        "portionGrams": 50,
+        "otherPortions": [
+          {
+            "portion": "1 small or bite size",
+            "portionGrams": 30
+          },
+          {
+            "portion": "1 large",
+            "portionGrams": 90
+          }
+        ]
+      },
+      {
+        "fdcId": 2707905,
+        "name": "Cookie, brownie, with icing or filling",
+        "mcgPer100g": 0.0,
+        "foodCode": "53204100",
+        "portion": "1 medium",
+        "portionGrams": 65
+      }
+    ],
+    "ingredients": [
+      "Cookies, brownies, commercially prepared"
+    ]
+  },
+  {
+    "slug": "carrot-cake",
+    "name": "Carrot cake",
+    "group": "Desserts and drinks",
+    "note": "Use the complete slice that matches the survey record. Extra frosting or a bakery size may change the amount per serving.",
+    "records": [
+      {
+        "fdcId": 2707859,
+        "name": "Cake or cupcake, carrot",
+        "mcgPer100g": 0.3,
+        "foodCode": "53104260",
+        "portion": "1 cupcake, any size",
+        "portionGrams": 90,
+        "otherPortions": [
+          {
+            "portion": "1 piece/slice, any size",
+            "portionGrams": 200
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 120
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Cake or cupcake, spice",
+      "Carrots, mature, raw"
+    ]
+  },
+  {
+    "slug": "chocolate-cake",
+    "name": "Chocolate cake",
+    "group": "Desserts and drinks",
+    "note": "Uniced, bakery-frosted and mix-based frosted cakes are represented. Compare the type you actually served.",
+    "records": [
+      {
+        "fdcId": 2707868,
+        "name": "Cake or cupcake, chocolate, no icing",
+        "mcgPer100g": 0.5,
+        "foodCode": "53105275",
+        "portion": "1 regular cupcake",
+        "portionGrams": 50,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 75
+          },
+          {
+            "portion": "1 miniature/bite size",
+            "portionGrams": 15
+          }
+        ]
+      },
+      {
+        "fdcId": 2707866,
+        "name": "Cake or cupcake, chocolate with chocolate icing, bakery",
+        "mcgPer100g": 0.3,
+        "foodCode": "53105270",
+        "portion": "1 regular cupcake",
+        "portionGrams": 90
+      },
+      {
+        "fdcId": 2707867,
+        "name": "Cake or cupcake, chocolate with chocolate icing, from mix",
+        "mcgPer100g": 0.3,
+        "foodCode": "53105272",
+        "portion": "1 regular cupcake",
+        "portionGrams": 75
+      }
+    ],
+    "ingredients": [
+      "Cake, yellow, enriched, dry mix",
+      "Beverages, water, tap, drinking",
+      "Eggs, Grade A, Large, egg whole",
+      "Vegetable oil, NFS"
+    ]
+  },
+  {
+    "slug": "zucchini-bread",
+    "name": "Zucchini bread",
+    "group": "Desserts and drinks",
+    "note": "This estimate is for the baked loaf, including its other ingredients. A thick slice can weigh substantially more than a thin one.",
+    "records": [
+      {
+        "fdcId": 2707851,
+        "name": "Bread, zucchini",
+        "mcgPer100g": 0.5,
+        "foodCode": "52407000",
+        "portion": "1 slice",
+        "portionGrams": 40
+      }
+    ],
+    "ingredients": [
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Milk, NFS",
+      "Squash, summer, zucchini, includes skin, raw",
+      "Sugars, brown"
+    ]
+  },
+  {
+    "slug": "chocolate-milkshakes",
+    "name": "Chocolate milkshakes",
+    "group": "Desserts and drinks",
+    "note": "Homemade, fast-food and bottled versions have separate recipes. Check the current label or menu for commercial formulations.",
+    "records": [
+      {
+        "fdcId": 2705503,
+        "name": "Milk shake, home recipe, chocolate",
+        "mcgPer100g": 0.8,
+        "foodCode": "11541110",
+        "portion": "1 cup",
+        "portionGrams": 224
+      },
+      {
+        "fdcId": 2705508,
+        "name": "Milk shake, fast food, chocolate",
+        "mcgPer100g": 0.0,
+        "foodCode": "11542100",
+        "portion": "1 medium",
+        "portionGrams": 526
+      },
+      {
+        "fdcId": 2705510,
+        "name": "Milk shake, bottled, chocolate",
+        "mcgPer100g": 0.0,
+        "foodCode": "11543000",
+        "portion": "1 cup",
+        "portionGrams": 248
+      }
+    ],
+    "ingredients": [
+      "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "Ice creams, chocolate"
+    ]
+  },
+  {
+    "slug": "eggnog",
+    "name": "Eggnog",
+    "group": "Desserts and drinks",
+    "note": "Choose the plain or alcoholic entry to match the drink. A carton may list a different amount based on its own recipe.",
+    "records": [
+      {
+        "fdcId": 2705502,
+        "name": "Eggnog",
+        "mcgPer100g": 1.2,
+        "foodCode": "11531000",
+        "portion": "1 cup",
+        "portionGrams": 256
+      },
+      {
+        "fdcId": 2710684,
+        "name": "Eggnog, alcoholic",
+        "mcgPer100g": 1.0,
+        "foodCode": "93301550",
+        "portion": "1 drink",
+        "portionGrams": 240
+      }
+    ]
+  },
+  {
+    "slug": "hot-cocoa",
+    "name": "Hot cocoa",
+    "group": "Desserts and drinks",
+    "note": "The general, non-dairy and water-prepared versions differ in liquid base. Use the prepared drink weight.",
+    "records": [
+      {
+        "fdcId": 2705472,
+        "name": "Hot chocolate / cocoa, NFS",
+        "mcgPer100g": 0.4,
+        "foodCode": "11512005",
+        "portion": "1 cup",
+        "portionGrams": 248
+      },
+      {
+        "fdcId": 2705475,
+        "name": "Hot chocolate / cocoa, made with non-dairy milk",
+        "mcgPer100g": 0.8,
+        "foodCode": "11512030",
+        "portion": "1 cup",
+        "portionGrams": 248
+      },
+      {
+        "fdcId": 2705483,
+        "name": "Hot chocolate / cocoa, dry mix, made with water",
+        "mcgPer100g": 0.0,
+        "foodCode": "11514100",
+        "portion": "1 cup",
+        "portionGrams": 248
+      }
+    ],
+    "ingredients": [
+      "Hot chocolate / cocoa, made with whole or reduced fat (2%) milk",
+      "Hot chocolate / cocoa, dry mix, made with water"
+    ]
+  },
+  {
+    "slug": "lattes",
+    "name": "Lattes",
+    "group": "Desserts and drinks",
+    "note": "The drink's vitamin D depends on the milk used. Compare the dairy and nondairy records and check the current carton for added vitamin D.",
+    "records": [
+      {
+        "fdcId": 2710386,
+        "name": "Coffee, Latte",
+        "mcgPer100g": 0.9,
+        "foodCode": "92101900",
+        "portion": "1 medium",
+        "portionGrams": 480,
+        "otherPortions": [
+          {
+            "portion": "1 small",
+            "portionGrams": 360
+          }
+        ]
+      },
+      {
+        "fdcId": 2710387,
+        "name": "Coffee, Latte, nonfat",
+        "mcgPer100g": 0.9,
+        "foodCode": "92101901",
+        "portion": "1 medium",
+        "portionGrams": 480
+      },
+      {
+        "fdcId": 2710388,
+        "name": "Coffee, Latte, with non-dairy milk",
+        "mcgPer100g": 0.8,
+        "foodCode": "92101903",
+        "portion": "1 medium",
+        "portionGrams": 480
+      }
+    ],
+    "ingredients": [
+      "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+      "Beverages, coffee, brewed, espresso, restaurant-prepared"
+    ]
+  },
+  {
+    "slug": "cappuccinos",
+    "name": "Cappuccinos",
+    "group": "Desserts and drinks",
+    "note": "Foam increases volume without proportionally increasing weight. Use the gram amount for comparisons across milk choices.",
+    "records": [
+      {
+        "fdcId": 2710472,
+        "name": "Coffee, Cappuccino",
+        "mcgPer100g": 0.6,
+        "foodCode": "92161000",
+        "portion": "1 medium",
+        "portionGrams": 480,
+        "otherPortions": [
+          {
+            "portion": "1 small",
+            "portionGrams": 360
+          }
+        ]
+      },
+      {
+        "fdcId": 2710473,
+        "name": "Coffee, Cappuccino, nonfat",
+        "mcgPer100g": 0.6,
+        "foodCode": "92161001",
+        "portion": "1 medium",
+        "portionGrams": 480
+      },
+      {
+        "fdcId": 2710474,
+        "name": "Coffee, Cappuccino, with non-dairy milk",
+        "mcgPer100g": 0.5,
+        "foodCode": "92161002",
+        "portion": "1 medium",
+        "portionGrams": 480
+      }
+    ],
+    "ingredients": [
+      "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+      "Beverages, water, tap, drinking",
+      "Beverages, coffee, brewed, espresso, restaurant-prepared"
+    ]
+  },
+  {
+    "slug": "fruit-smoothies",
+    "name": "Fruit smoothies",
+    "group": "Desserts and drinks",
+    "note": "The general smoothie, nondairy juice drink and bottled examples reflect different recipes. Check which liquid base you used.",
+    "records": [
+      {
+        "fdcId": 2705513,
+        "name": "Fruit smoothie, NFS",
+        "mcgPer100g": 0.6,
+        "foodCode": "11553100",
+        "portion": "1 cup",
+        "portionGrams": 216,
+        "otherPortions": [
+          {
+            "portion": "1 small",
+            "portionGrams": 540
+          }
+        ]
+      },
+      {
+        "fdcId": 2709337,
+        "name": "Fruit smoothie juice drink, no dairy",
+        "mcgPer100g": 0.2,
+        "foodCode": "64134030",
+        "portion": "1 cup",
+        "portionGrams": 216
+      },
+      {
+        "fdcId": 2709339,
+        "name": "Fruit smoothie, bottled",
+        "mcgPer100g": 0.0,
+        "foodCode": "64134200",
+        "portion": "1 cup",
+        "portionGrams": 248
+      }
+    ],
+    "ingredients": [
+      "Milk, NFS",
+      "Yogurt, low fat milk, fruit",
+      "Blueberries, frozen, unsweetened",
+      "Strawberries, frozen, unsweetened"
+    ]
+  },
+  {
+    "slug": "biscuits-with-gravy",
+    "name": "Biscuits with gravy",
+    "group": "Breakfast and brunch",
+    "note": "The survey example includes both biscuit and gravy. It can be scaled by plate weight if the gravy is already poured over the biscuit.",
+    "records": [
+      {
+        "fdcId": 2708744,
+        "name": "Biscuit with gravy",
+        "mcgPer100g": 0.2,
+        "foodCode": "58128000",
+        "portion": "1 biscuit with gravy",
+        "portionGrams": 220
+      }
+    ],
+    "ingredients": [
+      "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+      "Fast food, biscuit",
+      "Pork sausage, link/patty, cooked, pan-fried",
+      "Margarine, regular, 80% fat, composite, stick, with salt"
+    ]
+  },
+  {
+    "slug": "pita-bread",
+    "name": "Pita bread",
+    "group": "Breakfast and brunch",
+    "note": "White and whole-wheat pitas have separate entries. Stuffing a pita with egg, cheese or meat changes the total through the filling.",
+    "records": [
+      {
+        "fdcId": 2707616,
+        "name": "Bread, pita",
+        "mcgPer100g": 0.0,
+        "foodCode": "51109100",
+        "portion": "1 medium pita",
+        "portionGrams": 57,
+        "otherPortions": [
+          {
+            "portion": "1 small pita",
+            "portionGrams": 28
+          },
+          {
+            "portion": "1 large pita",
+            "portionGrams": 85
+          }
+        ]
+      },
+      {
+        "fdcId": 2707730,
+        "name": "Bread, pita, whole wheat",
+        "mcgPer100g": 0.0,
+        "foodCode": "51301600",
+        "portion": "1 medium pita",
+        "portionGrams": 57
+      }
+    ],
+    "ingredients": [
+      "Bread, pita, white, enriched"
+    ]
+  },
+  {
+    "slug": "gefilte-fish",
+    "name": "Gefilte fish",
+    "group": "Seafood meals",
+    "note": "Use the prepared fish portion on its own. If the product comes in broth, check its label for the appropriate serving basis.",
+    "records": [
+      {
+        "fdcId": 2706551,
+        "name": "Gefilte fish",
+        "mcgPer100g": 0.3,
+        "foodCode": "27250060",
+        "portion": "1 cup",
+        "portionGrams": 250,
+        "otherPortions": [
+          {
+            "portion": "5 balls",
+            "portionGrams": 41
+          },
+          {
+            "portion": "1 piece with broth",
+            "portionGrams": 68
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Fish, cod, Pacific, raw (may have been previously frozen)",
+      "Beverages, water, tap, municipal",
+      "Onions, cooked, boiled, drained, without salt",
+      "Flour, wheat, all-purpose, enriched, bleached"
+    ]
+  },
+  {
+    "slug": "fish-and-shrimp-soup",
+    "name": "Fish and shrimp soup",
+    "group": "Seafood meals",
+    "note": "Use the prepared soup weight if you ate both broth and seafood. The species and amount of seafood can vary by recipe.",
+    "records": [
+      {
+        "fdcId": 2707143,
+        "name": "Soup, fish or shrimp",
+        "mcgPer100g": 0.1,
+        "foodCode": "28355480",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Vegetables as ingredient in soups",
+      "Fish, cooked, as ingredient",
+      "Mirepoix, cooked, as ingredient"
+    ]
+  },
+  {
+    "slug": "vegetable-soup",
+    "name": "Vegetable soup",
+    "group": "Soups and stews",
+    "note": "The survey distinguishes general vegetable soup, canned vegetable soup and vegetable soup with meat. Use the record matching the served ingredients.",
+    "records": [
+      {
+        "fdcId": 2710113,
+        "name": "Soup, vegetable",
+        "mcgPer100g": 0.0,
+        "foodCode": "75649110",
+        "portion": "1 cup",
+        "portionGrams": 245
+      },
+      {
+        "fdcId": 2710111,
+        "name": "Soup, vegetable, canned",
+        "mcgPer100g": 0.0,
+        "foodCode": "75649010",
+        "portion": "1 cup",
+        "portionGrams": 245
+      },
+      {
+        "fdcId": 2710116,
+        "name": "Soup, vegetable, with meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "75656060",
+        "portion": "1 cup",
+        "portionGrams": 245
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Vegetables as ingredient in soups",
+      "Mirepoix, cooked, as ingredient",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "bean-soup",
+    "name": "Bean soup",
+    "group": "Soups and stews",
+    "note": "Plain, canned and meat-containing bean soups have separate records. Compare ladled portions with both beans and broth included.",
+    "records": [
+      {
+        "fdcId": 2707453,
+        "name": "Soup, bean",
+        "mcgPer100g": 0.0,
+        "foodCode": "41601010",
+        "portion": "1 cup",
+        "portionGrams": 255
+      },
+      {
+        "fdcId": 2707454,
+        "name": "Soup, bean, canned",
+        "mcgPer100g": 0.0,
+        "foodCode": "41601030",
+        "portion": "1 cup",
+        "portionGrams": 255
+      },
+      {
+        "fdcId": 2707457,
+        "name": "Soup, bean, with meat",
+        "mcgPer100g": 0.0,
+        "foodCode": "41601180",
+        "portion": "1 cup",
+        "portionGrams": 255
+      }
+    ],
+    "ingredients": [
+      "Beans, black, mature seeds, cooked, boiled, without salt",
+      "Beverages, water, tap, drinking",
+      "Mirepoix, cooked, as ingredient",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "chicken-and-dumplings",
+    "name": "Chicken and dumplings",
+    "group": "Soups and stews",
+    "note": "The second record includes vegetables and gravy. Compare it with the chicken-and-dumpling entry when estimating a complete bowl.",
+    "records": [
+      {
+        "fdcId": 2706543,
+        "name": "Chicken or turkey with dumplings",
+        "mcgPer100g": 0.1,
+        "foodCode": "27246100",
+        "portion": "1 cup",
+        "portionGrams": 244
+      },
+      {
+        "fdcId": 2706708,
+        "name": "Chicken or turkey, dumplings, and vegetables including carrots, broccoli, and/or dark green leafy; gravy",
+        "mcgPer100g": 0.1,
+        "foodCode": "27347240",
+        "portion": "1 cup",
+        "portionGrams": 249
+      }
+    ],
+    "ingredients": [
+      "Chicken, NS as to part, rotisserie, skin not eaten",
+      "Beverages, water, tap, drinking",
+      "Flour, wheat, all-purpose, enriched, bleached",
+      "Milk, NFS"
+    ]
+  },
+  {
+    "slug": "pierogi",
+    "name": "Pierogi",
+    "group": "Main dishes and savory pastries",
+    "note": "Use the prepared dumpling weight and check a specific frozen product for its filling. Sour cream on the side belongs in a separate estimate.",
+    "records": [
+      {
+        "fdcId": 2708720,
+        "name": "Pierogi",
+        "mcgPer100g": 0.0,
+        "foodCode": "58121610",
+        "portion": "1 item, any size",
+        "portionGrams": 40,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 80
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Dumpling, potato- or cheese-filled, frozen"
+    ]
+  },
+  {
+    "slug": "potstickers",
+    "name": "Potstickers",
+    "group": "Main dishes and savory pastries",
+    "note": "Steamed, fried and meatless versions have separate records. Count dipping sauces separately when they are served on the side.",
+    "records": [
+      {
+        "fdcId": 2708708,
+        "name": "Wonton, dumpling or pot sticker, steamed",
+        "mcgPer100g": 0.2,
+        "foodCode": "58112510",
+        "portion": "1 item, any size",
+        "portionGrams": 25,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 75
+          }
+        ]
+      },
+      {
+        "fdcId": 2708705,
+        "name": "Wonton, dumpling or pot sticker, fried",
+        "mcgPer100g": 0.2,
+        "foodCode": "58111110",
+        "portion": "1 item, any size",
+        "portionGrams": 25
+      },
+      {
+        "fdcId": 2708706,
+        "name": "Wonton, dumpling or pot sticker, fried, no meat",
+        "mcgPer100g": 0.2,
+        "foodCode": "58111120",
+        "portion": "1 item, any size",
+        "portionGrams": 25
+      }
+    ],
+    "ingredients": [
+      "Potsticker or wonton, pork and vegetable, frozen, unprepared"
+    ]
+  },
+  {
+    "slug": "potato-skins",
+    "name": "Potato skins",
+    "group": "Salads and side dishes",
+    "note": "Plain skins and skins topped with cheese or bacon are represented. Use the weight of the portion with its toppings.",
+    "records": [
+      {
+        "fdcId": 2709488,
+        "name": "Potato skins without topping",
+        "mcgPer100g": 0.0,
+        "foodCode": "71410000",
+        "portion": "Skin from 1 medium",
+        "portionGrams": 35,
+        "otherPortions": [
+          {
+            "portion": "Skin from 1 small",
+            "portionGrams": 25
+          },
+          {
+            "portion": "Skin from 1 large",
+            "portionGrams": 50
+          }
+        ]
+      },
+      {
+        "fdcId": 2709489,
+        "name": "Potato skins, with cheese",
+        "mcgPer100g": 0.1,
+        "foodCode": "71410500",
+        "portion": "Skin from 1 medium",
+        "portionGrams": 45
+      },
+      {
+        "fdcId": 2709490,
+        "name": "Potato skins, with cheese and bacon",
+        "mcgPer100g": 0.1,
+        "foodCode": "71411000",
+        "portion": "Skin from 1 medium",
+        "portionGrams": 45
+      }
+    ],
+    "ingredients": [
+      "Potatoes, baked, flesh and skin, without salt",
+      "Potatoes, baked, flesh, without salt",
+      "Vegetable oil, NFS",
+      "Salt, table"
+    ]
+  },
+  {
+    "slug": "hush-puppies",
+    "name": "Hush puppies",
+    "group": "Salads and side dishes",
+    "note": "The reference covers the fried cornmeal side itself. For a seafood plate, calculate the fish separately.",
+    "records": [
+      {
+        "fdcId": 2707819,
+        "name": "Hush puppy",
+        "mcgPer100g": 0.0,
+        "foodCode": "52209010",
+        "portion": "1 hush puppy",
+        "portionGrams": 22,
+        "otherPortions": [
+          {
+            "portion": "1 cup",
+            "portionGrams": 152
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Fast foods, hush puppies"
+    ]
+  },
+  {
+    "slug": "pita-chips",
+    "name": "Pita chips",
+    "group": "Salads and side dishes",
+    "note": "Use the chip weight before adding a dip such as hummus. Serving sizes vary with chip thickness.",
+    "records": [
+      {
+        "fdcId": 2708215,
+        "name": "Pita chips",
+        "mcgPer100g": 0.0,
+        "foodCode": "54402700",
+        "portion": "1 medium single serving bag",
+        "portionGrams": 57,
+        "otherPortions": [
+          {
+            "portion": "1 100 calorie package",
+            "portionGrams": 20
+          },
+          {
+            "portion": "1 cup",
+            "portionGrams": 60
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Snacks, pita chips, salted"
+    ]
+  },
+  {
+    "slug": "pico-de-gallo",
+    "name": "Pico de gallo",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "This record is for the chopped salsa. Use the weight of the salsa you actually added to the dish.",
+    "records": [
+      {
+        "fdcId": 2709737,
+        "name": "Salsa, pico de gallo",
+        "mcgPer100g": 0.0,
+        "foodCode": "74402110",
+        "portion": "1 cup",
+        "portionGrams": 240
+      }
+    ],
+    "ingredients": [
+      "Tomatoes, red, ripe, raw, year round average",
+      "Beverages, water, tap, drinking",
+      "Onions, raw",
+      "Peppers, serrano, raw"
+    ]
+  },
+  {
+    "slug": "salsa-verde",
+    "name": "Salsa verde",
+    "group": "Tacos, wraps and Latin American dishes",
+    "note": "Green salsa uses its own USDA entry. If you are tracking a taco, include the amount of salsa separately from the filling.",
+    "records": [
+      {
+        "fdcId": 2709743,
+        "name": "Salsa verde or salsa, green",
+        "mcgPer100g": 0.0,
+        "foodCode": "74402350",
+        "portion": "1 cup",
+        "portionGrams": 246,
+        "otherPortions": [
+          {
+            "portion": "1 tablespoon",
+            "portionGrams": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Sauce, salsa, verde, ready-to-serve"
+    ]
+  },
+  {
+    "slug": "baklava",
+    "name": "Baklava",
+    "group": "Desserts and drinks",
+    "note": "Scale by pastry weight because individual pieces can vary widely in size. The syrup and nuts are already included in the dish.",
+    "records": [
+      {
+        "fdcId": 2708044,
+        "name": "Baklava",
+        "mcgPer100g": 0.1,
+        "foodCode": "53441110",
+        "portion": "1 piece",
+        "portionGrams": 80
+      }
+    ],
+    "ingredients": [
+      "Phyllo dough",
+      "Butter, stick, salted",
+      "Beverages, water, tap, municipal",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "churros",
+    "name": "Churros",
+    "group": "Desserts and drinks",
+    "note": "Use the fried pastry weight. Chocolate or custard dipping sauce has its own nutrient contribution.",
+    "records": [
+      {
+        "fdcId": 2708070,
+        "name": "Churros",
+        "mcgPer100g": 0.1,
+        "foodCode": "53520200",
+        "portion": "1 regular",
+        "portionGrams": 45,
+        "otherPortions": [
+          {
+            "portion": "1 miniature",
+            "portionGrams": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      "Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)",
+      "Spices, cinnamon, ground",
+      "Sugars, granulated"
+    ]
+  },
+  {
+    "slug": "macchiatos",
+    "name": "Macchiatos",
+    "group": "Desserts and drinks",
+    "note": "Use the weight of the prepared coffee and milk mixture. A chain's large flavored drink may use a different recipe.",
+    "records": [
+      {
+        "fdcId": 2710382,
+        "name": "Coffee, macchiato",
+        "mcgPer100g": 0.4,
+        "foodCode": "92101810"
+      },
+      {
+        "fdcId": 2710383,
+        "name": "Coffee, macchiato, sweetened",
+        "mcgPer100g": 0.3,
+        "foodCode": "92101820"
+      }
+    ],
+    "ingredients": [
+      "Beverages, coffee, brewed, espresso, restaurant-prepared",
+      "Milk, NFS"
+    ]
+  },
+  {
+    "slug": "horchata",
+    "name": "Horchata",
+    "group": "Desserts and drinks",
+    "note": "The water-prepared and milk-prepared drinks have separate entries. Check the carton or ask which liquid the recipe uses.",
+    "records": [
+      {
+        "fdcId": 2710602,
+        "name": "Horchata, made with water",
+        "mcgPer100g": 0.0,
+        "foodCode": "92610020",
+        "portion": "1 cup",
+        "portionGrams": 248
+      },
+      {
+        "fdcId": 2710603,
+        "name": "Horchata, made with milk",
+        "mcgPer100g": 0.2,
+        "foodCode": "92610030",
+        "portion": "1 cup",
+        "portionGrams": 248
+      }
+    ],
+    "ingredients": [
+      "Beverages, water, tap, drinking",
+      "Rice, white, long-grain, regular, raw, enriched",
+      "Sugars, granulated",
+      "Spices, cinnamon, ground"
+    ]
+  }
+]
