@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/shared/Breadcrumbs.astro';
-import { FOOD_DIRECTORY, profiles, groups, foodReferenceUrl, groupAnchor, vitaminDAmount } from '../../../lib/food-profiles';
+import { FOOD_DIRECTORY, profiles, catalogs, foodSources, foodReferenceUrl, groupAnchor, vitaminDAmount } from '../../../lib/food-profiles';
 ---
 
 <BaseLayout
@@ -16,8 +16,8 @@ import { FOOD_DIRECTORY, profiles, groups, foodReferenceUrl, groupAnchor, vitami
   <main class="max-w-5xl mx-auto px-4 py-10">
     <h1 class="text-3xl md:text-4xl font-bold mb-4">Vitamin D in Foods</h1>
     <p class="text-lg text-gray-700 leading-relaxed max-w-3xl">
-      Look up {profiles.length} foods and see how much vitamin D the USDA reports per 100 g and per portion.
-      Each profile gives the exact USDA food description so you can match the variety, preparation or fortification.
+      Look up {profiles.length} foods and prepared dishes. Each profile gives USDA vitamin D amounts per 100 g and per portion,
+      with the food description so you can match the variety, preparation or fortification.
     </p>
     <p class="mt-3 text-gray-700">
       For current packaged foods, use the amount on the Nutrition Facts label.
@@ -25,34 +25,43 @@ import { FOOD_DIRECTORY, profiles, groups, foodReferenceUrl, groupAnchor, vitami
       <a href="/vitamin-d-foods/" class="underline text-amber-800">guide to foods high in vitamin D</a>.
     </p>
 
-    <nav aria-label="Food categories" class="my-8">
+    <nav aria-label="Food reference sections" class="my-8">
       <ul class="flex flex-wrap gap-x-5 gap-y-3">
-        {groups.map((group) => (
-          <li><a href={`#${groupAnchor(group)}`} class="text-amber-800 underline">{group}</a></li>
+        {catalogs.map(({ title, id }) => (
+          <li><a href={`#${id}`} class="text-amber-800 underline">{title}</a></li>
         ))}
       </ul>
     </nav>
 
-    {groups.map((group) => (
-      <section id={groupAnchor(group)} class="my-9">
-        <h2 class="text-2xl font-bold mb-3">{group}</h2>
-        <p class="text-sm text-gray-600 mb-3">Vitamin D per 100 g in the first USDA record on each page</p>
-        <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2">
-          {profiles.filter((food) => food.group === group).sort((a, b) => a.name.localeCompare(b.name)).map((food) => (
-            <li class="flex items-baseline justify-between gap-3 border-b border-gray-200 py-1.5">
-              <a href={foodReferenceUrl(food.slug)} class="text-amber-800 underline">{food.name}</a>
-              <span class="text-sm text-gray-600 whitespace-nowrap">{vitaminDAmount(food.records[0].mcgPer100g)} µg</span>
-            </li>
+    <p class="text-sm text-gray-600">Amounts shown are per 100 g for the first USDA entry on each page.</p>
+    {catalogs.map(({ id, title, groups, items }) => (
+      <section id={id} aria-labelledby={`${id}-title`} class="my-10 border-t border-gray-200 pt-6">
+        <h2 id={`${id}-title`} class="text-2xl font-bold mb-3">{title}</h2>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 mb-7">
+          {groups.map((group) => (
+            <li><a href={`#${groupAnchor(group)}`} class="text-amber-800 underline">{group}</a></li>
           ))}
         </ul>
+        {groups.map((group) => (
+          <section id={groupAnchor(group)} class="my-7">
+            <h3 class="text-xl font-bold mb-2">{group}</h3>
+            <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2">
+              {items.filter((food) => food.group === group).sort((a, b) => a.name.localeCompare(b.name)).map((food) => (
+                <li class="flex items-baseline justify-between gap-3 border-b border-gray-200 py-1.5">
+                  <a href={foodReferenceUrl(food.slug)} class="text-amber-800 underline">{food.name}</a>
+                  <span class="text-sm text-gray-600 whitespace-nowrap">{vitaminDAmount(food.records[0].mcgPer100g)} µg</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </section>
     ))}
 
-    <p class="text-sm text-gray-700">
-      Data source
-      <a href="https://fdc.nal.usda.gov/download-datasets/" class="underline text-amber-800">
-        USDA FoodData Central, Standard Reference Legacy (April 2018)
-      </a>
-    </p>
+    <ul class="space-y-2 text-sm text-gray-700" aria-label="USDA data sources">
+      {Object.values(foodSources).map(({ name, url, format }) => (
+        <li><a href={url} class="underline text-amber-800">{name} ({format}, ZIP)</a></li>
+      ))}
+    </ul>
   </main>
 </BaseLayout>

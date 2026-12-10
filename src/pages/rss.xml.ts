@@ -1,9 +1,10 @@
 import type { APIRoute } from 'astro';
+import { FOOD_DIRECTORY, profiles } from '../lib/food-profiles';
 
 // Hand-curated article list. Kept in sync with the sitemap; anything with an
 // article-like URL and a real update cadence belongs here.
 const ARTICLES: { slug: string; title: string; description: string; date: string }[] = [
-  { slug: '/vitamin-d-foods/reference/', title: 'Vitamin D in Foods', description: 'Find USDA vitamin D values, serving sizes and preparation comparisons for 240 foods.', date: '2026-12-09' },
+  { slug: FOOD_DIRECTORY, title: 'Vitamin D in Foods', description: `Find USDA vitamin D values and serving sizes for ${profiles.length} foods and prepared dishes.`, date: '2026-12-09' },
   { slug: '/vitamin-d-guide', title: 'The Complete Guide to Vitamin D', description: 'An in-depth, science-backed guide to vitamin D covering sources, deficiency risks, blood test levels, supplementation, and vitamin D winter.', date: '2026-05-01' },
   { slug: '/how-it-works', title: 'How the Vitamin D Calculator Works — The Science', description: 'The physics and physiology behind our sunlight-to-vitamin-D model.', date: '2026-05-01' },
   { slug: '/vitamin-d-reserves', title: 'Latent Vitamin D Reserves Calculator', description: 'Two-compartment pharmacokinetic model for stored cholecalciferol.', date: '2026-05-01' },

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/shared/Breadcrumbs.astro';
-import { FOOD_DIRECTORY, profiles, foodReferenceUrl, USDA_DATASET_URL, groupAnchor, vitaminDAmount } from '../../../lib/food-profiles';
+import { FOOD_DIRECTORY, profiles, foodReferenceUrl, foodSources, groupAnchor, vitaminDAmount } from '../../../lib/food-profiles';
 
 export function getStaticPaths() {
   return profiles.map((food) => ({ params: { slug: food.slug }, props: { food } }));
@@ -10,6 +10,8 @@ export function getStaticPaths() {
 interface Props { food: (typeof profiles)[number] }
 const { food } = Astro.props;
 const [sample] = food.records;
+const source = foodSources[food.source];
+const isSurvey = food.source === 'survey';
 const title = `Vitamin D in ${food.name} | Amount per Serving`;
 const description = `USDA records for ${food.name.toLowerCase()}, including ${vitaminDAmount(sample.mcgPer100g)} µg of vitamin D per 100 g in the reference entry, plus portion and preparation details.`;
 const path = foodReferenceUrl(food.slug);
@@ -23,7 +25,7 @@ const article = {
   mainEntityOfPage: canonical,
   author: { '@type': 'Organization', name: 'Vitamin D Calculator', url: site.href },
   image: new URL('/og-image.png', site).href,
-  citation: USDA_DATASET_URL,
+  citation: source.url,
 };
 const crumbs = [
   { href: '/vitamin-d-foods/', label: 'Vitamin D Foods' },
@@ -41,7 +43,7 @@ const breadcrumbs = {
   })),
 };
 
-const peers = profiles.filter((item) => item.group === food.group);
+const peers = profiles.filter((item) => item.group === food.group && item.source === food.source);
 const index = peers.indexOf(food);
 const related = [...peers.slice(Math.max(0, index - 1), index), ...peers.slice(index + 1), ...peers.slice(0, Math.max(0, index - 1))].slice(0, 3);
 const servingGrams = sample.portionGrams ?? 100;
@@ -81,7 +83,10 @@ const servingMcg = sample.mcgPer100g * servingGrams / 100;
               {food.records.map((record) => (
                 <tr class="border-b border-gray-200">
                   <th scope="row" class="p-3 font-medium">
-                    {record.name}<br /><span class="text-xs text-gray-600">FDC ID {record.fdcId}</span>
+                    {record.name}<br />
+                    <span class="text-xs text-gray-600">
+                      FDC ID {record.fdcId}{record.foodCode && ` · Food code ${record.foodCode}`}
+                    </span>
                   </th>
                   <td class="p-3 whitespace-nowrap">
                     {vitaminDAmount(record.mcgPer100g)} µg<br />{vitaminDAmount(record.mcgPer100g * 40)} IU
@@ -103,10 +108,32 @@ const servingMcg = sample.mcgPer100g * servingGrams / 100;
         <p class="text-gray-700 leading-relaxed">{food.note}</p>
         {sample.mcgPer100g === 0 && (
           <p class="mt-2 text-gray-700">
-            This entry reports 0 µg at the precision of the USDA data. Check the label for a packaged version with added vitamin D.
+            This entry reports 0 µg at the precision of the USDA data. Check the label if your product lists added vitamin D.
           </p>
         )}
       </section>
+
+      {food.ingredients && (
+        <section>
+          <h2 class="text-2xl font-bold mb-3">Ingredients in the survey recipe</h2>
+          <p class="text-gray-700 mb-2">The first USDA entry lists these ingredients among the largest by weight:</p>
+          <ul class="list-disc pl-6 space-y-1 text-gray-700">
+            {food.ingredients.map((ingredient) => <li>{ingredient}</li>)}
+          </ul>
+        </section>
+      )}
+
+      {sample.otherPortions && (
+        <section>
+          <h2 class="text-2xl font-bold mb-3">Other USDA serving sizes</h2>
+          <ul class="list-disc pl-6 space-y-1 text-gray-700">
+            {sample.otherPortions.map(({ portion, portionGrams }) => (
+              <li>{portion} ({portionGrams} g) provides about {vitaminDAmount(sample.mcgPer100g * portionGrams / 100)} µg
+                ({vitaminDAmount(sample.mcgPer100g * portionGrams / 100 * 40)} IU).</li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section>
         <h2 class="text-2xl font-bold mb-3">How to calculate a different serving</h2>
@@ -122,8 +149,12 @@ const servingMcg = sample.mcgPer100g * servingGrams / 100;
         <h2 class="text-xl font-bold mb-3">Source and method</h2>
         <p class="text-sm text-gray-700 leading-relaxed">
           Figures use the total vitamin D (D2 + D3) field from
-          <a href={USDA_DATASET_URL} class="text-amber-800 underline">USDA FoodData Central, SR Legacy CSV archive (ZIP)</a>.
-          Use the FDC ID to find the food in the archive's food and nutrient tables.
+          <a href={source.url} class="text-amber-800 underline">{source.name} ({source.format}, ZIP)</a>.
+          The FDC ID identifies the food in the archive.
+          {isSurvey && (
+            <span>These survey values estimate the dish as prepared. Recipes, brands and portions can vary.
+              USDA uses “NFS” when the food is described without further detail.</span>
+          )}
           Portion estimates are scaled from the per-100 g values
           before display rounding. The conversion factor comes from the
           <a href="https://www.fda.gov/media/129863/download#page=22" class="text-amber-800 underline">FDA's vitamin D labeling guidance</a>.
